@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaynes short thesis tracker</title>
+<meta name="claude:search" content="A live tracker for a short call on Kaynes Technology (NSE: KAYNES) pitched at a student stock pitch final. It shows the call as pitched, today's price between the target and the stop, four theses with evidence counted for and against, a dated evidence feed, and the dated tests still to come. White page with teal and navy, serif headlines. Also called a thesis monitor or thesis scorecard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: one reading column, summary first (call, price, theses), then the feed and the dated tests. Light theme only, by choice. */
+  color-scheme: light;
+  --page: #ffffff;
+  --sunk: #f3f7f9;
+  --border: #e3ebf1;
+  --border-strong: #c9d8e4;
+  --ink: #1f4262;
+  --muted: #4f6782;
+  --faint: #62788e;
+  --teal: #46ad96;
+  --teal-text: #267a68;
+  --teal-tint: rgba(70,173,150,0.12);
+  --red: #b8432f;
+  --red-tint: rgba(184,67,47,0.10);
+  --grey-tint: #eef2f5;
+  --display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --body: "IBM Plex Sans", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--page); color: var(--ink);
+  font-family: var(--body); font-size: 16px; line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+}
+a { color: var(--teal-text); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 24px 20px 64px; display: flex; flex-direction: column; gap: 44px; }
+header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+header.top img { height: 30px; width: auto; display: block; }
+.updated { color: var(--faint); font-size: 13.5px; }
+h1, h2 { font-family: var(--display); font-weight: 500; letter-spacing: -0.018em; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(32px, 5.2vw, 48px); line-height: 1.08; }
+h2 { font-size: 26px; line-height: 1.15; }
+h3 { font-size: 17px; font-weight: 600; margin: 0; line-height: 1.3; }
+.label { font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--teal-text); font-weight: 600; }
+.sub { color: var(--muted); max-width: 66ch; margin: 0; }
+section { display: flex; flex-direction: column; gap: 18px; }
+.sechead { display: flex; flex-direction: column; gap: 6px; }
+
+/* Hero: the call */
+.hero { border: 1px solid var(--border); border-radius: 28px; padding: clamp(22px, 4vw, 40px); display: flex; flex-direction: column; gap: 26px; box-shadow: 0 1px 2px rgba(31,66,98,0.04), 0 8px 28px rgba(31,66,98,0.05); }
+.hero .lead { display: flex; flex-direction: column; gap: 12px; }
+.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.fact { background: var(--sunk); border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.fact .k { font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--faint); }
+.fact .v { font-size: 24px; font-weight: 600; line-height: 1.2; }
+.fact .n { font-size: 13.5px; color: var(--muted); }
+.fact.now { background: var(--teal-tint); }
+.frozen { font-size: 14px; color: var(--muted); margin: 0; }
+
+/* Position bar */
+.bar { position: relative; height: 64px; margin: 6px 4px 0; }
+.bar .track { position: absolute; left: 0; right: 0; top: 28px; height: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--teal) 0%, #cfe9e2 45%, #f0d5cf 75%, var(--red) 100%); opacity: 0.55; }
+.bar .tick { position: absolute; top: 20px; width: 2px; height: 24px; background: var(--ink); transform: translateX(-1px); }
+.bar .tick.cur { width: 14px; height: 14px; top: 25px; border-radius: 50%; background: var(--ink); border: 3px solid #fff; box-shadow: 0 0 0 1px var(--ink); transform: translateX(-7px); }
+.bar .cap { position: absolute; font-size: 12.5px; color: var(--muted); white-space: nowrap; transform: translateX(-50%); }
+.bar .cap.up { top: 0; } .bar .cap.down { top: 46px; }
+.bar .cap.l { transform: none; } .bar .cap.r { transform: translateX(-100%); }
+.bar .cap b { color: var(--ink); font-weight: 600; }
+
+/* Chart */
+.chartbox { border: 1px solid var(--border); border-radius: 20px; padding: 16px; }
+.chartbox svg { width: 100%; height: auto; display: block; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13.5px; color: var(--muted); padding: 4px 4px 0; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.dot.for { background: var(--teal); } .dot.against { background: var(--red); } .dot.neutral { background: #9aabb9; }
+
+/* Theses */
+.theses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.thesis { border: 1px solid var(--border); border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.thesis .row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.thesis p { margin: 0; color: var(--muted); font-size: 15px; }
+.counts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; }
+.pill { display: inline-flex; align-items: center; gap: 6px; border-radius: 99px; padding: 3px 11px; font-size: 13px; font-weight: 500; white-space: nowrap; }
+.pill.for { background: var(--teal-tint); color: var(--teal-text); }
+.pill.against { background: var(--red-tint); color: var(--red); }
+.pill.neutral { background: var(--grey-tint); color: var(--muted); }
+.pill.status { border: 1px solid var(--border-strong); color: var(--ink); background: #fff; }
+.pill.status.up { border-color: var(--teal); color: var(--teal-text); }
+.pill.status.down { border-color: var(--red); color: var(--red); }
+
+/* Feed */
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.filters button { font: inherit; font-size: 14px; border: 1px solid var(--border-strong); background: #fff; color: var(--ink); border-radius: 99px; padding: 6px 14px; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+.feed { display: flex; flex-direction: column; gap: 12px; }
+.item { border: 1px solid var(--border); border-left: 5px solid #9aabb9; border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; }
+.item.for { border-left-color: var(--teal); } .item.against { border-left-color: var(--red); }
+.item .meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 13.5px; color: var(--faint); }
+.item .meta .date { color: var(--ink); font-weight: 600; }
+.item p { margin: 0; color: var(--muted); font-size: 15px; max-width: 72ch; }
+.item .src { font-size: 13.5px; color: var(--faint); }
+
+/* Tables */
+.tablebox { border: 1px solid var(--border); border-radius: 20px; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 14.5px; }
+th { text-align: left; background: var(--sunk); font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--faint); font-weight: 600; padding: 12px 18px; }
+td { padding: 13px 18px; border-top: 1px solid var(--border); vertical-align: top; }
+td.when { white-space: nowrap; font-weight: 600; }
+td .small { display: block; color: var(--faint); font-size: 13px; }
+.wrong { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.wrong div { background: var(--sunk); border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; }
+.notes { border-top: 1px solid var(--border); padding-top: 24px; color: var(--muted); font-size: 14.5px; display: flex; flex-direction: column; gap: 10px; }
+.notes p { margin: 0; max-width: 78ch; }
+.err { color: var(--red); }
+@media (max-width: 720px) {
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .theses, .wrong { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) { .filters button { transition: background 0.15s, color 0.15s; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="logo.svg" alt="Avanis AI">
+    <span class="updated" id="updated">Loading the latest record</span>
+  </header>
+
+  <section class="hero" aria-labelledby="h-call">
+    <div class="lead">
+      <span class="label">Thesis tracker · Short · NSE: KAYNES</span>
+      <h1 id="h-call">Short Kaynes Technology to ₹2,075</h1>
+      <p class="sub" id="summary"></p>
+    </div>
+    <div class="facts" id="facts"></div>
+    <div class="bar" id="bar" role="img" aria-label="Where today's price sits between the target and the stop"></div>
+    <p class="frozen" id="frozen"></p>
+  </section>
+
+  <section aria-labelledby="h-price">
+    <div class="sechead">
+      <h2 id="h-price">Price since the call</h2>
+      <p class="sub">Daily closing price against the target and the stop. Each dot is a piece of evidence logged that day.</p>
+    </div>
+    <div class="chartbox">
+      <div id="chart"></div>
+      <div class="legend">
+        <span><span class="dot for"></span>Supports the short</span>
+        <span><span class="dot against"></span>Against the short</span>
+        <span><span class="dot neutral"></span>Neutral</span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-theses">
+    <div class="sechead">
+      <h2 id="h-theses">The four theses</h2>
+      <p class="sub">The wording is fixed as pitched. The counts change as evidence arrives.</p>
+    </div>
+    <div class="theses" id="theses"></div>
+  </section>
+
+  <section aria-labelledby="h-feed">
+    <div class="sechead">
+      <h2 id="h-feed">Evidence log</h2>
+      <p class="sub">Every filing, news item, estimate change and price move since the call, tagged for or against the short with a reason. Entries are added, never edited. A correction appears as a new entry.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter the evidence log"></div>
+    <div class="feed" id="feed"></div>
+  </section>
+
+  <section aria-labelledby="h-tests">
+    <div class="sechead">
+      <h2 id="h-tests">Dated tests</h2>
+      <p class="sub">Numbers we committed to before the results. Each row is filled in from the company's own filing when its date arrives.</p>
+    </div>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th>When</th><th>Test</th><th>We said</th><th>Management or consensus said</th><th>What happened</th></tr></thead>
+        <tbody id="tests"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-wrong">
+    <div class="sechead">
+      <h2 id="h-wrong">What would prove us wrong</h2>
+      <p class="sub">If any one of these shows up, the position is closed whatever the price.</p>
+    </div>
+    <div class="wrong" id="wrong"></div>
+  </section>
+
+  <div class="notes">
+    <p><strong>How this page works.</strong> Each morning new Kaynes filings, news, broker changes and prices are collected. An AI model (Claude) tags each one against the four theses and writes the reason. Yash Dutt reviews the tags and can overrule them. The date an entry was logged is shown beside it.</p>
+    <p><strong>How a thesis status is set.</strong> High evidence counts 3, Medium 2, Low 1. A thesis is marked as strengthening or weakening once the net score reaches 3 either way. Until then it reads "No change yet".</p>
+    <p><strong>What this is.</strong> A student competition pitch by I-Circle (Investment Circle, HKUST), followed in public to see whether the reasoning holds. It is a paper position. Nothing here is investment advice.</p>
+  </div>
+</div>
+
+<script>
+(function () {
+  var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function d(s) { var p = s.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); }
+  function fmtDate(s, year) { var x = d(s); return x.getUTCDate() + ' ' + MONTHS[x.getUTCMonth()] + (year ? ' ' + x.getUTCFullYear() : ''); }
+  function rs(n) { return '₹' + Math.round(n).toLocaleString('en-IN'); }
+  function pct(n) { return (n >= 0 ? '+' : '−') + Math.abs(n).toFixed(1) + '%'; }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  var STANCE = { 'for': 'Supports the short', 'against': 'Against the short', 'neutral': 'Neutral' };
+  var W = { High: 3, Medium: 2, Low: 1 };
+  function $(id) { return document.getElementById(id); }
+
+  fetch('data.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(render).catch(function () {
+    $('updated').textContent = 'The record could not be loaded. Reload the page to try again.';
+    $('updated').className = 'updated err';
+  });
+
+  function render(D) {
+    var c = D.call, last = D.prices[D.prices.length - 1], price = last[1];
+    var gain = (c.entry - price) / c.entry * 100; // a short gains when the price falls
+    var days = Math.round((d(D.updated) - d(c.entryDate)) / 86400000);
+    $('updated').textContent = 'Updated ' + fmtDate(D.updated, true) + ' · day ' + days + ' of the call';
+    $('summary').textContent = c.summary;
+
+    var facts = [
+      ['Price now', rs(price), fmtDate(last[0], true) + ' close', 'now'],
+      ['Short return so far', pct(gain), 'from ' + rs(c.entry) + ' on ' + fmtDate(c.entryDate), ''],
+      ['Target', rs(c.target), pct((price - c.target) / price * -100).replace('+', '−') + ' from here', ''],
+      ['Stop', rs(c.stop), 'on a ' + c.stopRule + ', ' + pct((c.stop - price) / price * 100) + ' from here', '']
+    ];
+    facts.forEach(function (f) {
+      var b = el('div', 'fact ' + f[3]);
+      b.appendChild(el('span', 'k', f[0])); b.appendChild(el('span', 'v', f[1])); b.appendChild(el('span', 'n', f[2]));
+      $('facts').appendChild(b);
+    });
+    $('frozen').textContent = 'The call is fixed as pitched: ' + c.pitched + '. Basis: ' + c.basis + '. Horizon: ' + c.horizon + '.';
+
+    // Position bar: target on the left, stop on the right
+    var bar = $('bar'); bar.appendChild(el('div', 'track'));
+    function pos(v) { return Math.max(0, Math.min(100, (v - c.target) / (c.stop - c.target) * 100)); }
+    function cap(v, text, bold, cls) { var s = el('span', 'cap ' + cls); s.style.left = pos(v) + '%'; s.appendChild(el('b', null, bold)); s.appendChild(document.createTextNode(' ' + text)); bar.appendChild(s); }
+    cap(c.target, 'target', rs(c.target), 'up l'); cap(c.stop, 'stop', rs(c.stop), 'up r');
+    var te = el('span', 'tick'); te.style.left = pos(c.entry) + '%'; bar.appendChild(te);
+    var tc = el('span', 'tick cur'); tc.style.left = pos(price) + '%'; bar.appendChild(tc);
+    var near = Math.abs(pos(c.entry) - pos(price)) < 14;
+    cap(c.entry, 'entry', rs(c.entry), near ? 'up' : 'down');
+    cap(price, 'now', rs(price), 'down');
+
+    drawChart(D);
+
+    // Theses
+    D.theses.forEach(function (t) {
+      var its = D.items.filter(function (i) { return i.thesis === t.id; });
+      var n = { 'for': 0, against: 0, neutral: 0 }, score = 0;
+      its.forEach(function (i) { n[i.stance]++; score += (i.stance === 'for' ? 1 : i.stance === 'against' ? -1 : 0) * (W[i.weight] || 1); });
+      var st = score >= 3 ? ['Strengthening', 'up'] : score <= -3 ? ['Weakening', 'down'] : ['No change yet', ''];
+      var card = el('div', 'thesis'), row = el('div', 'row'), left = el('div');
+      left.appendChild(el('span', 'label', 'Thesis ' + t.id)); left.appendChild(el('h3', null, t.name));
+      row.appendChild(left); row.appendChild(el('span', 'pill status ' + st[1], st[0]));
+      card.appendChild(row); card.appendChild(el('p', null, t.claim));
+      var counts = el('div', 'counts');
+      counts.appendChild(el('span', 'pill for', n['for'] + ' for'));
+      counts.appendChild(el('span', 'pill against', n.against + ' against'));
+      counts.appendChild(el('span', 'pill neutral', n.neutral + ' neutral'));
+      card.appendChild(counts);
+      $('theses').appendChild(card);
+    });
+
+    // Feed with filters
+    var items = D.items.slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+    var filter = 'all';
+    var opts = [['all', 'All (' + items.length + ')']].concat(['for', 'against', 'neutral'].map(function (s) {
+      return [s, STANCE[s] + ' (' + items.filter(function (i) { return i.stance === s; }).length + ')'];
+    }));
+    opts.forEach(function (o) {
+      var b = el('button', null, o[1]); b.type = 'button'; b.setAttribute('aria-pressed', o[0] === 'all');
+      b.addEventListener('click', function () {
+        filter = o[0];
+        Array.prototype.forEach.call($('filters').children, function (x) { x.setAttribute('aria-pressed', x === b); });
+        drawFeed();
+      });
+      $('filters').appendChild(b);
+    });
+    function drawFeed() {
+      var box = $('feed'); box.textContent = '';
+      items.filter(function (i) { return filter === 'all' || i.stance === filter; }).forEach(function (i) {
+        var t = D.theses.filter(function (x) { return x.id === i.thesis; })[0];
+        var card = el('div', 'item ' + i.stance), meta = el('div', 'meta');
+        meta.appendChild(el('span', 'date', fmtDate(i.date, true)));
+        meta.appendChild(el('span', 'pill ' + i.stance, STANCE[i.stance]));
+        meta.appendChild(el('span', 'pill neutral', i.weight + ' weight'));
+        meta.appendChild(el('span', null, t ? 'Thesis ' + t.id + ': ' + t.name : 'The trade itself'));
+        card.appendChild(meta); if (i.corrects) card.appendChild(el('span', 'label', 'Correction to an earlier entry')); card.appendChild(el('h3', null, i.title)); card.appendChild(el('p', null, i.why));
+        var src = el('div', 'src');
+        src.appendChild(document.createTextNode(i.type + ' · '));
+        if (i.url) { var a = el('a', null, i.source); a.href = i.url; a.target = '_blank'; a.rel = 'noopener'; src.appendChild(a); }
+        else src.appendChild(document.createTextNode(i.source));
+        src.appendChild(document.createTextNode(' · logged ' + fmtDate(i.logged, true)));
+        card.appendChild(src); box.appendChild(card);
+      });
+    }
+    drawFeed();
+
+    // Tests
+    D.tests.forEach(function (t) {
+      var tr = el('tr');
+      tr.appendChild(el('td', 'when', t.when));
+      var td = el('td', null, t.test); td.appendChild(el('span', 'small', 'Thesis ' + t.thesis)); tr.appendChild(td);
+      tr.appendChild(el('td', null, t.we)); tr.appendChild(el('td', null, t.they));
+      var r = el('td');
+      var v = t.verdict === 'right' ? ['We were closer', 'for'] : t.verdict === 'wrong' ? ['They were closer', 'against'] : ['Not due yet', 'neutral'];
+      r.appendChild(el('span', 'pill ' + v[1], v[0]));
+      if (t.result) r.appendChild(el('span', 'small', t.result));
+      tr.appendChild(r); $('tests').appendChild(tr);
+    });
+
+    D.wrongIf.forEach(function (w) {
+      var b = el('div'); b.appendChild(el('span', null, w.signal));
+      var p = el('span', 'pill ' + (w.seen ? 'against' : 'neutral'), w.seen ? 'Seen' : 'Not seen'); p.style.alignSelf = 'flex-start';
+      b.appendChild(p); $('wrong').appendChild(b);
+    });
+  }
+
+  function drawChart(D) {
+    var c = D.call, P = D.prices, NS = 'http://www.w3.org/2000/svg';
+    var Wd = 900, Hd = 340, L = 64, R = 86, T = 18, B = 34;
+    var vals = P.map(function (p) { return p[1]; }).concat([c.target, c.stop]);
+    var lo = Math.floor((Math.min.apply(null, vals) - 60) / 100) * 100, hi = Math.ceil((Math.max.apply(null, vals) + 60) / 100) * 100;
+    function x(i) { return L + (P.length === 1 ? 0 : i / (P.length - 1)) * (Wd - L - R); }
+    function y(v) { return T + (hi - v) / (hi - lo) * (Hd - T - B); }
+    function s(tag, attrs, text) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; svg.appendChild(e); return e; }
+    var svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 ' + Wd + ' ' + Hd); svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Kaynes closing price since ' + fmtDate(c.entryDate, true) + ' with the target and stop marked');
+    var css = getComputedStyle(document.documentElement);
+    function tok(n) { return css.getPropertyValue(n).trim(); }
+    for (var g = lo; g <= hi; g += 200) {
+      s('line', { x1: L, x2: Wd - R, y1: y(g), y2: y(g), stroke: tok('--border'), 'stroke-width': 1 });
+      s('text', { x: L - 10, y: y(g) + 4, 'text-anchor': 'end', 'font-size': 12.5, fill: tok('--faint') }, g.toLocaleString('en-IN'));
+    }
+    [[c.stop, 'Stop ', tok('--red')], [c.target, 'Target ', tok('--teal-text')], [c.entry, 'Entry ', tok('--faint')]].forEach(function (l) {
+      s('line', { x1: L, x2: Wd - R, y1: y(l[0]), y2: y(l[0]), stroke: l[2], 'stroke-width': 1.5, 'stroke-dasharray': '5 5' });
+      s('text', { x: Wd - R + 8, y: y(l[0]) + 4, 'font-size': 12.5, 'font-weight': 600, fill: l[2] }, l[1] + l[0].toLocaleString('en-IN'));
+    });
+    var pts = P.map(function (p, i) { return x(i) + ',' + y(p[1]); }).join(' ');
+    s('polygon', { points: L + ',' + y(lo) + ' ' + pts + ' ' + x(P.length - 1) + ',' + y(lo), fill: tok('--ink'), opacity: 0.05 });
+    s('polyline', { points: pts, fill: 'none', stroke: tok('--ink'), 'stroke-width': 2.2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' });
+    var step = Math.max(1, Math.ceil(P.length / 7));
+    P.forEach(function (p, i) { if (i % step === 0 || i === P.length - 1) { if (i !== P.length - 1 && P.length - 1 - i < step * 0.6) return; s('text', { x: x(i), y: Hd - 10, 'text-anchor': 'middle', 'font-size': 12.5, fill: tok('--faint') }, fmtDate(p[0])); } });
+    // evidence dots: placed on the price line at the trading day on or before the item's date
+    var seen = {}, col = { 'for': tok('--teal'), against: tok('--red'), neutral: '#9aabb9' };
+    D.items.forEach(function (it) {
+      var idx = -1; P.forEach(function (p, i) { if (p[0] <= it.date) idx = i; }); if (idx < 0) return;
+      var k = seen[idx] = (seen[idx] || 0) + 1;
+      var dot = s('circle', { cx: x(idx), cy: y(P[idx][1]) - (k - 1) * 13, r: 5.5, fill: col[it.stance], stroke: '#fff', 'stroke-width': 2 });
+      var tt = document.createElementNS(NS, 'title'); tt.textContent = fmtDate(it.date) + ': ' + it.title; dot.appendChild(tt);
+    });
+    var lp = P[P.length - 1];
+    s('text', { x: x(P.length - 1) - 8, y: y(lp[1]) - 30, 'text-anchor': 'end', 'font-size': 13, 'font-weight': 600, fill: tok('--ink') }, '₹' + Math.round(lp[1]).toLocaleString('en-IN'));
+    document.getElementById('chart').appendChild(svg);
+    var note = document.createElement('p'); note.className = 'sub'; note.style.fontSize = '13px'; note.style.padding = '6px 4px 8px'; note.textContent = D.priceSource;
+    document.getElementById('chart').appendChild(note);
+  }
+})();
+</script>
+</body>
+</html>

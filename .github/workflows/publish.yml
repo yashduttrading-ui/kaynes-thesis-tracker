@@ -1,0 +1,110 @@
+name: Check and publish
+
+# Every update is checked against the rules of the page before it goes live.
+# The daily job pushes to main, or to a claude/ branch if it is not allowed to push to main.
+# A claude/ branch is checked, moved onto main, and then published from main.
+
+on:
+  push:
+    branches: ["main", "claude/**"]
+  workflow_dispatch:
+    inputs:
+      before:
+        description: "Commit that was live before this update"
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  accept-branch:
+    if: github.ref_name != 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: A daily update may only change the record
+        run: |
+          changed=$(git diff --name-only origin/main...HEAD)
+          echo "$changed"
+          if [ -n "$changed" ] && [ "$changed" != "site/data.json" ]; then
+            echo "REJECTED: a daily update may only change site/data.json" | tee /tmp/check.txt
+            exit 1
+          fi
+      - name: Check the update against the rules (using the checker on main)
+        run: |
+          git show origin/main:site/data.json > /tmp/old.json
+          git show origin/main:tools/check.py > /tmp/check.py
+          python3 /tmp/check.py site/data.json /tmp/old.json | tee /tmp/check.txt
+          exit ${PIPESTATUS[0]}
+      - name: Move the checked update onto main and publish it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          before=$(git rev-parse origin/main)
+          git push origin "HEAD:main"
+          git push origin --delete "${{ github.ref_name }}" || true
+          gh workflow run publish.yml --ref main -f before="$before"
+      - name: Phone alert if the update was rejected
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -n "$NTFY_TOPIC" ]; then
+            { echo "The page was NOT changed. Reason:"; grep '^REJECTED' /tmp/check.txt 2>/dev/null | head -5 || echo "see the run log on GitHub"; } > /tmp/fail.txt
+            curl -s -H "Title: Kaynes tracker: update rejected" --data-binary @/tmp/fail.txt "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+          fi
+
+  publish:
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check the update against the rules
+        env:
+          BEFORE: ${{ github.event.before || inputs.before }}
+        run: |
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE:site/data.json" 2>/dev/null; then
+            git show "$BEFORE:site/data.json" > /tmp/old.json
+            python3 tools/check.py site/data.json /tmp/old.json | tee /tmp/check.txt
+          else
+            python3 tools/check.py site/data.json | tee /tmp/check.txt
+          fi
+          exit ${PIPESTATUS[0]}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Phone alert for High entries
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          grep '^HIGH: ' /tmp/check.txt | sed 's/^HIGH: //' > /tmp/high.txt || true
+          if [ -s /tmp/high.txt ] && [ -n "$NTFY_TOPIC" ]; then
+            curl -s -H "Title: Kaynes tracker: High entry added" -H "Priority: high" \
+              -H "Click: https://kaynes.avanisai.com" --data-binary @/tmp/high.txt "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+          fi
+      - name: Phone alert if the update was rejected
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -n "$NTFY_TOPIC" ]; then
+            { echo "The page was NOT changed. Reason:"; grep '^REJECTED' /tmp/check.txt 2>/dev/null | head -5 || echo "see the run log on GitHub"; } > /tmp/fail.txt
+            curl -s -H "Title: Kaynes tracker: update rejected" --data-binary @/tmp/fail.txt "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+          fi

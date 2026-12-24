@@ -1,0 +1,288 @@
+{
+  "updated": "2026-12-25",
+  "call": {
+    "company": "Kaynes Technology India",
+    "ticker": "NSE: KAYNES",
+    "direction": "Short",
+    "entryDate": "2026-12-07",
+    "entry": 2723,
+    "target": 2075,
+    "stop": 3050,
+    "stopRule": "weekly close",
+    "horizon": "12 months, to December 2027",
+    "basis": "Our FY29E earnings per share of ₹69.5 at 29.8x, the brokers' own median multiple",
+    "pitched": "APAC Stock Pitch Competition 2026 Grand Final, 20 December 2026",
+    "summary": "Kaynes looks cheap after a 65% fall, but the business underneath is weaker than reported."
+  },
+  "theses": [
+    {
+      "id": 1,
+      "name": "Kaynes only looks cheap",
+      "claim": "32% of trailing EBITDA came from smart meters, a business Kaynes is shrinking. Without meters and the two new plants, the core business trades at 46.8x EV/EBITDA, above the 43.8x peer median.",
+      "watch": "Meter revenue and margin, core EMS margin, peer multiples"
+    },
+    {
+      "id": 2,
+      "name": "Consensus is too high",
+      "claim": "Consensus FY27 EPS of ₹48.3 needs second-half profit at 2.4x the first half. We forecast ₹25.1 for FY27 and ₹69.5 for FY29, against consensus of ₹109.3.",
+      "watch": "Quarterly profit, broker estimate changes, the new plants' start dates and revenue"
+    },
+    {
+      "id": 3,
+      "name": "Growth is burning capital",
+      "claim": "Return on capital is 4.2% against a 13.0% cost. About ₹4,000cr of negative free cash flow since FY24, and the new auditor's restatement added ₹519cr of debt.",
+      "watch": "Operating cash flow, capex, debt, meter bills unpaid, the first full audit"
+    },
+    {
+      "id": 4,
+      "name": "The bull case is one-off cash",
+      "claim": "Vishay's cash and a meter arm sale repair the balance sheet, not earnings. At Vishay's price the chip plant stake is worth about ₹81 a share, 3% of the share price.",
+      "watch": "Vishay final agreement, meter arm sale plan, receivables collected"
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-24-pcb-plant-ready",
+      "date": "2026-12-24",
+      "logged": "2026-12-25",
+      "title": "Kaynes says its new PCB plant is ready for production",
+      "type": "Exchange filing",
+      "thesis": 2,
+      "stance": "against",
+      "weight": "Medium",
+      "why": "The plant being ready lowers the chance of another delay to the new plants, which is part of why we are below consensus. The filing gives no revenue, capacity or customer approvals, and commercial rollout is scheduled for January to March 2027, so nothing bills this quarter. Our forecast has ₹60cr of PCB revenue in the second half of FY27.",
+      "source": "Company press release, 24 Dec 2026 (as reported by Equity Bulls)",
+      "url": "https://equitybulls.com/news/381189/kaynes-technology-india-ltd-announces-readiness-commence"
+    },
+    {
+      "id": "2026-12-23-price-up-4pct",
+      "date": "2026-12-23",
+      "logged": "2026-12-25",
+      "title": "Shares rise 4.1% in a day to ₹2,694, the day before the PCB news",
+      "type": "Price move",
+      "thesis": 0,
+      "stance": "against",
+      "weight": "Low",
+      "why": "One day's move against the short. It took the price back to where it was two weeks earlier and it is still ₹356 below the stop. The stop works on a weekly close, so a single day does not trigger it.",
+      "source": "NSE closing prices via Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/KAYNES.NS/history/"
+    },
+    {
+      "id": "2026-12-22-lowest-close-since-pitch",
+      "date": "2026-12-22",
+      "logged": "2026-12-25",
+      "title": "Lowest close since the pitch: ₹2,588, 5.0% below our entry price",
+      "type": "Price move",
+      "thesis": 0,
+      "stance": "for",
+      "weight": "Low",
+      "why": "The price drifted down for two weeks with no company news. A price move on its own does not prove a thesis, so this carries low weight. The dated tests start with the February results.",
+      "source": "NSE closing prices via Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/KAYNES.NS/history/"
+    },
+    {
+      "id": "2026-12-16-consensus-unchanged",
+      "date": "2026-12-16",
+      "logged": "2026-12-25",
+      "title": "Brokers have not cut: consensus FY29E EPS still ₹109",
+      "type": "Broker estimates",
+      "thesis": 2,
+      "stance": "neutral",
+      "weight": "Low",
+      "why": "Our case needs brokers to cut their forecasts. Nine days after entry none had, which is what we expected before the February results. No broker changed its target in December on the public lists we checked.",
+      "source": "LSEG consensus, 16 Dec 2026; Trendlyne broker list, 24 Dec 2026",
+      "url": "https://trendlyne.com/equity/1124672/KAYNES/kaynes-technology-india-ltd/"
+    },
+    {
+      "id": "2026-12-16-futures-crowded",
+      "date": "2026-12-16",
+      "logged": "2026-12-25",
+      "title": "The short is not a lonely trade: futures open interest is about 7% of shares",
+      "type": "Market positioning",
+      "thesis": 0,
+      "stance": "against",
+      "weight": "Low",
+      "why": "The January future traded below the December one (₹2,538 against ₹2,585), so holding the short through futures costs money each month, and other traders are already short. This is a risk to the trade, not to the theses.",
+      "source": "LSEG futures chain for Kaynes, 16 Dec 2026 (delayed prices)",
+      "url": ""
+    },
+    {
+      "id": "2026-12-25-vishay-not-signed",
+      "date": "2026-12-25",
+      "logged": "2026-12-25",
+      "title": "Checked: no final agreement with Vishay reported yet",
+      "type": "Check, nothing new",
+      "thesis": 4,
+      "stance": "neutral",
+      "weight": "Low",
+      "why": "Vishay signed a binding term sheet on 12 November to buy 49% of the chip unit for US$56.4m. Management said the final agreement would take two to three months. Nothing further has been filed or reported, which is in line with that timetable.",
+      "source": "Vishay Form 8-K, 12 Nov 2026; news search, 25 Dec 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000103730/000010373026000083/vsh-20261112.htm"
+    }
+  ],
+  "tests": [
+    {
+      "when": "Early Feb 2027",
+      "thesis": 2,
+      "test": "Q3 FY27 profit",
+      "we": "About ₹36cr",
+      "they": "About ₹115cr implied by consensus",
+      "result": "",
+      "verdict": "pending"
+    },
+    {
+      "when": "Early Feb 2027",
+      "thesis": 4,
+      "test": "Plan for the sale of the meter installation arm",
+      "we": "No view on timing",
+      "they": "Plan promised at the February call",
+      "result": "",
+      "verdict": "pending"
+    },
+    {
+      "when": "Jan to Mar 2027",
+      "thesis": 4,
+      "test": "Final agreement with Vishay",
+      "we": "Term sheet only so far",
+      "they": "Expected within two to three months of November",
+      "result": "Not signed as of 25 Dec 2026",
+      "verdict": "pending"
+    },
+    {
+      "when": "Mar 2027",
+      "thesis": 3,
+      "test": "Total debt",
+      "we": "₹1,971cr without a sale",
+      "they": "Below ₹1,000cr",
+      "result": "",
+      "verdict": "pending"
+    },
+    {
+      "when": "Mar 2027",
+      "thesis": 3,
+      "test": "Meter bills unpaid",
+      "we": "₹930cr",
+      "they": "Below ₹750cr before new orders",
+      "result": "",
+      "verdict": "pending"
+    },
+    {
+      "when": "May 2027",
+      "thesis": 2,
+      "test": "FY27 earnings per share",
+      "we": "₹25.1",
+      "they": "₹48.3 consensus",
+      "result": "",
+      "verdict": "pending"
+    },
+    {
+      "when": "May 2027",
+      "thesis": 2,
+      "test": "FY27 revenue from the two new plants",
+      "we": "₹100cr",
+      "they": "₹450 to 500cr",
+      "result": "PCB plant ready 24 Dec; rollout due Jan to Mar 2027",
+      "verdict": "pending"
+    },
+    {
+      "when": "May 2027",
+      "thesis": 1,
+      "test": "FY27 core EMS growth",
+      "we": "35%",
+      "they": "More than 30%",
+      "result": "",
+      "verdict": "pending"
+    },
+    {
+      "when": "About Aug 2027",
+      "thesis": 3,
+      "test": "First full audit by the new auditor",
+      "we": "Risk of further disclosure",
+      "they": "Clean-up is done",
+      "result": "",
+      "verdict": "pending"
+    },
+    {
+      "when": "About Nov 2027",
+      "thesis": 3,
+      "test": "Pledge of no share placement for 12 months",
+      "we": "Pending",
+      "they": "Made 16 Nov 2026",
+      "result": "",
+      "verdict": "pending"
+    }
+  ],
+  "wrongIf": [
+    {
+      "signal": "Two quarters in a row of positive free cash flow",
+      "seen": false
+    },
+    {
+      "signal": "Core EMS margin above 14% without meters",
+      "seen": false
+    },
+    {
+      "signal": "The new plants deliver ₹450 to 500cr of revenue in FY27",
+      "seen": false
+    }
+  ],
+  "prices": [
+    [
+      "2026-12-07",
+      2723.0
+    ],
+    [
+      "2026-12-08",
+      2743.0
+    ],
+    [
+      "2026-12-09",
+      2715.0
+    ],
+    [
+      "2026-12-10",
+      2720.0
+    ],
+    [
+      "2026-12-11",
+      2696.6
+    ],
+    [
+      "2026-12-14",
+      2658.0
+    ],
+    [
+      "2026-12-15",
+      2622.0
+    ],
+    [
+      "2026-12-16",
+      2605.0
+    ],
+    [
+      "2026-12-17",
+      2595.9
+    ],
+    [
+      "2026-12-18",
+      2624.9
+    ],
+    [
+      "2026-12-21",
+      2632.0
+    ],
+    [
+      "2026-12-22",
+      2588.0
+    ],
+    [
+      "2026-12-23",
+      2694.0
+    ],
+    [
+      "2026-12-24",
+      2709.0
+    ]
+  ],
+  "priceSource": "NSE closing prices via Yahoo Finance."
+}
