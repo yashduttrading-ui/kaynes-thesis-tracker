@@ -1,0 +1,96 @@
+{
+ "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour; items never change once listed.",
+ "generated_utc": "2026-12-25T07:10:47Z",
+ "prices": [
+  [
+   "2026-12-07",
+   2723.0
+  ],
+  [
+   "2026-12-11",
+   2696.6
+  ],
+  [
+   "2026-12-14",
+   2658.0
+  ],
+  [
+   "2026-12-15",
+   2622.0
+  ],
+  [
+   "2026-12-16",
+   2605.0
+  ],
+  [
+   "2026-12-17",
+   2595.9
+  ],
+  [
+   "2026-12-18",
+   2624.9
+  ],
+  [
+   "2026-12-21",
+   2632.0
+  ],
+  [
+   "2026-12-22",
+   2588.0
+  ],
+  [
+   "2026-12-23",
+   2694.0
+  ],
+  [
+   "2026-12-24",
+   2709.0
+  ]
+ ],
+ "filings": [
+  {
+   "ref": "filing:108269",
+   "published_utc": "2026-12-24T13:51:58Z",
+   "published_india": "24 Dec 2026, 19:21 India time",
+   "type": "announcement",
+   "title": "Press Release: Kaynes Technology India Limited has informed the Exchange regarding a press release dated December 24, 2026, titled \"Kaynes Technology India Limited has announced the readiness for production of its new Printed Circuit Board (PCB) manufacturing facility, operated through its wholly owned subsidiary,",
+   "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_24122026192041_PressreleasePlant.pdf",
+   "source": "NSE company announcements"
+  }
+ ],
+ "broker_changes": [
+  {
+   "ref": "broker:2026-12-23T17:04:59Z",
+   "seen_utc": "2026-12-23T17:04:59Z",
+   "seen_india": "23 Dec 2026, 22:34 India time",
+   "note": "Seen at this time by a daily snapshot; the change happened on or shortly before it.",
+   "changes": [
+    {
+     "what": "Analysts covering the stock",
+     "from": 19.0,
+     "to": 20.0
+    },
+    {
+     "what": "Analysts rating it a hold",
+     "from": 4.0,
+     "to": 5.0
+    },
+    {
+     "what": "Average price target (rupees)",
+     "from": 3101.05,
+     "to": 3075.0
+    }
+   ]
+  }
+ ],
+ "broker_now": {
+  "Analysts covering the stock": 20.0,
+  "Analysts rating it a buy": 5.0,
+  "Analysts rating it a hold": 5.0,
+  "Analysts rating it a sell": 10.0,
+  "Average price target (rupees)": 3075.0,
+  "Highest price target (rupees)": 4015.0,
+  "Lowest price target (rupees)": 2380.0
+ },
+ "next_results_date": "2027-02-02"
+}
