@@ -42,6 +42,21 @@
   ],
   "items": [
     {
+      "id": "2026-12-23-broker-snapshot",
+      "date": "2026-12-23",
+      "logged": "2026-12-25",
+      "loggedAt": "2026-12-25T13:32:26Z",
+      "title": "Broker consensus moves slightly: one more analyst, one more hold, average target down to ₹3,075",
+      "type": "Broker estimates",
+      "thesis": 2,
+      "stance": "neutral",
+      "weight": "Low",
+      "why": "The number of analysts covering the stock rose from 19 to 20 and holds from 4 to 5, while buys (5) and sells (10) did not change. The average price target slipped from ₹3,101 to ₹3,075, about 0.8%. This is a small shift and the snapshot shows no change to earnings estimates, so it neither supports nor weakens the case that consensus is too high.",
+      "source": "Broker consensus snapshot, first seen 23 Dec 2026, 22:34 India time",
+      "url": "",
+      "ref": "broker:2026-12-23T17:04:59Z"
+    },
+    {
       "id": "2026-12-24-pcb-plant-ready",
       "date": "2026-12-24",
       "logged": "2026-12-25",
@@ -121,7 +136,38 @@
     }
   ],
   "seen": {
-    "filing:108269": "2026-12-24-pcb-plant-ready"
+    "filing:108269": "2026-12-24-pcb-plant-ready",
+    "nse:106897805": "skip: same event as 2026-12-24-pcb-plant-ready",
+    "broker:2026-12-23T17:04:59Z": "2026-12-23-broker-snapshot",
+    "news:dWJCanVEX1VlT0hMV2NBZzRn": "skip: sector round-up that only mentions the share price",
+    "news:sdDZtVkd1OWFpbld3OGNVM3g": "skip: machine-written analysis or statistics page",
+    "news:RnZBS1lIQWJRNWNmaWdWYkpO": "skip: machine-written analysis or statistics page",
+    "news:xvM3M0RklEaTRfcWNldVd6dg": "skip: list of stocks under a trading ban",
+    "news:TNzBSY3ladGUtYmhHWFB6a3c": "skip: list of stocks under a trading ban",
+    "news:JSZ2RERDFLT1JucGJiWHFGQQ": "skip: sector round-up that only mentions the share price",
+    "news:ickxCR0M4bTlJWDlMMXQ0dXc": "skip: machine-written analysis or statistics page",
+    "news:cUtkdDlnZmIwUXV6aEp3VEJB": "skip: sector round-up that only mentions the share price",
+    "news:RqR3JnZmJ5OUcxcnZscE1SWg": "skip: machine-written analysis or statistics page",
+    "news:oMF91eG81NDVsZ3ZlNXVtSDA": "skip: machine-written analysis or statistics page",
+    "news:IRVVTX1BiSWRZN2NyVW96VnM": "skip: machine-written analysis or statistics page",
+    "news:QbUVRZDNydmR0d2NDWS1jNzQ": "skip: could not read the article",
+    "news:3UTZzR3FfUm5qMVNLRTZaQ1E": "skip: machine-written analysis or statistics page",
+    "news:UmZoQU95SGFEMWhxOG9hWWJn": "skip: machine-written analysis or statistics page",
+    "news:FX2xFV3BBTW15bnM3Z3dEclE": "skip: machine-written analysis or statistics page",
+    "news:4N0pQdkhwZEt6b01scjRSSnc": "skip: could not read the article",
+    "news:2cjAxZmtpbTJvYlFxS3EtMzE": "skip: could not read the article",
+    "news:mWmM0VnNsbGtvUUxQc19rN2Y": "skip: could not read the article",
+    "news:htS2JCZHZIcXpEM09waGFhOA": "skip: could not read the article",
+    "news:VnNpRmd3LTEwUVplay1HZnJR": "skip: could not read the article",
+    "news:RmYwWjNhZFBlaFFYVld0WGpn": "skip: could not read the article",
+    "news:QjI3RVZ1VXcwVUtGaEUycmFB": "skip: could not read the article",
+    "news:psay1yQUE1ekNhVXlLeGMwMw": "skip: machine-written analysis or statistics page",
+    "news:MwWXJkZkJvSWk3U0NDWFdFMA": "skip: could not read the article",
+    "news:0ZmNiSGc3bENHOXl6UkJkQXc": "skip: same event as 2026-12-24-pcb-plant-ready",
+    "news:NEVjVVY3d0VuM1hzbE5zMEZR": "skip: same event as 2026-12-24-pcb-plant-ready",
+    "news:b0V6UzA3aXF3U3pSS0J2S3Yw": "skip: same event as 2026-12-24-pcb-plant-ready",
+    "news:MVBCVER4dGU2U1NrNXl0blZN": "skip: same event as 2026-12-24-pcb-plant-ready",
+    "news:NjFxOF95Vk5IYTRxMEJmaFhn": "skip: same event as 2026-12-24-pcb-plant-ready"
   },
   "tests": [
     {
