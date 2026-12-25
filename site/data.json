@@ -120,6 +120,9 @@
       "url": "https://www.sec.gov/Archives/edgar/data/0000103730/000010373026000083/vsh-20261112.htm"
     }
   ],
+  "seen": {
+    "filing:108269": "2026-12-24-pcb-plant-ready"
+  },
   "tests": [
     {
       "when": "Early Feb 2027",
@@ -284,5 +287,5 @@
       2709.0
     ]
   ],
-  "priceSource": "NSE closing prices via Yahoo Finance."
+  "priceSource": "NSE closing prices."
 }

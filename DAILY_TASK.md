@@ -6,22 +6,40 @@ The only file you change is `site/data.json`. Never change any other file.
 
 ## Steps
 
-1. Read `site/data.json`. Note the last price date, the newest entries and the dated tests.
-2. Collect what is new since the last update (see Sources).
-3. Add prices for every NSE trading day missing from `prices`, oldest first, as `["YYYY-MM-DD", close]`. Closing prices only. Never add today's price while the market is still open (NSE closes 15:30 India time). If you cannot get a close from a source you trust, add nothing.
-4. Add one entry to `items` for each new piece of evidence (see Entries). Put new entries at the top of the list.
+1. Read `site/data.json`. Note the last price date, the newest entries, the `seen` list and the dated tests.
+2. Read `inbox/desk.json` (see The inbox). It is the source for prices, company filings and broker numbers.
+3. Add prices: every row in the inbox's `prices` dated after the last row in `site/data.json`, oldest first, copied exactly. Never take a price from anywhere else, and never add a date older than the last one already there.
+4. Deal with every inbox item whose `ref` is not yet in `seen` (see The inbox). Then search the news (see News). Add one entry to `items` for each new piece of evidence (see Entries). Put new entries at the top of the list.
 5. If a dated test's date has arrived and the company has published the number, fill in that test's `result` and `verdict` (see Tests).
 6. Set `updated` to today's date in India time.
 7. Run `python3 tools/check.py site/data.json <(git show HEAD:site/data.json)`. Fix anything it rejects. Do not weaken or edit the checker.
-8. Commit with the message `Daily update YYYY-MM-DD: N new entries` and push to `main`. If the push to `main` is refused, push the same commit to a new branch named `claude/daily-YYYY-MM-DD`; it is checked and published from there automatically.
+8. Commit with the message `Daily update YYYY-MM-DD: N new entries` and push to `main`. If the push is refused because `main` has moved on (the inbox is saved there every hour), run `git pull --rebase origin main` and push again. If the push to `main` is still refused, push the same commit to a new branch named `claude/daily-YYYY-MM-DD`; it is checked and published from there automatically.
 
 If there is nothing new at all (no new price, no new evidence), still set `updated`, commit and push, so the page shows it was checked.
 
-## Sources
+End with a short final message: what you added, what you skipped and why, and anything you could not do.
 
-- Prices: fetch `https://query1.finance.yahoo.com/v8/finance/chart/KAYNES.NS?range=1mo&interval=1d` and convert the timestamps to India dates. Cross-check the latest close against one other page (for example Trendlyne or Screener) when you can.
-- Company filings and broker changes: `https://trendlyne.com/equity/1124672/KAYNES/kaynes-technology-india-ltd/` lists exchange filings, bulk deals and broker targets with dates. Open the filing itself where a link is given.
-- News: search the web for "Kaynes Technology" plus the current month and year, and for each open test (Vishay agreement, smart meter receivables, meter arm sale, OSAT, PCB, auditor, QIP, results date).
+## The inbox
+
+`inbox/desk.json` is written every hour by a machine that collects NSE data around the clock. It holds raw material only; you do the judging. You never change this file.
+
+- `prices`: NSE closing prices, one row per trading day. A missing day means no trustworthy close was collected; leave it missing.
+- `filings`: the company's announcements on the exchange. `published_utc` is the exchange's own publish time.
+- `broker_changes`: each time the number of analysts, the buy, hold and sell counts or the price targets moved. `seen_utc` is when the change was first seen, so the change itself happened on or shortly before that time. `broker_now` is the current picture.
+- `generated_utc`: when the inbox was last written. If it is more than 36 hours old, add no prices and say so in your final message.
+
+Every filing and broker change has a `ref`. For each `ref` not yet in `seen` you must do one of two things, so that nothing is handled twice and nothing is silently dropped:
+
+- Log it: add an entry with `"ref": "<the ref>"` and `"published": "<its published_utc or seen_utc>"`, and add `"<the ref>": "<the entry id>"` to `seen`.
+- Skip it: add `"<the ref>": "skip: <short reason>"` to `seen`. Skip only what has no bearing on any thesis or on the trade (for example a routine trading-window notice or a duplicate copy of a filing already logged).
+
+Never change or remove a line already in `seen`.
+
+For a filing, the inbox gives the title and a link to the exchange's copy. Search the web for the announcement to learn what it says before you tag it. If you cannot find out what it says, log it as neutral, say plainly in `why` that only the title was read, and do not guess the content.
+
+## News
+
+- Search the web for "Kaynes Technology" plus the current month and year, and for each open test (Vishay agreement, smart meter receivables, meter arm sale, OSAT, PCB, auditor, QIP, results date).
 - Sector: smart meter programme (RDSS) payment and installation news, Indian electronics manufacturing peers' results where they say something about margins.
 
 Use only what a source actually says. Never fill a gap from memory. Ignore anything dated before the newest entry already in the log unless it was missed. Ignore "share price target" pages written by machines, technical-analysis calls and undated articles.
@@ -35,6 +53,7 @@ Each entry needs every field:
   "id": "YYYY-MM-DD-short-slug",
   "date": "YYYY-MM-DD",
   "logged": "YYYY-MM-DD",
+  "loggedAt": "YYYY-MM-DDTHH:MM:SSZ",
   "title": "One plain sentence saying what happened",
   "type": "Exchange filing | News | Broker estimates | Price move | Results | Credit rating | Market positioning | Check, nothing new",
   "thesis": 2,
@@ -46,7 +65,9 @@ Each entry needs every field:
 }
 ```
 
-- `date` is when it happened. `logged` is today. `id` must be new.
+- `date` is when it happened, as an India date. `id` must be new.
+- `loggedAt` is the time right now in UTC: run `date -u +%Y-%m-%dT%H:%M:%SZ` and copy it. `logged` is the India date of that same moment (UTC plus 5 hours 30 minutes). The checker rejects a time that is not now.
+- An entry that comes from the inbox also carries `"ref"` and `"published"` (see The inbox). An entry from a news search may carry `"published"` only if the article states its exact publish time; otherwise leave it out.
 - `thesis` is 1 to 4 (read the claims in `theses`), or 0 when it is about the trade itself (price, positioning, the stop) and not a thesis.
 - `stance`: "for" means it supports the SHORT (bad news for Kaynes's earnings, cash or valuation). "against" means it hurts the short. "neutral" means relevant but it does not move the case either way.
 - Be even-handed. Evidence against the short must be logged as readily as evidence for it. Do not stretch a neutral item into support. If you are unsure, use neutral and say why.

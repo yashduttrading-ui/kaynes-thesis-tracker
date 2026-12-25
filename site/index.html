@@ -80,6 +80,22 @@ section { display: flex; flex-direction: column; gap: 18px; }
 
 /* Theses */
 .theses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.moves { border: 1px solid var(--border); border-radius: 20px; padding: 8px 20px 14px; }
+.move { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr) 56px; gap: 16px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border); }
+.move .name { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.move .name b { font-size: 15px; font-weight: 600; line-height: 1.3; }
+.move .plot { position: relative; height: 64px; }
+.move .plot svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; overflow: visible; }
+.move .plot i { position: absolute; width: 10px; height: 10px; border-radius: 50%; border: 2px solid #fff; transform: translate(-50%, -50%); }
+.move .score { font-size: 20px; font-weight: 600; text-align: right; }
+.move .score.up { color: var(--teal-text); } .move .score.down { color: var(--red); }
+.moves .axis { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr) 56px; gap: 16px; padding-top: 8px; font-size: 12.5px; color: var(--faint); }
+.moves .axis div { display: flex; justify-content: space-between; }
+@media (max-width: 640px) {
+  .move, .moves .axis { grid-template-columns: minmax(0, 1fr) 48px; }
+  .move .name { grid-column: 1 / -1; }
+  .moves .axis > span:first-child { display: none; }
+}
 .thesis { border: 1px solid var(--border); border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
 .thesis .row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
 .thesis p { margin: 0; color: var(--muted); font-size: 15px; }
@@ -164,6 +180,14 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
     <div class="theses" id="theses"></div>
   </section>
 
+  <section aria-labelledby="h-moves">
+    <div class="sechead">
+      <h2 id="h-moves">How each thesis has moved</h2>
+      <p class="sub">The running score since the call. Evidence for the short moves a line up, evidence against moves it down. A thesis changes status when its line reaches the dashed line at +3 or −3.</p>
+    </div>
+    <div class="moves" id="moves"></div>
+  </section>
+
   <section aria-labelledby="h-feed">
     <div class="sechead">
       <h2 id="h-feed">Evidence log</h2>
@@ -195,7 +219,7 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
   </section>
 
   <div class="notes">
-    <p><strong>How this page works.</strong> Each morning new Kaynes filings, news, broker changes and prices are collected. An AI model (Claude) tags each one against the four theses and writes the reason. Yash Dutt reviews the tags and can overrule them. The date an entry was logged is shown beside it.</p>
+    <p><strong>How this page works.</strong> Company filings on the exchange, closing prices and broker numbers are collected around the clock, and the news is searched each morning. An AI model (Claude) tags each new item against the four theses and writes the reason. Yash Dutt reviews the tags and can overrule them. Each entry shows when its source was published and the time it was logged here. Every update is also saved to a public record that keeps its own time stamp, so an entry cannot be backdated.</p>
     <p><strong>How a thesis status is set.</strong> High evidence counts 3, Medium 2, Low 1. A thesis is marked as strengthening or weakening once the net score reaches 3 either way. Until then it reads "No change yet".</p>
     <p><strong>What this is.</strong> A student competition pitch by I-Circle (Investment Circle, HKUST), followed in public to see whether the reasoning holds. It is a paper position. Nothing here is investment advice.</p>
   </div>
@@ -206,6 +230,10 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
   var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   function d(s) { var p = s.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); }
   function fmtDate(s, year) { var x = d(s); return x.getUTCDate() + ' ' + MONTHS[x.getUTCMonth()] + (year ? ' ' + x.getUTCFullYear() : ''); }
+  function fmtTime(iso) { // exact time, shown in India time
+    var x = new Date(new Date(iso).getTime() + 330 * 60000), h = x.getUTCHours(), m = x.getUTCMinutes();
+    return x.getUTCDate() + ' ' + MONTHS[x.getUTCMonth()] + ' ' + x.getUTCFullYear() + ', ' + ((h + 11) % 12 + 1) + ':' + (m < 10 ? '0' : '') + m + (h < 12 ? ' am' : ' pm') + ' IST';
+  }
   function rs(n) { return '₹' + Math.round(n).toLocaleString('en-IN'); }
   function pct(n) { return (n >= 0 ? '+' : '−') + Math.abs(n).toFixed(1) + '%'; }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -250,6 +278,7 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
     cap(price, 'now', rs(price), 'down');
 
     drawChart(D);
+    drawMoves(D);
 
     // Theses
     D.theses.forEach(function (t) {
@@ -270,7 +299,8 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
     });
 
     // Feed with filters
-    var items = D.items.slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+    function key(i) { return i.published || (i.date + 'T00:00:00Z'); }
+    var items = D.items.slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : key(a) < key(b) ? 1 : key(a) > key(b) ? -1 : 0; });
     var filter = 'all';
     var opts = [['all', 'All (' + items.length + ')']].concat(['for', 'against', 'neutral'].map(function (s) {
       return [s, STANCE[s] + ' (' + items.filter(function (i) { return i.stance === s; }).length + ')'];
@@ -298,7 +328,8 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
         src.appendChild(document.createTextNode(i.type + ' · '));
         if (i.url) { var a = el('a', null, i.source); a.href = i.url; a.target = '_blank'; a.rel = 'noopener'; src.appendChild(a); }
         else src.appendChild(document.createTextNode(i.source));
-        src.appendChild(document.createTextNode(' · logged ' + fmtDate(i.logged, true)));
+        if (i.published) src.appendChild(document.createTextNode(' · published ' + fmtTime(i.published)));
+        src.appendChild(document.createTextNode(' · logged ' + (i.loggedAt ? fmtTime(i.loggedAt) : fmtDate(i.logged, true))));
         card.appendChild(src); box.appendChild(card);
       });
     }
@@ -322,6 +353,34 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
       var p = el('span', 'pill ' + (w.seen ? 'against' : 'neutral'), w.seen ? 'Seen' : 'Not seen'); p.style.alignSelf = 'flex-start';
       b.appendChild(p); $('wrong').appendChild(b);
     });
+  }
+
+  // Running score per thesis: a step line from the day of the call to the last update
+  function drawMoves(D) {
+    var NS = 'http://www.w3.org/2000/svg', box = $('moves'), t0 = d(D.call.entryDate).getTime(), t1 = Math.max(d(D.updated).getTime(), t0 + 86400000);
+    function xp(day) { return Math.max(0, Math.min(100, (d(day).getTime() - t0) / (t1 - t0) * 100)); }
+    var rows = D.theses.map(function (t) { return [t.id, 'Thesis ' + t.id, t.name]; }).concat([[0, 'The trade', 'Price and positioning']]);
+    rows.forEach(function (r) {
+      var its = D.items.filter(function (i) { return i.thesis === r[0]; }).sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+      var score = 0, steps = its.map(function (i) { score += (i.stance === 'for' ? 1 : i.stance === 'against' ? -1 : 0) * (W[i.weight] || 1); return [i, score]; });
+      var top = Math.max(4, Math.max.apply(null, steps.map(function (s) { return Math.abs(s[1]); }).concat([0])) + 1);
+      function yp(v) { return (top - v) / (2 * top) * 100; }
+      var row = el('div', 'move'), name = el('div', 'name'); name.appendChild(el('span', 'label', r[1])); name.appendChild(el('b', null, r[2])); row.appendChild(name);
+      var plot = el('div', 'plot'), svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 100 100'); svg.setAttribute('preserveAspectRatio', 'none');
+      svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', r[1] + ': running score ' + score + ' from ' + its.length + ' pieces of evidence');
+      function line(y, color, dash, w) { var l = document.createElementNS(NS, 'line'); l.setAttribute('x1', 0); l.setAttribute('x2', 100); l.setAttribute('y1', y); l.setAttribute('y2', y); l.setAttribute('stroke', color); l.setAttribute('stroke-width', w); l.setAttribute('vector-effect', 'non-scaling-stroke'); if (dash) l.setAttribute('stroke-dasharray', dash); svg.appendChild(l); }
+      line(yp(0), '#c9d3dc', '', 1); line(yp(3), '#46ad96', '4 4', 1); line(yp(-3), '#b8432f', '4 4', 1);
+      var pts = '0,' + yp(0), prev = 0;
+      steps.forEach(function (s) { var x = xp(s[0].date); pts += ' ' + x + ',' + yp(prev) + ' ' + x + ',' + yp(s[1]); prev = s[1]; });
+      pts += ' 100,' + yp(prev);
+      var pl = document.createElementNS(NS, 'polyline'); pl.setAttribute('points', pts); pl.setAttribute('fill', 'none'); pl.setAttribute('stroke', '#1f4262'); pl.setAttribute('stroke-width', 2.2); pl.setAttribute('stroke-linejoin', 'round'); pl.setAttribute('vector-effect', 'non-scaling-stroke'); svg.appendChild(pl);
+      plot.appendChild(svg);
+      steps.forEach(function (s) { var m = el('i', 'dot ' + s[0].stance); m.style.left = xp(s[0].date) + '%'; m.style.top = yp(s[1]) + '%'; m.title = fmtDate(s[0].date) + ': ' + s[0].title; plot.appendChild(m); });
+      row.appendChild(plot);
+      row.appendChild(el('span', 'score ' + (score > 0 ? 'up' : score < 0 ? 'down' : ''), (score > 0 ? '+' : score < 0 ? '−' : '') + Math.abs(score)));
+      box.appendChild(row);
+    });
+    var axis = el('div', 'axis'), mid = el('div'); axis.appendChild(el('span')); mid.appendChild(el('span', null, fmtDate(D.call.entryDate, true))); mid.appendChild(el('span', null, fmtDate(D.updated, true))); axis.appendChild(mid); axis.appendChild(el('span')); box.appendChild(axis);
   }
 
   function drawChart(D) {

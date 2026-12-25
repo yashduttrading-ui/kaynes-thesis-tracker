@@ -8,6 +8,8 @@ With OLD_FILE it also enforces the rules of the page:
   - log entries are only ever added, never edited or removed
   - past prices never change
   - a dated test keeps its wording; only "result" and "verdict" may be filled in
+  - every new entry carries the time it was logged, and that time must be now
+  - the "seen" list (inbox items already dealt with) is only ever added to
 Prints the titles of new High entries as lines starting with "HIGH: ".
 Exit code 0 = fine, 1 = rejected.
 """
@@ -36,10 +38,25 @@ def day(s, what):
         return None
 
 
+def moment(s, what):
+    try:
+        m = dt.datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        if m.tzinfo is None:
+            raise ValueError
+        return m
+    except Exception:
+        bad(f"{what}: '{s}' is not a time like 2026-12-26T02:01:00Z")
+        return None
+
+
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+
+
 def main():
     new = json.load(open(sys.argv[1], encoding="utf-8"))
     old = json.load(open(sys.argv[2], encoding="utf-8")) if len(sys.argv) > 2 else None
-    today = dt.datetime.now(dt.timezone.utc).date() + dt.timedelta(days=1)  # allow for time zones ahead of UTC
+    now = dt.datetime.now(dt.timezone.utc)
+    today = now.date() + dt.timedelta(days=1)  # allow for time zones ahead of UTC
 
     for key in ["updated", "call", "theses", "items", "tests", "wrongIf", "prices", "priceSource"]:
         if key not in new:
@@ -82,8 +99,23 @@ def main():
                 bad(f"entry {label}: no long dashes in '{f}'")
         if len(it["why"]) > 600:
             bad(f"entry {label}: reason is over 600 characters")
+        for f in ["published", "loggedAt"]:
+            if f in it:
+                m = moment(it[f], f"entry {label} {f}")
+                if m and m > now + dt.timedelta(minutes=15):
+                    bad(f"entry {label}: {f} is in the future")
+        if "ref" in it and new.get("seen", {}).get(it["ref"]) != it["id"]:
+            bad(f"entry {label}: its inbox item '{it['ref']}' must be listed in 'seen' against this entry")
         if "corrects" in it and it["corrects"] not in {i.get("id") for i in new["items"]}:
             bad(f"entry {label}: 'corrects' points at an entry that does not exist")
+
+    seen_list = new.get("seen", {})
+    if not isinstance(seen_list, dict) or not all(isinstance(k, str) and isinstance(v, str) and v.strip() for k, v in seen_list.items()):
+        bad("'seen' must map each inbox item to an entry id or to 'skip: reason'")
+        seen_list = {}
+    for ref, value in seen_list.items():
+        if not errors and not value.startswith("skip: ") and value not in seen:
+            bad(f"'seen' item {ref} points at an entry that does not exist")
 
     last = None
     for row in new["prices"]:
@@ -121,6 +153,18 @@ def main():
         elif n != o:
             bad(f"entry {o['id']} was edited; add a correction entry instead")
     added = [i for i in new["items"] if i.get("id") not in {o["id"] for o in old["items"]}]
+    for i in added:
+        if "loggedAt" not in i:
+            bad(f"entry {i.get('id')}: a new entry needs 'loggedAt', the time it was logged")
+            continue
+        m = moment(i["loggedAt"], f"entry {i.get('id')} loggedAt")
+        if m and now - m > dt.timedelta(hours=36):
+            bad(f"entry {i.get('id')}: 'loggedAt' must be the time of this update, not an earlier one")
+        if m and i.get("logged") != m.astimezone(IST).date().isoformat():
+            bad(f"entry {i.get('id')}: 'logged' must be the India date of 'loggedAt'")
+    for ref, value in old.get("seen", {}).items():
+        if new.get("seen", {}).get(ref) != value:
+            bad(f"'seen' item {ref} was changed or removed")
     if len(added) > MAX_NEW_ITEMS:
         bad(f"{len(added)} new entries in one update; the limit is {MAX_NEW_ITEMS}")
 

@@ -9,3 +9,9 @@ In December 2026 a team from Investment Circle, HKUST pitched a short on Kaynes 
 - An AI model (Claude) adds entries each morning by following `DAILY_TASK.md`. Each update must pass `tools/check.py` before it goes live.
 
 This is a paper position from a student competition. Nothing here is investment advice.
+
+Where the data comes from:
+
+- `tools/desk_inbox.py` runs every hour on a home server that hosts a private research database. It writes `inbox/desk.json`: NSE closing prices, the company's exchange announcements with the exchange's publish time, and each change in broker numbers. It tags nothing.
+- The daily task reads the inbox, searches the news, tags what is new and adds it to `site/data.json`. `seen` in that file lists every inbox item already dealt with, logged or skipped with a reason.
+- `.github/workflows/inbox-watch.yml` sends a phone alert if the inbox stops arriving.

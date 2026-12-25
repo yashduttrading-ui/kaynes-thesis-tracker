@@ -1,0 +1,31 @@
+name: Inbox watch
+
+# Once a day: if the hourly inbox has stopped arriving, send a phone alert.
+on:
+  schedule:
+    - cron: "40 0 * * *"   # 06:10 India time, before the daily update
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Alert if the inbox is more than 36 hours old
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          age=$(python3 -c "
+          import json, datetime as dt
+          g = json.load(open('inbox/desk.json'))['generated_utc']
+          then = dt.datetime.fromisoformat(g.replace('Z', '+00:00'))
+          print(int((dt.datetime.now(dt.timezone.utc) - then).total_seconds() // 3600))")
+          echo "Inbox is $age hours old"
+          if [ "$age" -gt 36 ] && [ -n "$NTFY_TOPIC" ]; then
+            curl -s -H "Title: Kaynes tracker: data has stopped arriving" \
+              -d "The inbox was last written $age hours ago. Prices and filings are not updating." \
+              "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+          fi
