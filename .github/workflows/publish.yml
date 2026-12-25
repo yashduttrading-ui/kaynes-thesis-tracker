@@ -95,6 +95,15 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Ask the Internet Archive to keep a dated copy of the page and the record
+        continue-on-error: true
+        run: |
+          # an outside time stamp that nobody on this project controls
+          for url in "https://kaynes.avanisai.com/" "https://kaynes.avanisai.com/data.json"; do
+            code=$(curl -s -m 120 -o /dev/null -w "%{http_code}" "https://web.archive.org/save/$url" || true)
+            echo "$url -> $code"
+            sleep 10
+          done
       - name: Phone alert for High entries
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
