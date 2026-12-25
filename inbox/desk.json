@@ -1,10 +1,24 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour; items never change once listed.",
- "generated_utc": "2026-12-25T07:10:47Z",
+ "generated_utc": "2026-12-25T13:21:29Z",
+ "problems": [],
+ "price_source": "NSE official closing prices",
  "prices": [
   [
    "2026-12-07",
    2723.0
+  ],
+  [
+   "2026-12-08",
+   2743.0
+  ],
+  [
+   "2026-12-09",
+   2715.0
+  ],
+  [
+   "2026-12-10",
+   2720.0
   ],
   [
    "2026-12-11",
@@ -49,13 +63,18 @@
  ],
  "filings": [
   {
-   "ref": "filing:108269",
+   "ref": "nse:106897805",
    "published_utc": "2026-12-24T13:51:58Z",
    "published_india": "24 Dec 2026, 19:21 India time",
-   "type": "announcement",
-   "title": "Press Release: Kaynes Technology India Limited has informed the Exchange regarding a press release dated December 24, 2026, titled \"Kaynes Technology India Limited has announced the readiness for production of its new Printed Circuit Board (PCB) manufacturing facility, operated through its wholly owned subsidiary,",
+   "type": "Press Release",
+   "title": "Press Release: Kaynes Technology India Limited has informed the Exchange regarding a press release dated December 24, 2026, titled \"Kaynes Technology India Limited has announced the readiness for production of its new Printed Circuit Board (PCB) manufacturing facility, operated through its wholly owned subsidiary, Kaynes Circuits India Private Limited.",
    "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_24122026192041_PressreleasePlant.pdf",
-   "source": "NSE company announcements"
+   "source": "NSE company announcements",
+   "text": "December 24, 2026\nBSE Limited\nCorporate Relationship Dept.,\n14th floor, P. J. Tower,\nDalal Street, Fort\nMumbai - 400 001\nNational Stock Exchange of India Limited\nExchange Plaza, Plot no. C/1, G Block,\nBandra-Kurla Complex,\nBandra (E),\nMumbai - 400 051\nScrip Code: 543664\nScrip Symbol: KAYNES\nDear Sir/Madam,\nSubject: Intimation on press release titled “Kaynes Technology India Limited Announces\nReadiness to Commence PCB Manufacturing Operations Through Its Wholly Owned Subsidiary,\nKaynes Circuits India Private Limited.”\nPursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations,\n2015, please find enclosed the press release titled “Kaynes Technology India Limited has announced\nthe readiness for production of its new Printed Circuit Board (PCB) manufacturing facility,\noperated through its wholly owned subsidiary, Kaynes Circuits India Private Limited.”\nThe aforesaid information will also be\nhttps://www.kaynestechnology.co.in/\nmade available\non the Company's website at\nKindly take the above information on record.\nThanking You\nYours faithfully,\nFor Kaynes Technology India Limited\nsigned by\nADDEPALLI Digitally\nADDEPALLI SUDHASRI\n2026.12.24\nSUDHASRI Date:\n19:18:04 +05'30'\nSudhasri Addepalli\nCompany Secretary and Compliance Officer\nICSI Membership Number: 79832\nEncl.: As above\nKAYNES TECHNOLOGY INDIA LIMITED\nCIN: L29128KA2008PLC045825\nwebsite: www.kaynestechnology.co.in email ID: kaynestechcs@kaynestechnology.net\nH.O & Registered office: 23-25, Belagola, Food Industrial Estate Metagalli PO, Mysore 570016 India\nTelephone No: +91 8212582595\n\fKaynes Technology India Limited Announces Readiness to Commence PCB Manufacturing\nOperations Through Its Wholly Owned Subsidiary, Kaynes Circuits India Private Limited\nMysuru, India | 24 December 2026\nKaynes Technology India Limited, a leading provider of Electronics Manufacturing Services (EMS), today\nannounced the readiness for production of its new Printed Circuit Board (PCB) manufacturing facility,\noperated through its wholly owned subsidiary Kaynes Circuits India Private Limited.\nThe new manufacturing business is focused on the large-scale production of advanced Printed Circuit\nBoards (PCBs), positioning the Company to address the growing demand for high-quality, technologically\nadvanced\nPCB\nmanufacturing\ncapabilities\nin\nIndia\nand\nglobal\nmarkets.\nStrategic Significance:\nThe initiative seeks to address two important challenges in the global PCB supply chain:\n1.\n2.\nReducing India's import dependence: Strengthening domestic PCB manufacturing capabilities\nand supporting India's objective of developing a robust electronics manufacturing ecosystem.\nDiversifying global supply chains: Providing global Original Equipment Manufacturers (OEMs)\nwith an additional reliable and scalable source of advanced PCB manufacturing.\nCommercial rollout of the PCB manufacturing operations is scheduled during Q4 FY2027.\nAdvanced Manufacturing Capabilities:\nKaynes Circuits India Private Limited will support end-to-end PCB fabrication across a broad technology\nspectrum, including double-sided PCBs, multilayer PCBs of up to 40 layers and\nHigh-Density Interconnect (HDI) technologies.\nThe manufacturing capabilities include:\n•\n•\n•\n•\n•\n•\nFine-line technology with line width/spacing capabilities down to 2.5/2.5 mil, subject to final\nprocess qualification.\nLaser-drilled microvias of 75 µm or below.\nAdvanced interconnection structures, including blind vias, buried vias and via-in-pad.\nControlled impedance PCB fabrication.\nHigh-Tg and Radio Frequency (RF) material processing.\nPCB manufacturing in accordance with IPC-A-6012 Class 1, Class 2 and Class 3 requirements, as\napplicable.\nThese capabilities are intended to support the evolving requirements of OEMs across demanding\nelectronics applications requiring advanced interconnect technologies, high reliability and manufacturing\nscalability.\nKAYNES TECHNOLOGY INDIA LIMITED\nCIN: L29128KA2008PLC045825\nwebsite: www.kaynestechnology.co.in email ID: kaynestechcs@kaynestechnology.net\nH.O & Registered office: 23-25, Belagola, Food Industrial Estate Metagalli PO, Mysore 570016 India\nTelephone No: +91 8212582595\n\fManagement Commentary:\nCommenting on the development, Mr. Kumaran Subramaniam, Chief Executive Officer, Kaynes\nCircuits India Private Limited, said:\n\"Kaynes Circuits is being established to support advanced PCB fabrication requirements across doublesided, multilayer boards of up to 40 layers and High-Density Interconnect (HDI) technologies. Our\ncapabilities encompass fine-line technology, laser-drilled microvias, blind and buried vias, via-in-pad\nstructures, controlled impedance and the processing of High-Tg and RF materials.\nWith manufacturing capabilities aligned to IPC-A-6012 Class 1, Class 2 and Class 3 requirements, we aim\nto establish a scalable and technologically advanced PCB manufacturing platform serving both domestic\nand global customers.\"\nAbout Kaynes Technology India Limited:\nKaynes Technology India Limited is a leading integrated Electronics Manufacturing Services (EMS)\nprovider, offering end-to-end solutions across the electronics manufacturing value chain. The Company's\ncapabilities encompass design-led manufacturing, engineering, prototyping, assembly, testing and\nintegrated electronics manufacturing solutions for customers across multiple industry segments.\nCorporate Information\nKaynes Technology India Limited\nNSE Symbol: KAYNES\nBSE Scrip Code: 543664\nCIN: L29128KA2008PLC045825\nRegistered Office: 23-25, Belagola, Food Industrial Estate Metagalli PO, Mysore 570016 India\nWebsite: www.kaynestechnology.co.in\nFor further information, please contact:\nInvestor Relations\nKaynes Technology India Limited\nEmail: ir@kaynestechnology.net\nKAYNES TECHNOLOGY INDIA LIMITED\nCIN: L29128KA2008PLC045825\nwebsite: www.kaynestechnology.co.in email ID: kaynestechcs@kaynestechnology.net\nH.O & Registered office: 23-25, Belagola, Food Industrial Estate Metagalli PO, Mysore 570016 India\nTelephone No: +91 8212582595",
+   "text_note": "First 6000 characters of the document at most; open the link for the rest.",
+   "also": [
+    "filing:108269"
+   ]
   }
  ],
  "broker_changes": [
@@ -92,5 +111,268 @@
   "Highest price target (rupees)": 4015.0,
   "Lowest price target (rupees)": 2380.0
  },
+ "news": [
+  {
+   "ref": "news:dWJCanVEX1VlT0hMV2NBZzRn",
+   "published_utc": "2026-12-08T08:00:00Z",
+   "published_india": "8 Dec 2026, 13:30 India time",
+   "publisher": "The Economic Times",
+   "title": "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters - Small universe",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOd2RSeWx5dUh5WHBhNXRZUmk1d2ttbVVXeExEa21VdFBpLVJLczZUQktoWjQtbnFLa2x5VjFENy1xZXVHTUd2OTUwN3JGN3Z0MFk2Qy1RbVFPVi1pR1VlQ3hsMFlWY1FyWlFGR2VIaERqeWZQWXdJaEdOb2xUVFZ3V2VqbmtuazhmS2VKRHQtZFh5YzB2cWNjV2lhNlo2YlZLaGVwNjU5UGtqcldRMUJvZ1Q4MVk4VzBGUGcwc0pxUjgtaDJfRm4wZVY3by0zcE1GRC1YeV9ta2dVeTJuZ1BZVW1sZG51R3ROQ0FqMk5DYUttOG9oVVlOd1hLa2kycUFodWJCanVEX1VlT0hMV2NBZzRn?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:sdDZtVkd1OWFpbld3OGNVM3g",
+   "published_utc": "2026-12-11T08:00:00Z",
+   "published_india": "11 Dec 2026, 13:30 India time",
+   "publisher": "Univest",
+   "title": "Kaynes Technology India Share Price Today Near 52-Week Low",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTBINjJrQW44ckFYaTZpVGlGY1RLNE9YaDFRNEk3ZFFwRFJrcElpWk14eFBJZkpZZXZqai13MHo2UUVKZUZ6QXpndW5SQ0NyNXktdENFVy0yMEFNSFAwNmZoVy01U18xRlVnZFpERjNZdmd6TXR4dFp1ekV5bGFvQjZ2QmhCS3N6RDBsdDZtVkd1OWFpbld3OGNVM3g?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:RnZBS1lIQWJRNWNmaWdWYkpO",
+   "published_utc": "2026-12-11T08:00:00Z",
+   "published_india": "11 Dec 2026, 13:30 India time",
+   "publisher": "Univest",
+   "title": "Kaynes Technology Q3 Results: What to Watch After a Weak Q2",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VZnRyZDBBUGE4SG5pX1ZxNUVOVTZESThNV3ZnMm9ydThXcVA2azJmVTV1T3BSMnU0Ui1scjd5eGtUb3FtSG8tUWwxQV9vOTBBSF9neFNGRzF1bTUxUFpLZUdYRnZBS1lIQWJRNWNmaWdWYkpO?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:xvM3M0RklEaTRfcWNldVd6dg",
+   "published_utc": "2026-12-12T08:00:00Z",
+   "published_india": "12 Dec 2026, 13:30 India time",
+   "publisher": "Kalkine India",
+   "title": "F&O Ban on 11 December: Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMmdmMGlmNGNMa09xbGREN1hLLXVRc2JRcW1rQjJ5dzdzeHNOdlVSUXZhY2VhTFVmc291ZVpsVmotaW1jU3BtNzhyOFVfUExmc0c4Y19ULTBoVWs4OXZmR0Jrcl9xRlFZWmRqeHFmN01xZWdyTGxlTzlEdlhoTTdzTU9Za1FtUndYNVBqbnVRWGc3TGNxVU5rTXNjWGRoVnpFaURkQm9vZ1VyYkRIaG16VjdwQUUyWmk1TUNqaUVWbUpiaWxvM3M0RklEaTRfcWNldVd6dg?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:TNzBSY3ladGUtYmhHWFB6a3c",
+   "published_utc": "2026-12-13T12:03:00Z",
+   "published_india": "13 Dec 2026, 17:33 India time",
+   "publisher": "Kalkine India",
+   "title": "Kaynes Technology in F&O Ban List on 11 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNlpzc0xvOUs0V3pMb290VzJEUlE4OHlsVlVJNFlwN1FiUlpFYW5ydld3M1VSQXdjWWhtY0tiZkp6aWpSOHBkUXpuRWRWZkRDQnYwSmdWb3hwQ3hoS2dfbHBjTHhBRlQ3QmFKaDF5RmpCdl9ZcDBPX1lMZE43RXA1YXNEOHZFMUkwRW5UdlFXbVhTNzBSY3ladGUtYmhHWFB6a3c?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:JSZ2RERDFLT1JucGJiWHFGQQ",
+   "published_utc": "2026-12-14T08:00:00Z",
+   "published_india": "14 Dec 2026, 13:30 India time",
+   "publisher": "The Economic Times",
+   "title": "Kaynes Technology India - PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQenNPajB5WXJIclRCSjFzSnBPb2hiNkxiUUN1U0g4cHNGV3JXUHBqWDdnN250UE9XYkZicXNUMk8wb1BpWUVNdFhNeWFoNVYxRU9hY0Ryc1lDX2puVlE2anVrdGx3bjVpRzVLVGUwcXZqbUREb0pTRmVHQ00tYkxpQUoxcl9OUEdDNHVtUzRiMTY0aXExN2pDekVXdlVfNnVHeVVlLXh3ekJCMmlVQ25uN0pxRDBOeFNrZ3ZGT3E4aFVZb3JTM0NxWmVzZ1RmMnBhVjlYRmZGRTVVam04N0x2Sk8tWVV4V18yLTlxaVZBa19KZk80Q3NVR1JSZ2RERDFLT1JucGJiWHFGQQ?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:ickxCR0M4bTlJWDlMMXQ0dXc",
+   "published_utc": "2026-12-14T08:00:00Z",
+   "published_india": "14 Dec 2026, 13:30 India time",
+   "publisher": "Simply Wall St",
+   "title": "Kaynes Technology India (NSEI:KAYNES) Stock Could Be Overvalued As Earnings Face A Tough Test",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU2h1U3FVdERPVC1RODlKM0VQNVpENWdnZzhFeHVxeWxBNWZ0V2R0VmJBYU9teDFZUVVSRHUyaFdDdUdmWmpnUjRFNUNSR1FsQ1BrVVVOVDVEZF9mYjNURFNsNXRhaXFxOS1FbmpZVmpsZHprNDhLbkR0clBnTENuRW53V3RmT3RMeE04VjFMZDZtejhsWU1FTjNKaERvczVsVWkwTHo4ZV9OUmdfQ01pNklSTEVidVdMbG9uQ0p5MUc3UmE2dEZmMDd2NXdHb0VCSmtQOFZNU25nY2NX0gHiAUFVX3lxTE5UdUgweFZqNFZfc2pZd3B0aVBtU01oSTQyWVZWWXZoOGlRaklvc2tTQWdOejBrUUtGYjhxN2pZTW4tYkJRd2VSeDd5a2dtZmxHcUc2MklCTmM1UlVmdFlCSmtRQXBURmoyLXZfaWR6UzJJMkdHTm1vVFpnMXN1TjZsOWNIS24xUzlBU2ZGRVRuOVFvMGJjZXhpN2pISnJISktDLWN4MmQ1TWduT256RFdlaDcwbGdwNEhSVGJRVWZnZkNFVFVReTV6TTJiRDI1d29ickxCR0M4bTlJWDlMMXQ0dXc?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:cUtkdDlnZmIwUXV6aEp3VEJB",
+   "published_utc": "2026-12-16T09:17:23Z",
+   "published_india": "16 Dec 2026, 14:47 India time",
+   "publisher": "Business Standard",
+   "title": "ONGC, Jio Platforms, Kaynes, JSW Dulux: 25 BSE 500 stocks hit 52-week lows",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRVZNR21ITmNhRVlRTVhJeGNoX2lYZTZnRm9YZldiS3JEYUNTcUw3YzhoVGZYN0dmM3ktSzVRYVVieDF0WUNja3FMNXEycWxkdzhoeTE1V1NOZzVneFAyVFlXZVZkTVRnUnd5TWZiWlkta1NSc195RDJlWWpfV0R1b0w5OENDeGN3ZEowa2prcThzeFFRbUFFbnI1bVBFRG96dUFrX0xhNFNMM1RRUUVtWEdZaGwwT0pfd2FCbzQ5UHplOS1zRmkwcnNKUjNRT082aEZILVJkRl9LSkdGQnJKdEVpVHLSAeoBQVVfeXFMTmpTeFBnMmRlMXRxdDc1OWtjejRvQ1hVRUJFLXdOb0pXQW5DNV9pZnNnbU5ySDlVcFBJUmcwLUhLZDlVTUZMcWljR1p3RzNJVjJ5N3pnLWNNbmdZQUJkY0RoWGVBdXJtOW5kUllKRXRka0RyQUlxQ1dDS1FDaU1oOExhNkNBOXlxa2hrOXAtc2hlYkFqUTNWbGIyTDNzeUdaNWgxSlRiQm92Q2dOSGdnYlJhWUxwbko0NUVoU2xwTk1wUHFrVTBHQ0VRSElKckdQUHBHNFlWMDBhcUtkdDlnZmIwUXV6aEp3VEJB?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:RqR3JnZmJ5OUcxcnZscE1SWg",
+   "published_utc": "2026-12-17T10:39:55Z",
+   "published_india": "17 Dec 2026, 16:09 India time",
+   "publisher": "The Economic Times",
+   "title": "Kaynes Technology Trader Analysis | StockIQ",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG5ZbkgzS3JrQ3pvZExTZEtTbzZJSGxodS1lTTJwMG83UlNGNkFPcEdXUzlET1BGaFppOG1UUjZHTEhkb2xFT2V0aWtDWVZJMHNUSjRiM282ZkhYU2l4c1liVmE1UllzRmczRnlpOWZRYWNYakJOc1dhMVdqRWY4MUlPMDZZcVRqR3JnZmJ5OUcxcnZscE1SWg?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:oMF91eG81NDVsZ3ZlNXVtSDA",
+   "published_utc": "2026-12-18T08:00:00Z",
+   "published_india": "18 Dec 2026, 13:30 India time",
+   "publisher": "The Economic Times",
+   "title": "Kaynes Technology Nine Monthly Results, Nine Monthly Earnings for Kaynes Technology",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSXZqclJxM3I4V3RPUF9vSm4xUHdJZlY1OGhtWjJrSkpZWW1VaTcyelVfeG5PQm9uUkp4MXlwZzVnQ2Vsbk1laXQzOEVBOFZ5UUlHMlI4eGhaaTN5N1N2SjM3YjdYMEZITkxTS2ZfY3dfWWhoM083dEdTSm5ZWnI0WHRzVDI2STRNbFF4cWxoMF91eG81NDVsZ3ZlNXVtSDA?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:IRVVTX1BiSWRZN2NyVW96VnM",
+   "published_utc": "2026-12-18T11:44:00Z",
+   "published_india": "18 Dec 2026, 17:14 India time",
+   "publisher": "Univest",
+   "title": "Kaynes vs Avalon Share: Q2 Profit, P/E, ROE and Returns",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaa2FkbmZIZmtzSFFKcDFublhNRGRxcU1fWTIxRWtKd2JPQ0FqamRDU0xma2RLX0M4cXhlTG9YUzVkTEF0c0VtZnAyakxVeTFHWkxYemQ1VndTaGJocUdBVWVIRVVTX1BiSWRZN2NyVW96VnM?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:QbUVRZDNydmR0d2NDWS1jNzQ",
+   "published_utc": "2026-12-19T05:01:30Z",
+   "published_india": "19 Dec 2026, 10:31 India time",
+   "publisher": "scanx.trade",
+   "title": "Kaynes Technology India shareholders approve all 18th AGM resolutions",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaC12OFBlcEdKZ2pBczAzdERSNVRUTnFQVmJBUjlLXzR1clI5OWhPQXlfOEZiUWktWTJKSHZ6RHhrTzJ3WWdWQjJzbk1kWHBSbE5JeE1vVzgwNzJoZ1VqeXBHRTdJSm04SExHMm9VdVFTc1dITl9yQU15b3dKdW5admFwa3BVTTJJaGd4RWtmdEJfRDZyZjZPR0Y4VlhobXhkcmh1OGVQbUVRZDNydmR0d2NDWS1jNzQ?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:3UTZzR3FfUm5qMVNLRTZaQ1E",
+   "published_utc": "2026-12-22T08:00:00Z",
+   "published_india": "22 Dec 2026, 13:30 India time",
+   "publisher": "Simply Wall St",
+   "title": "Kaynes Technology India (BSE:543664) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYnIydU9zbTlGaHlvZHFZdndvR05oVFp1c2tsdGpmTWZyemRBOEhjb0dxZDlBTnIyNExBQ1QwSHdlRTR0WGlkVlJfdmx6RGhteWxBYjh6TTJwYTh2QWtKLWt0NkRSOWZZa0hNMEpZbFpnUWc3UTZzR3FfUm5qMVNLRTZaQ1E?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:UmZoQU95SGFEMWhxOG9hWWJn",
+   "published_utc": "2026-12-22T08:00:00Z",
+   "published_india": "22 Dec 2026, 13:30 India time",
+   "publisher": "Simply Wall St",
+   "title": "Kaynes Technology India (NSEI:KAYNES) Stock Forecast & Analyst Predictions",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3JQYmJBeVIxekxzeElJc21MNGxVRDNveWFUM2VvOTJBbmZwbHN0UkNvMHEzN2FCMXNwdUwtbGd1VWVVdEdDdS1xMzNYYVVYTGtjSFJrcGVTQWhFanZYWHNSQURNZHoycnBZaTFfVGJkTzVrN080cEVIMWxhUmZoQU95SGFEMWhxOG9hWWJn?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:FX2xFV3BBTW15bnM3Z3dEclE",
+   "published_utc": "2026-12-23T01:11:58Z",
+   "published_india": "23 Dec 2026, 06:41 India time",
+   "publisher": "Simply Wall St",
+   "title": "Kaynes Technology India (NSEI:KAYNES) Stock Looks Pricey On Earnings Alone",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0FzWHlvSjFfQXIwNHNOSkM3S3phS1l5YW10UFNwWTUzS2FZUVpQeHNtODFMZkEyNi1PZkJ3VTZWZnBSRzBkSVRRQ2kxcTB1QU5SeHY4SkZkRHpYOWhKOFBlZVNlY2wzS1ZhdTdGckMyREVLSE5fUTJlaG1zMVk2UDh3VHhHOFdmYmpIc19JUXdDNlY0VVJ5WWJBbVQzSWdkYTczRkluanFVWWdxaDJ4MUVEUTMtRlNGSmk4alRvbUhCeW1XdHZUMm41XzIxMFJ6SGdZb25kdGptWUJs0gHiAUFVX3lxTE0xSXhJVW5QN0NveGRxUjExRmtxT3d3OHhIU0JEOGEzQk9FWlRqRXF3bHRtVXNGczlpOU50ekF1WEkza1BCUXRUOXNJSDFmLU0tby1RN1JaV0RXTmxoZmxnMGpjTjRiWGxUUVdBYlMyUlhCbzJJV2xNNVp5a3RLaDV4YllCR0JkRlZTOVdwdWJkRVg1QlhXaTdZU21mdlZyU3JBblRzSG90SmYxUGxiV01sZ1NvbGxoS2QwdjEtQndkTTJDS21wcHNYS1V6bkh2RkFFX2xFV3BBTW15bnM3Z3dEclE?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:4N0pQdkhwZEt6b01scjRSSnc",
+   "published_utc": "2026-12-23T01:47:59Z",
+   "published_india": "23 Dec 2026, 07:17 India time",
+   "publisher": "NDTV Profit",
+   "title": "Kaynes, Dixon, Amber: Motilal Oswal Sees Up To 35% Upside In Six EMS Stocks; Check Target Prices",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSHo5WDZZOXpRRzJiQkM1bEowc2xTVzBTNm1DN2RnX2YzWGtCTlh4RHhTT043eUNDQnR5eEw0WFo2MlVXYzJwRDlaUGZBcllkTXdBdlRIWXVZNUpKM0FZd0M3aDR4dGN2UFFBNlVlUUo1U1EzQjFlZ1JCSTg2ckFMaXFPaVhkeTJtZFZXblBmZEM5c2VnTnRxQ3ZIZGpSbzlxWThzVVBpQmRMTkQ0SzNpM1Q4RGM5UEJEUU51dmVuQTRwMmg3MWJwZUFiTDd4N0pQdkhwZEt6b01scjRSSnc?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:2cjAxZmtpbTJvYlFxS3EtMzE",
+   "published_utc": "2026-12-23T02:26:18Z",
+   "published_india": "23 Dec 2026, 07:56 India time",
+   "publisher": "Business Today",
+   "title": "Kaynes Tech, Dixon, Amber, Avalon, Cyient DLM, Data Patterns shares: Outlook, target prices",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZV9FRHhaYXdlaWJtMHFhRGRFaTNXWGhrNjdBUDExMmZBN1AyZkRQcElpdWZwX1FwRW1EbUZxWS10SzVsS1hWS0pIWE9Cc2JEejNBMWZVSFVyZFNVbU9SQzlHQW5VRGltU0s2T2YxbHp5aDFudVg1eThqbWQxRVFEeERCUlpvX3pKWUFxZzhDSFp1TlFvMjMtRkdUeExfS0tMTm5tYXVrT0lYTC1QUjVydENod09nNS0wc3BkX0pCWkk2N2xuTkRnT01DNmZNdlNrVmNJNm5Nd09wMi1GdVNMNDFQMTVxOTTSAewBQVVfeXFMTmlxU3ItNV93WFYteENxME1oMUtJS05yTXJBbXFKSjVtOF8xV3BjMUhqOWJHQlpNNkw2c2s1YTY2Nkx1LWtfN1hIVHZYUmlXd3VITVNGUm9uWE9nbER3cWJublM5OTd3b0ZpNjdjam1IRGRfekNfMmo0Q3lINThfdVkzRENHd1VrX0lJbnBiN0N2NmxLakR5NFVIZEVReTJTbS1uLXVKLWVydS1Gb3JvN2hDdE1kWXBsSFJ5UGU2NFB1Z2k4OTNjUl83NGl3cGp4bkI3cFdGZEZGM2F2cjAxZmtpbTJvYlFxS3EtMzE?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:mWmM0VnNsbGtvUUxQc19rN2Y",
+   "published_utc": "2026-12-23T04:25:11Z",
+   "published_india": "23 Dec 2026, 09:55 India time",
+   "publisher": "NDTV Profit",
+   "title": "Kaynes Technology Shares Rise 6%, Dixon And SRF Fall After India Announces Import Measures",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMl9DMmJmZnFSak1pNE9ZbnBKVFFacmV2YmNrTUNTVlctX3A1c1c1bHNyM3JsUTVMSWU3Y1VqVFdPTDJ2UlNUaDBua2VGdndSQ181cnVVMGQ5Q0tROTB6VWJ2UmRDdzlFdjBDQUdfR3VXMlFZWHNXV2t0SmdTR3NQRjlRa1dhb0NQdk1FX1Q1bF9LTGszS3JQLWdtWW4yS2ZnSnUyQVprVlM4TUhsWFJoQTNZajVONHZ0REdwX01GWlhOZU50TzBZcE9UVTHSAdQBQVVfeXFMTjMwOTRyQ1I3c3AxWGg4UWVSVVZnQS1HcDktanBiSmZVX3BHZWkxMUN5SUlMRnJPaXUyZXU3RnNhZWVVWmJzWS1nRmJmTDBsUDVMVXRLbkNRNDVKbkl4WmxGd0JEVHJycDB4M25sT2FCRHlKdC1vM0hjSzFlU2lmMzBvVmNJT1dpWHkwZC1Vb2wyeDUyYXlLSEo5U2JSN05YWEc5WHc2cjZHNHVPdnI3SVZFcDRXR3hSNFZ2eEk2R0dMWHhmWmM0VnNsbGtvUUxQc19rN2Y?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:htS2JCZHZIcXpEM09waGFhOA",
+   "published_utc": "2026-12-23T04:49:55Z",
+   "published_india": "23 Dec 2026, 10:19 India time",
+   "publisher": "Business Upturn",
+   "title": "Defence stocks today, December 23: Kaynes Technology jumps 5.04%, Premier Explosives gains 3%; Krishna Defence declines 2.36%",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYURjbEo2bnBSQkZEcFFYMmdyWTJPUktLUzhOVUJrT2FBRWlwYnlhTWZRT2pTX05UYk9nZEI4a3k0ZHBLeEhqdFFaUTVUY19aYVVKXzUxRWRzUmh0RlZ2OV84MWw3ZTdMc0kyaWtWQXlMUHlpUVR0VWxaOXpwTHQwNjA0QlFxX08xSExPNENxcENfOE5uNm5ZTUcyLVJkZXhPT01qVFpRU3FMWXdXYWhzNEZ1eU1OcVJhV0NGaXRleUVXNXpuMng5OHRhVk51dHpwZGJEUDhyVUs2c2Z1dzlrSjFrSW81TDNwYUhtS2JCZHZIcXpEM09waGFhOA?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:VnNpRmd3LTEwUVplay1HZnJR",
+   "published_utc": "2026-12-23T06:00:37Z",
+   "published_india": "23 Dec 2026, 11:30 India time",
+   "publisher": "Kotak Neo",
+   "title": "Kaynes Technology Share Price Rises 6.19% As India Imposes China Import Duties; Dixon, SRF Shares Decline",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOURZVDNNMWpOUHZleFFUTHcxYVZRRTFtME5fTUFEQ1hxUEp4Rkh4TEM0YU5SQVpmZmVidmN3ZDdKZWgzdGFoYjVaOFhZZWFVeEhCemM0N2ViRUpneHZsZnp4LUtyb2tEOEY3QVFCTFhkSWhxWDRXNGswMmhiZlk3TTVDYWxEaTBVNkN1RXlZaFVId1dpYmhJTDh1UEsxMWtGUWlITk5XanVoNU5YRXU3UlJiU2o0blBsN2ZTMGVIbUdqeFVXVnNpRmd3LTEwUVplay1HZnJR?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:RmYwWjNhZFBlaFFYVld0WGpn",
+   "published_utc": "2026-12-23T06:09:16Z",
+   "published_india": "23 Dec 2026, 11:39 India time",
+   "publisher": "ET Now",
+   "title": "Kaynes Technology shares surge 7%; Religare analyst sees key resistance at Rs 3,000",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdEdwWkhVZUlyblRIdng3QmJVUjlpcThwSVVGa2ZHSldKQkZ0VWJaajF3bzRydEc3czNhREFORGpJa3BfSTVnMVV3MkNJSndpUU05bFlvZmN6ZG91WTlDdVBrRHJEZENycDNNellwaUpUNnpmRTQwSDhlcTRIaU1tZEhhZUVPSHE3eHVFeU1CeV9rSjc2VnUySlJWRVFoZHpyUWpyQW9qTkRfVHhJem1mRDFzOHF0bWd0MUNtQ3l0eGJER0w0dXVKUXJLaEXSAdIBQVVfeXFMT2d4NmlKT2NqN1ZnaGgtdUNoSll4ZnpYbVBJYW9LeFNJWWE3dUN0Y0Z2SzBpOVpHRWdWUkVJdGRaYVJaNl9pTkdaLUdkR3oyYWxmLVlILXdyTkFmLVRiWlVPZHRLeVl2R1hFaGJSNUcxb3p4cXFBRm5YV1N1VWNzQVdfcDUyUFdxSk9oTm5maVQ5cnE4dThNRm5hUHpvbHpTMmhXcy10VzFuTUlXMXhILVdrY2dHNjA1NlhxbUZ6UHpMRmYwWjNhZFBlaFFYVld0WGpn?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:QjI3RVZ1VXcwVUtGaEUycmFB",
+   "published_utc": "2026-12-23T06:21:39Z",
+   "published_india": "23 Dec 2026, 11:51 India time",
+   "publisher": "The Financial Express",
+   "title": "Kaynes, Dixon, Avalon: Motilal Oswal’s 6 EMS stock picks with 23-35% upside",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWE2TWtSQlR4aTMxVHdHLXZhVTlTbkF3MjlpQlVvdmpXTVNuOVZFSTBXWnp0VmQ3MXg5RDFqSXpaZzlzd1FRSy1sVlBISXZzN0gxUVpyTXF4YjRNYmNXb0w2ZVBINThNc3RIM3oweFlMellPeGY2bGtuQi1kQ2VpYm11WG1McXM0VXhyZHZTSjhqakFNaTJnWVgzUl9zbnZHUzB4QXhBY1ZrWlJvQkhSTk1EMGFzWFRZdG1j0gHCAUFVX3lxTE1ScFBnY0VfQUZHWEV4cTBwb0NaTEFWTTVuTk9TT1d4eU9PWDQ4TmFGMkQ0N2tpSUF2R0xHZTgtSFg3Vlotb1VHaGJQM1Z0elBIbmhuVVRPVTFDdEoxeEtoQU1mVHh2MWdtYWhoSS1mREVwV1d0TkJKZVNlXzl3bVdSaHUxWEMyTFZtZzllVnUya3VET3h4UzdfZ1Z3YTQyT2JlM253Z1VhVW0tUzBtSnh1QjI3RVZ1VXcwVUtGaEUycmFB?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:psay1yQUE1ekNhVXlLeGMwMw",
+   "published_utc": "2026-12-23T15:14:57Z",
+   "published_india": "23 Dec 2026, 20:44 India time",
+   "publisher": "TradingView",
+   "title": "Kaynes Technology India Ltd. Market Cap – BSE:KAYNES",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GX2VySmV1M2c1XzZtZnJ6YWgyYTVRODg2WnBodHNUTlRWOVRlSURVaUJZZDJvbnBqSlNxZGRLRm1TT1dua2c2YTdxdkppdVB2bjJnRkpsdGZaRVhNeGtnVUxVaW5IN0psay1yQUE1ekNhVXlLeGMwMw?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:MwWXJkZkJvSWk3U0NDWFdFMA",
+   "published_utc": "2026-12-24T10:24:09Z",
+   "published_india": "24 Dec 2026, 15:54 India time",
+   "publisher": "DD News",
+   "title": "PM Modi inaugurates Kaynes semiconductor plant in Gujarat, flags push for chip ecosystem",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTnpDX3QwZ2NQVTYzeVBOV2x3bTNwM2xxUlVVUktDbFdVN3lyRVRybjI1MXpkdWJfUFZCajBWV0JpZzl1RFFkV3BCUVpBc09qeWlCdWRxdm00VndwdEg3aWU4ekxTVVNKdGhKZmxtU0xCdjA0RmdUNXc1eWlTdkVXWmxsRnczZHJsVlh1UUYtWGFVUUw3VUhnUWl0YUcxQW9xWlMwWXJkZkJvSWk3U0NDWFdFMA?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:0ZmNiSGc3bENHOXl6UkJkQXc",
+   "published_utc": "2026-12-24T13:50:33Z",
+   "published_india": "24 Dec 2026, 19:20 India time",
+   "publisher": "TradingView",
+   "title": "Kaynes Technology India Announces Readiness For New PCB Manufacturing Facility Via Subsidiary",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQlQyeVo1dEMtTDdHV3c3UVh3WDRvbTZsdEFrTnAza2lyVGs1bmtmb0pCOXljNUlwd1p1N0YtdEhwb2MwaGE5Y1pJX2RjcXVKdzVqVTlHc2E0a3BqR2ZZclNCSlhEZ3Z2c0xyd3dzcUJScWJIZi0wWld5ZDlYeVRfNXQ0ZFdXOGFTdHlfT2xJUktiNHpIYS1nWFVkcUpiRkUwYkYtODI0NUlYM0lsVVNIRGVzSHVWR2pJR2xQNElBWEZHUDEwV01ubjhrSDRFSFotSXl1a2pudXRrYUdQalBkNjI1Rk90ZmNiSGc3bENHOXl6UkJkQXc?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:NEVjVVY3d0VuM1hzbE5zMEZR",
+   "published_utc": "2026-12-24T13:59:11Z",
+   "published_india": "24 Dec 2026, 19:29 India time",
+   "publisher": "Business Upturn",
+   "title": "Kaynes Technology India announces readiness to commence PCB manufacturing operations",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1dZSmc5RnNJS2pERDJEd0lrYlp6emlGREJFZEpnM1I0UkRERVg1a3RPTUxwT2tJUU9nZmJsbV8tdjhfX1lqYmVpVEUwU2ZxaV9qMUh5dU5xSWlWZ2phcldWVk90UHlqM3hrMm02SmFSN1FnTzFLR1ZmRHZQQ1RqemVoQmo3LURIRTR3LTdkb2c0X28yNEc4Vmt2ejJTUlIyeXdvYXJpVmhSLUtzNEVjVVY3d0VuM1hzbE5zMEZR?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:b0V6UzA3aXF3U3pSS0J2S3Yw",
+   "published_utc": "2026-12-24T14:00:33Z",
+   "published_india": "24 Dec 2026, 19:30 India time",
+   "publisher": "scanx.trade",
+   "title": "Kaynes Technology announces PCB manufacturing readiness for Q4FY27",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQXY2RVBEanRDdW1ZR19tYzhaZ3ZSMVJ6RWVVZHRpVXdlaHJHb29pc3lxOTNVaFhjZzVJQk9LRi0xUHQzdnZNMl9aSURZYmNGS3JoVHU1N24weExQSnJFRVpoVGpBU1VmT2g4SE5EUzVRR1VRYnZtSGhQd25VV3hpd0tMb3VGZWlLbVdZWU82WTI5MjNzSkZ1OXdIYzV3YWo2M0xPZ1J3X3dZb0V6UzA3aXF3U3pSS0J2S3Yw?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:MVBCVER4dGU2U1NrNXl0blZN",
+   "published_utc": "2026-12-24T14:20:31Z",
+   "published_india": "24 Dec 2026, 19:50 India time",
+   "publisher": "Sahi",
+   "title": "Kaynes Technology Announces PCB Manufacturing Facility Ready For Production",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWE1QVVEOUVIcy1Hc2t0YlMzYk5ob0tNRUI4WlEybUk5eE9PT185ZkRIc2MxdmdCV3llRUtvclhBYXFVVHJsN2dyVFRaTGotdnhEMWtCLXZlZkxJMEQ4MHhGZi02RWVZT19WLXlrQXJvTTZoZ0hLQTQxR2QwRjRvQVNJc1drNTIwZC1FaVg2dTVGMVBCVER4dGU2U1NrNXl0blZN?oc=5",
+   "source": "News search feed"
+  },
+  {
+   "ref": "news:NjFxOF95Vk5IYTRxMEJmaFhn",
+   "published_utc": "2026-12-24T16:22:47Z",
+   "published_india": "24 Dec 2026, 21:52 India time",
+   "publisher": "Howl.link",
+   "title": "Kaynes Technology India Ltd announces readiness to Commence PCB Manufacturing Operations through subsidiary",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aS0pIOGlqSUpaOWVsMEZPeGNuV2VUUXU2TFdaRUE0djB6NjFxOF95Vk5IYTRxMEJmaFhn?oc=5",
+   "source": "News search feed"
+  }
+ ],
  "next_results_date": "2027-02-02"
 }
