@@ -30,10 +30,12 @@ End with a short final message: what you added, what you skipped and why, and an
 
 Every filing and broker change has a `ref`. For each `ref` not yet in `seen` you must do one of two things, so that nothing is handled twice and nothing is silently dropped:
 
-- Log it: add an entry with `"ref": "<the ref>"` and `"published": "<its published_utc or seen_utc>"`, and add `"<the ref>": "<the entry id>"` to `seen`.
+- Log it: add an entry with `"ref": "<the ref>"` (and, for a filing, `"published": "<its published_utc>"`), and add `"<the ref>": "<the entry id>"` to `seen`.
 - Skip it: add `"<the ref>": "skip: <short reason>"` to `seen`. Skip only what has no bearing on any thesis or on the trade (for example a routine trading-window notice or a duplicate copy of a filing already logged).
 
 Never change or remove a line already in `seen`.
+
+A broker change has no public page behind it. For its entry use `"url": ""`, `"source": "Broker consensus snapshot, first seen <date and time, India time>"`, and leave `published` out, because the time is when the change was first seen and not when a broker published it. Never attach a link to a page you did not take the fact from.
 
 For a filing, the inbox gives the title and a link to the exchange's copy. Search the web for the announcement to learn what it says before you tag it. If you cannot find out what it says, log it as neutral, say plainly in `why` that only the title was read, and do not guess the content.
 
