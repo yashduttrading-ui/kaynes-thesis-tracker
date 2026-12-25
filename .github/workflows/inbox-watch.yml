@@ -24,6 +24,13 @@ jobs:
           then = dt.datetime.fromisoformat(g.replace('Z', '+00:00'))
           print(int((dt.datetime.now(dt.timezone.utc) - then).total_seconds() // 3600))")
           echo "Inbox is $age hours old"
+          problems=$(python3 -c "
+          import json
+          print('; '.join(json.load(open('inbox/desk.json')).get('problems', [])))")
+          if [ -n "$problems" ] && [ -n "$NTFY_TOPIC" ]; then
+            curl -s -H "Title: Kaynes tracker: a data source is failing" \
+              -d "$problems" "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+          fi
           if [ "$age" -gt 36 ] && [ -n "$NTFY_TOPIC" ]; then
             curl -s -H "Title: Kaynes tracker: data has stopped arriving" \
               -d "The inbox was last written $age hours ago. Prices and filings are not updating." \

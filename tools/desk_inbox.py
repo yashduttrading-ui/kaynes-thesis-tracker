@@ -5,12 +5,17 @@ It runs on the machine that hosts the database, once an hour. It only reads the 
 (opened read-only) and writes one file in this repository. It does no tagging: the daily task
 reads the inbox and decides what each item means for the thesis.
 
-Usage: desk_inbox.py OUTPUT_FILE
+Usage: desk_inbox.py OUTPUT_FILE [PREVIOUS_FILE]
 
 What it lists:
   - prices: NSE closing prices, one per trading day
   - filings: the company's exchange announcements, with the exchange's own publish time
   - broker_changes: each time the analyst count, the rating counts or the price targets moved
+  - news: headlines that name Kaynes, with the publisher and the publish time
+
+Prices, filings and news are also read straight from public web pages (see web_sources.py).
+If a web source fails, the database's copy is used where there is one and the failure is noted
+under "problems". News and filing text already collected are kept from the previous inbox file.
 """
 from __future__ import annotations
 
@@ -19,6 +24,8 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 
 from researchdesk.core import read
+
+import web_sources
 
 COMPANY = "kaynes-technology-india"
 START = date(2026, 12, 7)  # the day the call was entered
@@ -112,27 +119,76 @@ def filings(conn, now: datetime) -> list[dict]:
     return sorted(out, key=lambda row: row["published_utc"])
 
 
+def previous(path: str) -> dict:
+    try:
+        with open(path, encoding="utf-8") as handle:
+            return json.load(handle)
+    except (OSError, ValueError):
+        return {}
+
+
 def main() -> None:
     now = datetime.now(timezone.utc)
+    before = previous(sys.argv[2]) if len(sys.argv) > 2 else {}
     conn = read.open_readonly()
     changes, broker_now = broker_changes(conn)
     results = conn.execute(
         "SELECT value_text FROM facts WHERE company_id = ? AND measure_id = 'next_results_date' "
         "ORDER BY as_of_utc DESC LIMIT 1", (COMPANY,)).fetchone()
+    problems = []
+
+    prices, price_source = closes(conn, now), "research database (last value saved after the close)"
+    filed = filings(conn, now)
+    try:
+        session = web_sources.nse_session()
+        try:
+            prices, price_source = web_sources.nse_closes(session, START, now), "NSE official closing prices"
+        except Exception as error:
+            problems.append(f"NSE prices: {type(error).__name__}: {str(error)[:120]}")
+        try:
+            known = {item["ref"]: item["text"] for item in before.get("filings", []) if item.get("text")}
+            direct = web_sources.nse_filings(session, START, known)
+            by_url = {item["url"]: item["ref"] for item in filed if item.get("url")}
+            for item in direct:
+                if item["url"] in by_url:
+                    item["also"] = [by_url[item["url"]]]  # the same filing under its older ref
+            urls = {item["url"] for item in direct}
+            filed = sorted(direct + [item for item in filed if item.get("url") not in urls],
+                           key=lambda item: item["published_utc"])
+        except Exception as error:
+            problems.append(f"NSE filings: {type(error).__name__}: {str(error)[:120]}")
+    except Exception as error:
+        problems.append(f"NSE: {type(error).__name__}: {str(error)[:120]}")
+
+    headlines = {item["ref"]: item for item in before.get("news", [])}  # once listed, a headline stays
+    dropped = 0
+    try:
+        fresh, dropped = web_sources.news(START)
+        titles = {item["title"].lower() for item in headlines.values()}
+        for item in fresh:
+            if item["ref"] not in headlines and item["title"].lower() not in titles:
+                headlines[item["ref"]] = item
+    except Exception as error:
+        problems.append(f"News: {type(error).__name__}: {str(error)[:120]}")
+
     inbox = {
         "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: "
                  "nothing here is tagged or judged. Rewritten every hour; items never change once listed.",
         "generated_utc": stamp(now),
-        "prices": closes(conn, now),
-        "filings": filings(conn, now),
+        "problems": problems,
+        "price_source": price_source,
+        "prices": prices,
+        "filings": filed,
         "broker_changes": changes,
         "broker_now": broker_now,
+        "news": sorted(headlines.values(), key=lambda item: item["published_utc"]),
         "next_results_date": results["value_text"] if results else None,
     }
     with open(sys.argv[1], "w", encoding="utf-8") as handle:
         json.dump(inbox, handle, indent=1, ensure_ascii=False)
         handle.write("\n")
-    print(f"prices {len(inbox['prices'])}, filings {len(inbox['filings'])}, broker changes {len(changes)}")
+    print(f"prices {len(prices)}, filings {len(filed)}, broker changes {len(changes)}, "
+          f"news {len(inbox['news'])} (dropped {dropped} unrelated), problems {len(problems)}")
 
 
 if __name__ == "__main__":

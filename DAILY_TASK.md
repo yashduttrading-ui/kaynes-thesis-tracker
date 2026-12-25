@@ -21,26 +21,34 @@ End with a short final message: what you added, what you skipped and why, and an
 
 ## The inbox
 
-`inbox/desk.json` is written every hour by a machine that collects NSE data around the clock. It holds raw material only; you do the judging. You never change this file.
+`inbox/desk.json` is written every hour by a machine that collects NSE data and Indian news headlines around the clock. It holds raw material only; you do the judging. You never change this file.
 
 - `prices`: NSE closing prices, one row per trading day. A missing day means no trustworthy close was collected; leave it missing.
-- `filings`: the company's announcements on the exchange. `published_utc` is the exchange's own publish time.
+- `problems`: sources that failed in the last hour. If it is not empty, say so in your final message.
+- `filings`: the company's announcements on the exchange. `published_utc` is the exchange's own publish time. `text` is the first part of the document itself.
+- `news`: headlines that name Kaynes, gathered from Indian outlets by a news search feed, each with its `publisher`, its `published_utc` and a link. A headline is a lead, not a fact (see News).
 - `broker_changes`: each time the number of analysts, the buy, hold and sell counts or the price targets moved. `seen_utc` is when the change was first seen, so the change itself happened on or shortly before that time. `broker_now` is the current picture.
 - `generated_utc`: when the inbox was last written. If it is more than 36 hours old, add no prices and say so in your final message.
 
-Every filing and broker change has a `ref`. For each `ref` not yet in `seen` you must do one of two things, so that nothing is handled twice and nothing is silently dropped:
+Every filing, broker change and headline has a `ref`. Some items also carry `also`, a list of older refs for the same item: if the `ref` or any ref in `also` is already in `seen`, the item is dealt with and you leave it alone. For each other `ref` you must do one of two things, so that nothing is handled twice and nothing is silently dropped:
 
-- Log it: add an entry with `"ref": "<the ref>"` (and, for a filing, `"published": "<its published_utc>"`), and add `"<the ref>": "<the entry id>"` to `seen`.
+- Log it: add an entry with `"ref": "<the ref>"` (and, for a filing or a headline, `"published": "<its published_utc>"`), and add `"<the ref>": "<the entry id>"` to `seen`.
 - Skip it: add `"<the ref>": "skip: <short reason>"` to `seen`. Skip only what has no bearing on any thesis or on the trade (for example a routine trading-window notice or a duplicate copy of a filing already logged).
 
 Never change or remove a line already in `seen`.
 
 A broker change has no public page behind it. For its entry use `"url": ""`, `"source": "Broker consensus snapshot, first seen <date and time, India time>"`, and leave `published` out, because the time is when the change was first seen and not when a broker published it. Never attach a link to a page you did not take the fact from.
 
-For a filing, the inbox gives the title and a link to the exchange's copy. Search the web for the announcement to learn what it says before you tag it. If you cannot find out what it says, log it as neutral, say plainly in `why` that only the title was read, and do not guess the content.
+For a filing, read its `text` before you tag it, and use the exchange link as the entry's `url`. If there is no `text`, search the web for the announcement. If you still cannot find out what it says, log it as neutral, say plainly in `why` that only the title was read, and do not guess the content.
 
 ## News
 
+Start with the inbox's `news` list, then search for what it may have missed.
+
+- A headline alone is never enough. Open the article (or search for the story) and tag only what the article says. Use the publisher's own page as the entry's `url` and the publisher as its `source`; use the feed link only if you could not find the publisher's page. If you cannot read the story at all, skip the headline with the reason "could not read the article".
+- One event, one entry. When several headlines report the same event, log one entry against the earliest headline from a named news outlet and skip the others with "same event as <entry id>". If the event is already in the log (for example a filing logged from the exchange), skip the headlines the same way.
+- Skip without opening: lists of stocks under a trading ban, pages of statistics, forecasts or "analysis" written by machines, technical-analysis calls, and sector round-ups that only mention the share price.
+- A price move with a stated cause is worth one entry even if the move is already logged: log the cause, and say which entry it explains.
 - Search the web for "Kaynes Technology" plus the current month and year, and for each open test (Vishay agreement, smart meter receivables, meter arm sale, OSAT, PCB, auditor, QIP, results date).
 - Sector: smart meter programme (RDSS) payment and installation news, Indian electronics manufacturing peers' results where they say something about margins.
 

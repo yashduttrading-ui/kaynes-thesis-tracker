@@ -8,7 +8,7 @@ DESK="${DESK_DIR:-$HOME/research-desk}"
 cd "$HERE"
 git pull -q --rebase
 mkdir -p inbox
-PYTHONPATH="$DESK" "$DESK/.venv/bin/python" tools/desk_inbox.py inbox/desk.new.json
+PYTHONPATH="$DESK" "$DESK/.venv/bin/python" tools/desk_inbox.py inbox/desk.new.json inbox/desk.json
 changed=1
 if [ -f inbox/desk.json ]; then
   # the same content apart from the time it was written?
