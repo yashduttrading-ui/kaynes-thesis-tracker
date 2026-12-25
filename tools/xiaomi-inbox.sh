@@ -7,6 +7,7 @@ DESK="${DESK_DIR:-$HOME/research-desk}"
 . "$DESK/scripts/xiaomi/desk-env.sh"
 cd "$HERE"
 git pull -q --rebase
+mkdir -p inbox
 PYTHONPATH="$DESK" "$DESK/.venv/bin/python" tools/desk_inbox.py inbox/desk.new.json
 changed=1
 if [ -f inbox/desk.json ]; then
