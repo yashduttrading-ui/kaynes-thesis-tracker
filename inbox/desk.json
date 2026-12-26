@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-26T09:20:03Z",
+ "generated_utc": "2026-12-26T10:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -162,7 +162,7 @@
    "title": "F&O Ban on 11 December: Ambuja Cements, APL Apollo Tubes, Kaynes Technology, Manappuram Finance and SAIL",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMmdmMGlmNGNMa09xbGREN1hLLXVRc2JRcW1rQjJ5dzdzeHNOdlVSUXZhY2VhTFVmc291ZVpsVmotaW1jU3BtNzhyOFVfUExmc0c4Y19ULTBoVWs4OXZmR0Jrcl9xRlFZWmRqeHFmN01xZWdyTGxlTzlEdlhoTTdzTU9Za1FtUndYNVBqbnVRWGc3TGNxVU5rTXNjWGRoVnpFaURkQm9vZ1VyYkRIaG16VjdwQUUyWmk1TUNqaUVWbUpiaWxvM3M0RklEaTRfcWNldVd6dg?oc=5",
    "source": "News search feed",
-   "article_tries": 2,
+   "article_tries": 3,
    "article_url": "https://www.kalkine.co.in/article/news/fo-ban-on-11-december-ambuja-cements-apl-apollo-tubes-kaynes-technology-manappuram-finance-and-sail",
    "article_problem": "HTTPError: HTTP Error 403: "
   },
@@ -447,6 +447,18 @@
    "article_url": "https://www.tradingview.com/symbols/NSE-KAYNES/financials-market-cap/",
    "excerpt": "As of Dec 26, 2026, Kaynes Technology India Ltd. market cap is ‪181.50 B‬ INR. It moves with the KAYNES stock price and the number of shares outstanding — track both below alongside yearly changes to see what drives Kaynes Technology India Ltd. valuation.",
    "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
+  },
+  {
+   "ref": "news:BUQm1GaTdjT05XY3p3SFZOZw",
+   "published_utc": "2026-12-24T08:00:00Z",
+   "published_india": "24 Dec 2026, 13:30 India time",
+   "publisher": "Livemint",
+   "title": "Kaynes Technology India Q2 Results 2026 - Find Kaynes Technology India Q2 Earnings Result | KAYNES Q2 results",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1hvdDRpZmEtejBicU9mblZoajVlQnNpdEZaa0g4b0JmdThMTXNySFFKaTRPR0VRcXpUU0tld3RqeVNXbGxJaHhoVFlna3ZsM3llSnNQRVIwUWZfSUFQZEVKUW9ocW91Q2pXVy1wcjhQakpiVmxSMEtKbVlxWDNpYlBUQm1GaTdjT05XY3p3SFZOZw?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://www.livemint.com/market/market-stats/kaynes-technology-india-q2-results-s0005354",
+   "article_problem": "ValueError: the page had no readable article text"
   },
   {
    "ref": "news:MwWXJkZkJvSWk3U0NDWFdFMA",
