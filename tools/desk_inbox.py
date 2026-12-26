@@ -170,10 +170,15 @@ def main() -> None:
                 headlines[item["ref"]] = item
     except Exception as error:
         problems.append(f"News: {type(error).__name__}: {str(error)[:120]}")
+    read_now = 0
+    try:
+        read_now = web_sources.add_articles(sorted(headlines.values(), key=lambda item: item["published_utc"]))
+    except Exception as error:
+        problems.append(f"News articles: {type(error).__name__}: {str(error)[:120]}")
 
     inbox = {
         "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: "
-                 "nothing here is tagged or judged. Rewritten every hour; items never change once listed.",
+                 "nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
         "generated_utc": stamp(now),
         "problems": problems,
         "price_source": price_source,
@@ -188,7 +193,7 @@ def main() -> None:
         json.dump(inbox, handle, indent=1, ensure_ascii=False)
         handle.write("\n")
     print(f"prices {len(prices)}, filings {len(filed)}, broker changes {len(changes)}, "
-          f"news {len(inbox['news'])} (dropped {dropped} unrelated), problems {len(problems)}")
+          f"news {len(inbox['news'])} (dropped {dropped} unrelated, {read_now} articles read), problems {len(problems)}")
 
 
 if __name__ == "__main__":

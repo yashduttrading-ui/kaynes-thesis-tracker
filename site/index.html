@@ -86,7 +86,20 @@ section { display: flex; flex-direction: column; gap: 18px; }
 .move .name b { font-size: 15px; font-weight: 600; line-height: 1.3; }
 .move .plot { position: relative; height: 64px; }
 .move .plot svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; overflow: visible; }
-.move .plot i { position: absolute; width: 10px; height: 10px; border-radius: 50%; border: 2px solid #fff; transform: translate(-50%, -50%); }
+.move .plot button.dot { position: absolute; width: 12px; height: 12px; padding: 0; margin: 0; border-radius: 50%; border: 2px solid #fff; transform: translate(-50%, -50%); cursor: pointer; font: inherit; }
+.move .plot button.dot::after { content: ""; position: absolute; inset: -12px; border-radius: 50%; }
+.move .plot button.dot:hover, .move .plot button.dot:focus-visible, .move .plot button.dot[aria-expanded="true"] { outline: 2px solid var(--ink); outline-offset: 1px; }
+#chart circle.mark { cursor: pointer; } #chart circle.mark:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.peek { position: absolute; z-index: 20; width: 360px; max-width: calc(100vw - 24px); max-height: 70vh; overflow: auto; background: #fff; border: 1px solid var(--border); border-radius: 16px; box-shadow: 0 12px 32px rgba(16, 42, 67, .18); padding: 14px 16px 12px; display: flex; flex-direction: column; gap: 12px; }
+.peek .one { display: flex; flex-direction: column; gap: 6px; } .peek .one + .one { border-top: 1px solid var(--border); padding-top: 12px; }
+.peek .meta { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; font-size: 13px; color: var(--faint); } .peek .meta .date { color: var(--ink); font-weight: 600; }
+.peek h4 { margin: 0; font-size: 15.5px; line-height: 1.35; font-weight: 600; padding-right: 26px; }
+.peek p { margin: 0; font-size: 14px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.peek .effect { font-size: 13px; color: var(--faint); }
+.peek .go { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; } .peek .go button { background: none; border: 0; padding: 0; font: inherit; font-weight: 600; color: var(--teal-text); cursor: pointer; text-decoration: underline; }
+.peek .shut { position: absolute; top: 8px; right: 8px; background: #fff; border: 0; border-radius: 50%; width: 28px; height: 28px; font-size: 18px; line-height: 1; cursor: pointer; color: var(--faint); }
+.item.flash { box-shadow: 0 0 0 3px var(--teal); transition: box-shadow .3s; }
+.moves .hint { font-size: 13px; color: var(--faint); padding: 8px 0 0; }
 .move .score { font-size: 20px; font-weight: 600; text-align: right; }
 .move .score.up { color: var(--teal-text); } .move .score.down { color: var(--red); }
 .moves .axis { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr) 56px; gap: 16px; padding-top: 8px; font-size: 12.5px; color: var(--faint); }
@@ -318,7 +331,7 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
       var box = $('feed'); box.textContent = '';
       items.filter(function (i) { return filter === 'all' || i.stance === filter; }).forEach(function (i) {
         var t = D.theses.filter(function (x) { return x.id === i.thesis; })[0];
-        var card = el('div', 'item ' + i.stance), meta = el('div', 'meta');
+        var card = el('div', 'item ' + i.stance), meta = el('div', 'meta'); card.id = 'e-' + i.id;
         meta.appendChild(el('span', 'date', fmtDate(i.date, true)));
         meta.appendChild(el('span', 'pill ' + i.stance, STANCE[i.stance]));
         meta.appendChild(el('span', 'pill neutral', i.weight + ' weight'));
@@ -334,6 +347,13 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
       });
     }
     drawFeed();
+    jump = function (id) {
+      filter = 'all'; Array.prototype.forEach.call($('filters').children, function (x, n) { x.setAttribute('aria-pressed', n === 0); });
+      drawFeed(); closePeek();
+      var card = $('e-' + id); if (!card) return;
+      card.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+      card.classList.add('flash'); setTimeout(function () { card.classList.remove('flash'); }, 2400);
+    };
 
     // Tests
     D.tests.forEach(function (t) {
@@ -356,6 +376,36 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
   }
 
   // Running score per thesis: a step line from the day of the call to the last update
+  var jump = function () {}, peek = null, peekFrom = null;
+  function closePeek() { if (peek) { peek.remove(); peek = null; } if (peekFrom) { peekFrom.setAttribute('aria-expanded', 'false'); peekFrom = null; } }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && peek) { var f = peekFrom; closePeek(); if (f && f.focus) f.focus(); } });
+  document.addEventListener('click', function (e) { if (peek && !peek.contains(e.target) && e.target !== peekFrom) closePeek(); });
+  window.addEventListener('resize', closePeek);
+  // A small preview of the entries behind a point on a chart. list: [{item, before, after}] (before and after are optional)
+  function openPeek(from, list, D) {
+    var same = peekFrom === from; closePeek(); if (same) return;
+    peek = el('div', 'peek'); peek.setAttribute('role', 'dialog'); peek.setAttribute('aria-label', 'What happened at this point');
+    var shut = el('button', 'shut', '×'); shut.type = 'button'; shut.setAttribute('aria-label', 'Close'); shut.addEventListener('click', function () { closePeek(); if (from.focus) from.focus(); }); peek.appendChild(shut);
+    function sign(v) { return (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v); }
+    list.forEach(function (x) {
+      var i = x.item, one = el('div', 'one'), meta = el('div', 'meta'), t = D.theses.filter(function (y) { return y.id === i.thesis; })[0];
+      meta.appendChild(el('span', 'date', fmtDate(i.date, true)));
+      meta.appendChild(el('span', 'pill ' + i.stance, STANCE[i.stance]));
+      meta.appendChild(el('span', 'pill neutral', i.weight + ' weight'));
+      one.appendChild(meta); one.appendChild(el('h4', null, i.title)); one.appendChild(el('p', null, i.why));
+      if (x.after != null) one.appendChild(el('div', 'effect', (t ? 'Thesis ' + t.id : 'The trade') + (x.before === x.after ? ': score unchanged at ' + sign(x.after) : ': score moved from ' + sign(x.before) + ' to ' + sign(x.after))));
+      var go = el('div', 'go'), full = el('button', null, 'See the full entry'); full.type = 'button'; full.addEventListener('click', function () { jump(i.id); }); go.appendChild(full);
+      if (i.url) { var a = el('a', null, 'Open the source'); a.href = i.url; a.target = '_blank'; a.rel = 'noopener'; go.appendChild(a); }
+      one.appendChild(go); peek.appendChild(one);
+    });
+    document.body.appendChild(peek); peekFrom = from; from.setAttribute('aria-expanded', 'true');
+    var r = from.getBoundingClientRect(), w = peek.offsetWidth, h = peek.offsetHeight;
+    var left = Math.max(12, Math.min(r.left + r.width / 2 - w / 2, document.documentElement.clientWidth - w - 12));
+    var top = r.bottom + 10; if (top + h > window.innerHeight - 8 && r.top - h - 10 > 8) top = r.top - h - 10;
+    peek.style.left = (left + window.scrollX) + 'px'; peek.style.top = (top + window.scrollY) + 'px';
+    shut.focus({ preventScroll: true });
+  }
+
   function drawMoves(D) {
     var NS = 'http://www.w3.org/2000/svg', box = $('moves'), t0 = d(D.call.entryDate).getTime(), t1 = Math.max(d(D.updated).getTime(), t0 + 86400000);
     function xp(day) { return Math.max(0, Math.min(100, (d(day).getTime() - t0) / (t1 - t0) * 100)); }
@@ -375,12 +425,19 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
       pts += ' 100,' + yp(prev);
       var pl = document.createElementNS(NS, 'polyline'); pl.setAttribute('points', pts); pl.setAttribute('fill', 'none'); pl.setAttribute('stroke', '#1f4262'); pl.setAttribute('stroke-width', 2.2); pl.setAttribute('stroke-linejoin', 'round'); pl.setAttribute('vector-effect', 'non-scaling-stroke'); svg.appendChild(pl);
       plot.appendChild(svg);
-      steps.forEach(function (s) { var m = el('i', 'dot ' + s[0].stance); m.style.left = xp(s[0].date) + '%'; m.style.top = yp(s[1]) + '%'; m.title = fmtDate(s[0].date) + ': ' + s[0].title; plot.appendChild(m); });
+      var before = 0, withScores = steps.map(function (s) { var o = { item: s[0], before: before, after: s[1] }; before = s[1]; return o; });
+      withScores.forEach(function (o) {
+        var m = el('button', 'dot ' + o.item.stance); m.type = 'button'; m.style.left = xp(o.item.date) + '%'; m.style.top = yp(o.after) + '%';
+        m.setAttribute('aria-label', fmtDate(o.item.date) + ': ' + o.item.title + '. Show details'); m.setAttribute('aria-expanded', 'false'); m.title = fmtDate(o.item.date) + ': ' + o.item.title;
+        m.addEventListener('click', function () { openPeek(m, withScores.filter(function (z) { return z.item.date === o.item.date; }), D); });
+        plot.appendChild(m);
+      });
       row.appendChild(plot);
       row.appendChild(el('span', 'score ' + (score > 0 ? 'up' : score < 0 ? 'down' : ''), (score > 0 ? '+' : score < 0 ? '−' : '') + Math.abs(score)));
       box.appendChild(row);
     });
     var axis = el('div', 'axis'), mid = el('div'); axis.appendChild(el('span')); mid.appendChild(el('span', null, fmtDate(D.call.entryDate, true))); mid.appendChild(el('span', null, fmtDate(D.updated, true))); axis.appendChild(mid); axis.appendChild(el('span')); box.appendChild(axis);
+    box.appendChild(el('div', 'hint', 'Select any point to see what caused it.'));
   }
 
   function drawChart(D) {
@@ -415,6 +472,11 @@ td .small { display: block; color: var(--faint); font-size: 13px; }
       var k = seen[idx] = (seen[idx] || 0) + 1;
       var dot = s('circle', { cx: x(idx), cy: y(P[idx][1]) - (k - 1) * 13, r: 5.5, fill: col[it.stance], stroke: '#fff', 'stroke-width': 2 });
       var tt = document.createElementNS(NS, 'title'); tt.textContent = fmtDate(it.date) + ': ' + it.title; dot.appendChild(tt);
+      dot.setAttribute('class', 'mark'); dot.setAttribute('tabindex', '0'); dot.setAttribute('role', 'button'); dot.setAttribute('aria-label', fmtDate(it.date) + ': ' + it.title + '. Show details');
+      (function (dot, it) {
+        var show = function () { openPeek(dot, D.items.filter(function (z) { return z.date === it.date; }).map(function (z) { return { item: z }; }), D); };
+        dot.addEventListener('click', show); dot.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } });
+      })(dot, it);
     });
     var lp = P[P.length - 1];
     s('text', { x: x(P.length - 1) - 8, y: y(lp[1]) - 30, 'text-anchor': 'end', 'font-size': 13, 'font-weight': 600, fill: tok('--ink') }, '₹' + Math.round(lp[1]).toLocaleString('en-IN'));
