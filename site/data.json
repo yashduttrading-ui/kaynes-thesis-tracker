@@ -166,6 +166,8 @@
     }
   ],
   "seen": {
+"news:1Y29vcUc2TUVhZDdYQmxyRWc": "skip: machine-written analysis or statistics page",
+"news:FWOVdkNXhyekVKMWgtcGJ0MQ": "skip: machine-written analysis or statistics page",
     "filing:108269": "2026-12-24-pcb-plant-ready",
     "nse:106897805": "skip: same event as 2026-12-24-pcb-plant-ready",
     "broker:2026-12-23T17:04:59Z": "2026-12-23-broker-snapshot",
