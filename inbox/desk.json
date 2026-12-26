@@ -1,6 +1,6 @@
 {
- "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour; items never change once listed.",
- "generated_utc": "2026-12-25T15:20:03Z",
+ "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
+ "generated_utc": "2026-12-26T05:59:08Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -299,7 +299,10 @@
    "publisher": "ET Now",
    "title": "Kaynes Technology shares surge 7%; Religare analyst sees key resistance at Rs 3,000",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdEdwWkhVZUlyblRIdng3QmJVUjlpcThwSVVGa2ZHSldKQkZ0VWJaajF3bzRydEc3czNhREFORGpJa3BfSTVnMVV3MkNJSndpUU05bFlvZmN6ZG91WTlDdVBrRHJEZENycDNNellwaUpUNnpmRTQwSDhlcTRIaU1tZEhhZUVPSHE3eHVFeU1CeV9rSjc2VnUySlJWRVFoZHpyUWpyQW9qTkRfVHhJem1mRDFzOHF0bWd0MUNtQ3l0eGJER0w0dXVKUXJLaEXSAdIBQVVfeXFMT2d4NmlKT2NqN1ZnaGgtdUNoSll4ZnpYbVBJYW9LeFNJWWE3dUN0Y0Z2SzBpOVpHRWdWUkVJdGRaYVJaNl9pTkdaLUdkR3oyYWxmLVlILXdyTkFmLVRiWlVPZHRLeVl2R1hFaGJSNUcxb3p4cXFBRm5YV1N1VWNzQVdfcDUyUFdxSk9oTm5maVQ5cnE4dThNRm5hUHpvbHpTMmhXcy10VzFuTUlXMXhILVdrY2dHNjA1NlhxbUZ6UHpMRmYwWjNhZFBlaFFYVld0WGpn?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://www.etnownews.com/markets/kaynes-technology-shares-surge-7-religare-analyst-sees-key-resistance-at-rs-3000-article-156714935",
+   "article_problem": "ValueError: the page had no readable article text"
   },
   {
    "ref": "news:QjI3RVZ1VXcwVUtGaEUycmFB",
@@ -308,7 +311,12 @@
    "publisher": "The Financial Express",
    "title": "Kaynes, Dixon, Avalon: Motilal Oswal’s 6 EMS stock picks with 23-35% upside",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWE2TWtSQlR4aTMxVHdHLXZhVTlTbkF3MjlpQlVvdmpXTVNuOVZFSTBXWnp0VmQ3MXg5RDFqSXpaZzlzd1FRSy1sVlBISXZzN0gxUVpyTXF4YjRNYmNXb0w2ZVBINThNc3RIM3oweFlMellPeGY2bGtuQi1kQ2VpYm11WG1McXM0VXhyZHZTSjhqakFNaTJnWVgzUl9zbnZHUzB4QXhBY1ZrWlJvQkhSTk1EMGFzWFRZdG1j0gHCAUFVX3lxTE1ScFBnY0VfQUZHWEV4cTBwb0NaTEFWTTVuTk9TT1d4eU9PWDQ4TmFGMkQ0N2tpSUF2R0xHZTgtSFg3Vlotb1VHaGJQM1Z0elBIbmhuVVRPVTFDdEoxeEtoQU1mVHh2MWdtYWhoSS1mREVwV1d0TkJKZVNlXzl3bVdSaHUxWEMyTFZtZzllVnUya3VET3h4UzdfZ1Z3YTQyT2JlM253Z1VhVW0tUzBtSnh1QjI3RVZ1VXcwVUtGaEUycmFB?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://www.financialexpress.com/market/kaynes-dixon-avalon-motilal-oswals-6-ems-stock-picks-with-23-35-upside-4417510/",
+   "excerpt": "Motilal Oswal Financial Services has retained ‘Buy’ ratings on six electronics manufacturing services (EMS) companies, with Kaynes Technology offering the highest potential upside of 35%, followed by Syrma SGS Technology at 27%, Cyient DLM and Dixon Technologies at 26% each, Avalon Technologies at 24% and Amber Enterprises at 23%.\nThe brokerage sees semiconductor equipment manufacturing emerging as a high-value growth opportunity for Indian EMS companies as global chipmakers expand production capacity and increase sourcing from India. Avalon Technologies and Cyient DLM have already secured business in this segment, with the brokerage expecting both companies to benefit from higher product allocations and manufacturing opportunities across global equipment makers.\nAccording to SEMI estimates cited in the report, global semiconductor equipment spending is expected to increase from $182 billion in CY26 to $279 billion in CY28, implying a compound annual growth rate of 24%. Motilal Oswal estimates the global electronics market within semiconductor equipment at $19 billion in CY26, of which the EMS-serviceable opportunity stands at around $8 billion. This is expected to grow to $12 billion by CY28.\nWafer fabrication equipment accounts for about 75% of the EMS-addressable market, led by deposition and etching equipment. Test equipment represents around 23%, while assembly and packaging equipment accounts for the remaining 3%.\nThe brokerage expects Indian EMS companies to gain business across power distribution boxes, printed circuit board assemblies (PCBAs), cable harnesses, control assemblies and integrated subsystems. As suppliers qualify with global original equipment manufacturers (OEMs), they can expand the number of components supplied within each machine and increase revenue per customer.\n“We believe Indian EMS players can outpace equipment market growth by increasing revenue per machine,” Motilal Oswal said.\nIndia’s cost competitiveness and supply constraints face",
+   "article_states_published": "2026-12-23T11:51:39+05:30",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   },
   {
    "ref": "news:1Y29vcUc2TUVhZDdYQmxyRWc",
@@ -317,7 +325,12 @@
    "publisher": "Simply Wall St",
    "title": "Kaynes Technology India (NSEI:KAYNES) - Stock Analysis",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXRvTHhSRUI3MmdJTDdPVlptUnJ5bVB5c01QRTlKYUVKYnl1VlFRVjB3cDZnOUNvNXc4T2Q4UW1FczZWc1lnTEZwb0VqRFBIRUxzSHA0TUo1NThERTNxTDhyQldoekZ2QjY2dnV2QmtJQ1F1Y29vcUc2TUVhZDdYQmxyRWc?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://simplywall.st/stocks/in/tech/nse-kaynes/kaynes-technology-india-shares",
+   "excerpt": "Designs, manufactures, and sells electronic modules and solutions in India and internationally. More details\nFor Q2 FY27, Kaynes Technology reported consolidated revenue of INR 9,525 million, an EBITDA of INR 1,256 million (13.2% margin), and a PAT of INR 398 million. The order book remains strong at INR 106,252 million. Management emphasized a strategic shift toward balance sheet strength, intentionally moderating revenue from the smart meter business to prioritize cash collection and improve receivables.\nManagement highlighted that operationalizing its OSAT and PCB units and forming a strategic partnership with Vishay are critical for long-term growth. They reaffirmed confidence in achieving >30% growth for the electronics business in FY27, citing strong traction in high-margin sectors like aerospace and railways.\nFollowing the results, Kaynes Technology shares fell by approximately 6% on November 16, 2026. Analysts attributed the decline primarily to the revenue miss and investor concerns regarding the significant accounting restatements and the impact of lower smart meter sales on overall growth targets.\nSee what 75 others think this stock is worth. Follow their fair value or set your own to get alerts.\nReturn vs Industry : KAYNES underperformed the Indian Electronic industry which returned 33.8% over the past year.\nReturn vs Market : KAYNES underperformed the Indian Market which returned -0.8% over the past year.\nStable Share Price : KAYNES has not had significant price volatility in the past 3 months compared to the Indian market.\nVolatility Over Time : KAYNES's weekly volatility (7%) has been stable over the past year.\nKaynes Technology India Limited designs, manufactures, and sells electronic modules and solutions in India and internationally. It provides conceptual design, process engineering, integrated manufacturing, and life cycle support for various industries including automotive, industrial, aerospace and defence, outer-space, medical, railways, inter",
+   "article_states_published": "2026-12-25T00:00:00.000Z",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   },
   {
    "ref": "news:psay1yQUE1ekNhVXlLeGMwMw",
@@ -326,7 +339,11 @@
    "publisher": "TradingView",
    "title": "Kaynes Technology India Ltd. Market Cap – BSE:KAYNES",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GX2VySmV1M2c1XzZtZnJ6YWgyYTVRODg2WnBodHNUTlRWOVRlSURVaUJZZDJvbnBqSlNxZGRLRm1TT1dua2c2YTdxdkppdVB2bjJnRkpsdGZaRVhNeGtnVUxVaW5IN0psay1yQUE1ekNhVXlLeGMwMw?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://www.tradingview.com/symbols/BSE-KAYNES/financials-market-cap/",
+   "excerpt": "As of Dec 26, 2026, Kaynes Technology India Ltd. market cap is ‪181.50 B‬ INR. It moves with the KAYNES stock price and the number of shares outstanding — track both below alongside yearly changes to see what drives Kaynes Technology India Ltd. valuation.",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   },
   {
    "ref": "news:FWOVdkNXhyekVKMWgtcGJ0MQ",
@@ -335,7 +352,11 @@
    "publisher": "TradingView",
    "title": "Kaynes Technology India Ltd. Market Cap – NSE:KAYNES",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yc0xUY0RXdUEySk5oT2pzMW51eUZIWHNuMjdncXdCZnNtMlFadHdVVHZ2b3VzSzEyb3ZrRHA1dHMxNUpjNFE4VEpuenB4Wk1GMTMyd09rdjN1dXhfR3BEYXhWQjFCLWFWOVdkNXhyekVKMWgtcGJ0MQ?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://www.tradingview.com/symbols/NSE-KAYNES/financials-market-cap/",
+   "excerpt": "As of Dec 26, 2026, Kaynes Technology India Ltd. market cap is ‪181.50 B‬ INR. It moves with the KAYNES stock price and the number of shares outstanding — track both below alongside yearly changes to see what drives Kaynes Technology India Ltd. valuation.",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   },
   {
    "ref": "news:MwWXJkZkJvSWk3U0NDWFdFMA",
@@ -344,7 +365,10 @@
    "publisher": "DD News",
    "title": "PM Modi inaugurates Kaynes semiconductor plant in Gujarat, flags push for chip ecosystem",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTnpDX3QwZ2NQVTYzeVBOV2x3bTNwM2xxUlVVUktDbFdVN3lyRVRybjI1MXpkdWJfUFZCajBWV0JpZzl1RFFkV3BCUVpBc09qeWlCdWRxdm00VndwdEg3aWU4ekxTVVNKdGhKZmxtU0xCdjA0RmdUNXc1eWlTdkVXWmxsRnczZHJsVlh1UUYtWGFVUUw3VUhnUWl0YUcxQW9xWlMwWXJkZkJvSWk3U0NDWFdFMA?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://ddnews.gov.in/en/pm-modi-inaugurates-kaynes-semiconductor-plant-in-gujarat-flags-push-for-chip-ecosystem/",
+   "article_problem": "SSLError: Failed to perform, curl: (35) Recv failure: Connection reset by peer. See https://curl.se/libcurl/c/libcurl-errors.html "
   },
   {
    "ref": "news:0ZmNiSGc3bENHOXl6UkJkQXc",
@@ -353,7 +377,10 @@
    "publisher": "TradingView",
    "title": "Kaynes Technology India Announces Readiness For New PCB Manufacturing Facility Via Subsidiary",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQlQyeVo1dEMtTDdHV3c3UVh3WDRvbTZsdEFrTnAza2lyVGs1bmtmb0pCOXljNUlwd1p1N0YtdEhwb2MwaGE5Y1pJX2RjcXVKdzVqVTlHc2E0a3BqR2ZZclNCSlhEZ3Z2c0xyd3dzcUJScWJIZi0wWld5ZDlYeVRfNXQ0ZFdXOGFTdHlfT2xJUktiNHpIYS1nWFVkcUpiRkUwYkYtODI0NUlYM0lsVVNIRGVzSHVWR2pJR2xQNElBWEZHUDEwV01ubjhrSDRFSFotSXl1a2pudXRrYUdQalBkNjI1Rk90ZmNiSGc3bENHOXl6UkJkQXc?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0BU:0-kaynes-technology-india-announces-readiness-for-new-pcb-manufacturing-facility-via-subsidiary/",
+   "article_problem": "ValueError: the page had no readable article text"
   },
   {
    "ref": "news:NEVjVVY3d0VuM1hzbE5zMEZR",
@@ -362,7 +389,12 @@
    "publisher": "Business Upturn",
    "title": "Kaynes Technology India announces readiness to commence PCB manufacturing operations",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1dZSmc5RnNJS2pERDJEd0lrYlp6emlGREJFZEpnM1I0UkRERVg1a3RPTUxwT2tJUU9nZmJsbV8tdjhfX1lqYmVpVEUwU2ZxaV9qMUh5dU5xSWlWZ2phcldWVk90UHlqM3hrMm02SmFSN1FnTzFLR1ZmRHZQQ1RqemVoQmo3LURIRTR3LTdkb2c0X28yNEc4Vmt2ejJTUlIyeXdvYXJpVmhSLUtzNEVjVVY3d0VuM1hzbE5zMEZR?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://businessupturn.com/business/kaynes-technology-india-announces-readiness-to-commence-pcb-manufacturing-operations/",
+   "excerpt": "Kaynes Technology India Limited has announced the readiness for production at its new Printed Circuit Board (PCB) manufacturing facility. The facility is operated through its wholly owned subsidiary, Kaynes Circuits India Private Limited. This announcement was made on 24 December 2026.\nThe new PCB manufacturing business aims to address large-scale production needs for advanced PCBs. This positions the company to meet the growing demand for high-quality, technologically advanced PCB manufacturing capabilities in both India and international markets.\nThe initiative seeks to tackle two significant challenges in the global PCB supply chain: reducing India's import dependence by enhancing domestic PCB manufacturing capabilities, and diversifying global supply chains by providing Original Equipment Manufacturers (OEMs) with an additional reliable source of advanced PCB manufacturing.\nThe commercial rollout of the PCB manufacturing operations is scheduled for the fourth quarter of FY2027. Kaynes Circuits India Private Limited will support end-to-end PCB fabrication across various technologies, including double-sided PCBs, multilayer PCBs of up to 40 layers, and High-Density Interconnect (HDI) technologies. The capabilities also cover fine-line technology, laser-drilled microvias, blind vias, buried vias, via-in-pad, controlled impedance fabrication, and the processing of High-Tg and RF materials.\nDisclaimer: This article is based on a regulatory filing submitted to the National Stock Exchange of India (NSE).\nAdd Business Upturn as a Preferred Source on Google so our stories show up more often in your Search and Top Stories results.",
+   "article_states_published": "2026-12-24T13:55:07.578Z",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   },
   {
    "ref": "news:b0V6UzA3aXF3U3pSS0J2S3Yw",
@@ -371,7 +403,12 @@
    "publisher": "scanx.trade",
    "title": "Kaynes Technology announces PCB manufacturing readiness for Q4FY27",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQXY2RVBEanRDdW1ZR19tYzhaZ3ZSMVJ6RWVVZHRpVXdlaHJHb29pc3lxOTNVaFhjZzVJQk9LRi0xUHQzdnZNMl9aSURZYmNGS3JoVHU1N24weExQSnJFRVpoVGpBU1VmT2g4SE5EUzVRR1VRYnZtSGhQd25VV3hpd0tMb3VGZWlLbVdZWU82WTI5MjNzSkZ1OXdIYzV3YWo2M0xPZ1J3X3dZb0V6UzA3aXF3U3pSS0J2S3Yw?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://scanx.trade/stock-market-news/companies/kaynes-technology-announces-pcb-manufacturing-readiness-q4fy27/59666276",
+   "excerpt": "*this image is generated using AI for illustrative purposes only.\nKaynes Technology India announced the readiness for production of its new Printed Circuit Board (PCB) manufacturing facility, operated through its wholly owned subsidiary, Kaynes Circuits India Private Limited. The commercial rollout of these operations is scheduled for Q4 FY2027.\nThis development marks a strategic expansion into large-scale production of advanced PCBs, aiming to address growing demand for high-quality, technologically advanced manufacturing capabilities in both Indian and global markets.\nThe initiative targets two primary challenges in the global PCB supply chain. First, it seeks to reduce India's import dependence by strengthening domestic PCB manufacturing capabilities. This supports the broader objective of developing a robust electronics manufacturing ecosystem within the country.\nSecond, the facility aims to diversify global supply chains by providing Original Equipment Manufacturers (OEMs) with an additional reliable and scalable source for advanced PCB manufacturing. The move positions the company to serve customers requiring high reliability and manufacturing scalability across demanding electronics applications.\nKaynes Circuits India Private Limited will support end-to-end PCB fabrication across a broad technology spectrum. The capabilities include double-sided PCBs, multilayer PCBs of up to 40 layers, and High-Density Interconnect (HDI) technologies.\nThe specific technical specifications of the manufacturing platform are detailed below:\nThese capabilities are designed to meet the evolving requirements of OEMs needing advanced interconnect technologies. The fine-line technology capabilities are subject to final process qualification.\nKumaran Subramaniam, Chief Executive Officer of Kaynes Circuits India Private Limited, stated that the entity is being established to support advanced PCB fabrication requirements. He highlighted that the capabilities encompass fine-line technol",
+   "article_states_published": "2026-12-24T14:02:15.721Z",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   },
   {
    "ref": "news:MVBCVER4dGU2U1NrNXl0blZN",
@@ -380,7 +417,12 @@
    "publisher": "Sahi",
    "title": "Kaynes Technology Announces PCB Manufacturing Facility Ready For Production",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWE1QVVEOUVIcy1Hc2t0YlMzYk5ob0tNRUI4WlEybUk5eE9PT185ZkRIc2MxdmdCV3llRUtvclhBYXFVVHJsN2dyVFRaTGotdnhEMWtCLXZlZkxJMEQ4MHhGZi02RWVZT19WLXlrQXJvTTZoZ0hLQTQxR2QwRjRvQVNJc1drNTIwZC1FaVg2dTVGMVBCVER4dGU2U1NrNXl0blZN?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://www.sahi.com/news/kaynes-technology-announces-pcb-manufacturing-facility-ready-for-production",
+   "excerpt": "Kaynes Technology has prepared its new Printed Circuit Board manufacturing plant for production under subsidiary Kaynes Circuits India. The move advances the company's backward integration efforts in the electronics system design and manufacturing sector.\nMarket snapshot: Kaynes Technology India Limited has announced that its new Printed Circuit Board manufacturing facility is ready for production. The facility is operated by its wholly owned subsidiary, Kaynes Circuits India Private Limited.\nThe readiness of the Kaynes Circuits PCB plant represents a key step in domestic electronic component manufacturing. In-house board production reduces reliance on external component suppliers and enhances operational efficiency within Kaynes' broader ESDM business.\nLocal production of advanced PCBs positions Kaynes Technology to capture greater value across the electronics manufacturing chain, strengthening lead times and customer onboarding capabilities.\nProduction readiness at the new PCB facility establishes backward integration in high-density board manufacturing, supported by reaffirmed long-term credit ratings at IND A- with a Stable outlook.\nOverweight: Electronics Manufacturing Services (EMS), Printed Circuit Board (PCB) Manufacturing\nIndia's electronics system design and manufacturing sector continues to expand domestic component production to mitigate import dependence on bare printed circuit boards.\nIndia Ratings affirmed Kaynes Technology's long-term rating at IND A- with a Stable outlook on December 5, 2026. CARE Ratings also reaffirmed and withdrew its bank facility ratings on November 27, 2026, following company request and bank no-objection certificates.\nOperationalization of the Kaynes Circuits facility marks a pivotal transition for Kaynes Technology from assembly services to integrated high-value component manufacturing.\nDisclaimer: This news section may include AI-generated or AI-assisted news, summaries, drafts, or insights. All content is subject to human ",
+   "article_states_published": "2026-12-24T14:16:51.000Z",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   },
   {
    "ref": "news:NjFxOF95Vk5IYTRxMEJmaFhn",
@@ -389,7 +431,24 @@
    "publisher": "Howl.link",
    "title": "Kaynes Technology India Ltd announces readiness to Commence PCB Manufacturing Operations through subsidiary",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9aS0pIOGlqSUpaOWVsMEZPeGNuV2VUUXU2TFdaRUE0djB6NjFxOF95Vk5IYTRxMEJmaFhn?oc=5",
-   "source": "News search feed"
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://t.co/ynMzwpXYUh",
+   "article_problem": "ValueError: the page had no readable article text"
+  },
+  {
+   "ref": "news:XWjluUzczSVN2Mk4xOVFadzQ",
+   "published_utc": "2026-12-25T11:45:07Z",
+   "published_india": "25 Dec 2026, 17:15 India time",
+   "publisher": "scanx.trade",
+   "title": "Kaynes Technology India hosts Q1 FY27 earnings call on Aug 8",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcjJuZFMtckxmcHN0TlVQZXVrb0x4Vk9iM0RlcjFPNG1ITUxiSmRHaVVmY3dPWUVGSlV4WTJieURVTExJc2Nnd0ltT2hKNjdSQ3pYX25Lc0YzUkplbzlFdktxWWh3azFkQ0djZ0txTlBsN1FVX2h6X0I0MGJ2NmxNbGVmR0E4a1Y0eWZ2RUNKeWsxMndaUjhFYm5oM0pvSGlEXzUxY2lrVEswYmFxZ0RPSUFXWjluUzczSVN2Mk4xOVFadzQ?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://scanx.trade/stock-market-news/companies/kaynes-technology-india-q1-results-earnings-call-scheduled-for-aug-8/46950841",
+   "excerpt": "Kaynes Technology India Limited announced its Q1 FY27 earnings conference call scheduled for August 8, 2026, at 9:00 AM IST. The call will feature a management discussion followed by a Q&A session, led by Axis Capital's Deepak Agarwal. Key executives including Chairperson Savitha Ramesh and Managing Director Dr. Muthukumar Narayanaswamy will participate. Dial-in numbers are provided for India, Hong Kong, Singapore, UK, and USA.\n*this image is generated using AI for illustrative purposes only.\nKaynes Technology India Limited will host its earnings conference call on Saturday, August 08, 2026, at 9:00 AM IST to discuss financial results for the first quarter of FY27. The event follows the announcement of results for the quarter ended June 2026, providing investors with direct access to senior management for insights into the company’s operational performance and strategic outlook. This disclosure is made pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.\nThe conference call will begin with a brief management discussion on business updates, followed by an interactive question-and-answer session. The proceedings will be led by Deepak Agarwal, Executive Director – Midcaps at Axis Capital, which serves as the call leader. MUFG is listed as the Investor Relations Partner for the event. All relevant information regarding the call has been hosted on the company’s website at www.kaynestechology.co.in .\nSenior leadership from Kaynes Technology India Limited will be available to address investor queries. The panel includes key executives responsible for strategic direction and financial oversight.\nInvestors and analysts can access the call via multiple dial-in numbers across different regions. Pre-registration is recommended to avoid wait times. The schedule accommodates global participants with corresponding time zones provided.\nThe call is scheduled for 09:00 AM IST, which corresponds to 11:30 PM in Hong Kong/Singapore, ",
+   "article_states_published": "2026-08-02T10:16:02.437Z",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   }
  ],
  "next_results_date": "2027-02-02"
