@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-26T21:20:03Z",
+ "generated_utc": "2026-12-27T01:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -499,6 +499,20 @@
    "article_tries": 3,
    "article_url": "https://www.livemint.com/market/market-stats/kaynes-technology-india-q4-results-s0005354",
    "article_problem": "ValueError: the page had no readable article text"
+  },
+  {
+   "ref": "news:5YUi0tTEZMZGx1YkpVMS1QZw",
+   "published_utc": "2026-12-24T08:00:00Z",
+   "published_india": "24 Dec 2026, 13:30 India time",
+   "publisher": "Upstox",
+   "title": "Kaynes Technology Share Price",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0bkxRSFNXYVhJdEU2UkhaeWFwMG1jMGcxYmNiN21rMGxkellDWTU2QWpSaktvdFh6eGpBSHlmTjdCTTE2ME9wU3JLcGN6YnoxUzFvcXBEdFoyYmpvRmRibG5YUi0tTEZMZGx1YkpVMS1QZw?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://upstox.com/stocks/kaynes-technology-ind-ltd-share-price/",
+   "excerpt": "Kaynes Technology share price today: ₹2,709.00 on NSE (+0.56%). Kaynes Technology rose from yesterday's ₹2,694.00 close on 27 Dec, moving between ₹2,676.30 and ₹2,735.00. The stock trades at a P/E of 71.71, lower than three of the nine peers on this page, and has gained 4.36% over the past week. Over one year it is still down 34.22%, with a 52-week range of ₹2,565.00 to ₹4,538.60.\nAuto-generated based on historical fundamentals; not a recommendation to buy/sell.\nKaynes Technology India Limited is an end-to-end and Internet of Things (IoT) solutions-enabled integrated electronics manufacturer. It is engaged in providing conceptual design, process engineering, integrated manufacturing, and life cycle support for players in the automotive, industrial, aerospace and defense, outer-space, nuclear, medical, railways, IoT/information technology (IT) and other segments. It offers Original Equipment Manufacturer (OEM)-Turnkey Solutions-Box Build, OEM-Turnkey Solutions-Printed Circuit Board Assemblies (PCBAs), Original Design Manufacturer (ODM), and Product Design & Engineering and IoT Solutions. It offers turnkey electronics manufacturing services for PCBAs, cable harnesses, magnetics, and plastics. Its ODM offers smart metering technology, smart street lighting, inverter technology, and gallium nitride-based charging technology. It is also involved in the business of supply, installation, operations, and maintenance of smart meters in India.\nSecurities shown are illustrative, not recommendations. Past performance does not guarantee future results.\nTechnical indicators used here are for indicative purposes only. Kindly do not treat it as an investment or trading advice\nKaynes Technology share price is ₹2,709.00 as on 24 Dec, 2026, 15:53 IST.\nIn the last 1 year, Kaynes Technology delivered a return of -34.22%. The Kaynes Technology share price hit a high of ₹4,538.60 and low of ₹2,565.00.\nThe Mutual Fund Shareholding in Kaynes Technology was 10.39% at the end of Sep 2026.\nThe",
+   "article_states_published": "2023",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   },
   {
    "ref": "news:MwWXJkZkJvSWk3U0NDWFdFMA",
