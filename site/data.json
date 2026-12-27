@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "call": {
     "company": "Kaynes Technology India",
     "ticker": "NSE: KAYNES",
@@ -166,8 +166,8 @@
     }
   ],
   "seen": {
-"news:1Y29vcUc2TUVhZDdYQmxyRWc": "skip: machine-written analysis or statistics page",
-"news:FWOVdkNXhyekVKMWgtcGJ0MQ": "skip: machine-written analysis or statistics page",
+    "news:1Y29vcUc2TUVhZDdYQmxyRWc": "skip: machine-written analysis or statistics page",
+    "news:FWOVdkNXhyekVKMWgtcGJ0MQ": "skip: machine-written analysis or statistics page",
     "filing:108269": "2026-12-24-pcb-plant-ready",
     "nse:106897805": "skip: same event as 2026-12-24-pcb-plant-ready",
     "broker:2026-12-23T17:04:59Z": "2026-12-23-broker-snapshot",
@@ -199,7 +199,13 @@
     "news:NEVjVVY3d0VuM1hzbE5zMEZR": "skip: same event as 2026-12-24-pcb-plant-ready",
     "news:b0V6UzA3aXF3U3pSS0J2S3Yw": "skip: same event as 2026-12-24-pcb-plant-ready",
     "news:MVBCVER4dGU2U1NrNXl0blZN": "skip: same event as 2026-12-24-pcb-plant-ready",
-    "news:NjFxOF95Vk5IYTRxMEJmaFhn": "skip: same event as 2026-12-24-pcb-plant-ready"
+    "news:NjFxOF95Vk5IYTRxMEJmaFhn": "skip: same event as 2026-12-24-pcb-plant-ready",
+    "news:TG00V08yeDY5MjdmbWhrc2Fn": "skip: old story from 8 Dec 2026, sector round-up with no bearing on a thesis",
+    "news:BUQm1GaTdjT05XY3p3SFZOZw": "skip: machine-written analysis or statistics page",
+    "news:ldE8xekdwZnNPQWxHNGV6NDQ": "skip: machine-written analysis or statistics page",
+    "news:NqSUtraVFENHFlNTB3a3Mwdw": "skip: machine-written analysis or statistics page",
+    "news:5YUi0tTEZMZGx1YkpVMS1QZw": "skip: machine-written analysis or statistics page",
+    "news:XWjluUzczSVN2Mk4xOVFadzQ": "skip: old story from Aug 2026 (Q1 FY27 call date)"
   },
   "tests": [
     {
