@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-27T03:20:03Z",
+ "generated_utc": "2026-12-27T04:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -522,7 +522,7 @@
    "title": "KAYNES TECHNOLOGY IND LTD Option Chain - Live KAYNES TECHNOLOGY IND LTD Option Chain Data, OI & Price",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JdXZ0NHdJUDFvVEJIelBNaXhNTk5UcFZDNkhPaUd2SG0xdzhla3k2bVVpTW0tbkxsVnl0R0tMamNUazhVY1Z6N0FUMzI3WGYzN0Vsc3N3aFdsWVlUTzE1TnRXSllWendNQ1E?oc=5",
    "source": "News search feed",
-   "article_tries": 2,
+   "article_tries": 3,
    "article_url": "https://upstox.com/option-chain/kaynes-technology-ind-ltd/",
    "article_problem": "ValueError: the page had no readable article text"
   },
