@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-27T15:20:03Z",
+ "generated_utc": "2026-12-27T16:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -547,7 +547,7 @@
    "title": "Kaynes Technology India Limited (KAYNES.NS) stock price, news, quote and history",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zVFRQbWtSMWI5NVQ0WENMLVVjdk1veTFLT2NvSWVsQ2RjS1Q4WmtaV01CR0stRld2azQ3VTI2SEFNc2ZqSHM2U2xZajNJVU1pWkVIcE5xSHJuNlhMQzZiQ1pQY2ZRa1BE?oc=5",
    "source": "News search feed",
-   "article_tries": 2,
+   "article_tries": 3,
    "article_url": "https://uk.finance.yahoo.com/quote/KAYNES.NS/latest-news/",
    "article_problem": "ValueError: the page had no readable article text"
   },
