@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-27T07:20:03Z",
+ "generated_utc": "2026-12-27T14:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -538,6 +538,18 @@
    "article_url": "https://ca.finance.yahoo.com/quote/KAYNES.BO/",
    "excerpt": "Kaynes Technology India Limited designs, manufactures, and sells electronic modules and solutions in India and internationally. It provides conceptual design, process engineering, integrated manufacturing, and life cycle support for various industries including automotive, industrial, aerospace and defence, outer-space, medical, railways, internet of things, information technology, and other industries. Kaynes Technology India Limited was founded in 1988 and is based in Mysore, India.\nTrailing total returns as of 2026-12-24, which may include dividends or other distributions. Benchmark is S&P BSE SENSEX (^BSESN) .",
    "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
+  },
+  {
+   "ref": "news:SHJuNlhMQzZiQ1pQY2ZRa1BE",
+   "published_utc": "2026-12-24T10:08:07Z",
+   "published_india": "24 Dec 2026, 15:38 India time",
+   "publisher": "Yahoo Finance UK",
+   "title": "Kaynes Technology India Limited (KAYNES.NS) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zVFRQbWtSMWI5NVQ0WENMLVVjdk1veTFLT2NvSWVsQ2RjS1Q4WmtaV01CR0stRld2azQ3VTI2SEFNc2ZqSHM2U2xZajNJVU1pWkVIcE5xSHJuNlhMQzZiQ1pQY2ZRa1BE?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://uk.finance.yahoo.com/quote/KAYNES.NS/latest-news/",
+   "article_problem": "ValueError: the page had no readable article text"
   },
   {
    "ref": "news:MwWXJkZkJvSWk3U0NDWFdFMA",
