@@ -1,9 +1,7 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-28T12:20:03Z",
- "problems": [
-  "News: HTTPError: HTTP Error 429: "
- ],
+ "generated_utc": "2026-12-28T13:20:03Z",
+ "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
   [
@@ -61,6 +59,10 @@
   [
    "2026-12-24",
    2709.0
+  ],
+  [
+   "2026-12-28",
+   2724.0
   ]
  ],
  "filings": [
@@ -201,6 +203,20 @@
    "article_tries": 3,
    "article_url": "https://www.kalkine.co.in/article/news/fo-ban-on-11-december-ambuja-cements-apl-apollo-tubes-kaynes-technology-manappuram-finance-and-sail",
    "article_problem": "HTTPError: HTTP Error 403: "
+  },
+  {
+   "ref": "news:R3lSUVVoX2QtWWlmTzBDWU8w",
+   "published_utc": "2026-12-12T08:00:00Z",
+   "published_india": "12 Dec 2026, 13:30 India time",
+   "publisher": "IPO Watch",
+   "title": "Kaynes Technology India IPO Subscription Status: Subscribed 0x",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sV2h6OEV4NXZILWJZSWxkaE9IZkFQZmV3MHZubE1LaS1udTJKSW1neGgtMFRIMENYc2VDZk5zWnh6MjZFalZvdkF3REpyc1FnZ3U2dVZxcFBfbVUwVm5SMnFaeVlDR3lSUVVoX2QtWWlmTzBDWU8w?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://ipowatch.in/kaynes-technology-india-ipo-subscription-status/",
+   "excerpt": "Electric Equipments - Transformers · Listed on BSE , NSE · 10 Nov 2022 - 14 Nov 2022\nKaynes Technology India IPO subscription status shows investor demand across QIB, NII and retail categories. The issue's open date is November 10, 2022 , and closing on November 14, 2022 . Investors can check the day-wise and category-wise subscription details, including the overall subscription multiple, to track demand for the IPO during its bidding period. Live IPO subscription information updates every 10 minutes from respective exchanges.",
+   "article_states_published": "2026-12-12T12:32:14.493Z",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   },
   {
    "ref": "news:TNzBSY3ladGUtYmhHWFB6a3c",
@@ -688,6 +704,20 @@
    "article_tries": 3,
    "article_url": "https://www.kalkine.co.in/article/announcements/kaynes-technology-india-nsekaynes-why-has-the-trading-window-been-shut-from-january-2027",
    "article_problem": "HTTPError: HTTP Error 403: "
+  },
+  {
+   "ref": "news:ellsajA4cEtuTlVrR3RhbkJH",
+   "published_utc": "2026-12-28T11:45:56Z",
+   "published_india": "28 Dec 2026, 17:15 India time",
+   "publisher": "Bisinfotech",
+   "title": "Kaynes Semicon Supports Viksit Gujarat's Semiconductor Chain",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaE9nOTFVVm9jMFkzb0hKZEs4TlJPanlpYm5CU2J5V29VOFR1ZmNpYWNBZWhzSUw0QU5pQ19ScjV3c0hTN2pwdmpHSzZySDlFSWFfbkNuWFNLcVhrd3N5VU5xa1o1YkFycVF2M05pSW94MlJ6eDB6aVllbEZRbW85TThfSjZGUW9ORDQzdl9mQ3pHemcyWlNMYkk0RGtIa2hqdEtnX2dPd0RsUDJtRklqemFKenZaZHZOTjJJUk5DellsajA4cEtuTlVrR3RhbkJH?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://www.bisinfotech.com/kaynes-semicon-participates-in-viksit-gujarat-semiconductor-policy-2-0-for-resilient-domestic-supply-chain/",
+   "excerpt": "By navigating our site, you agree to allow us to use cookies, in accordance with our Privacy Policy.\nKaynes Semicon participated in the launch of the Viksit Gujarat Semiconductor Policy 2.0. The initiative was aimed at establishing a trusted and resilient semiconductor ecosystem in Gujarat. Representing Kaynes Semicon at the launch was Saif Alam, Government Relations, who joined government leaders, industry representatives, and ecosystem stakeholders for the announcement.\nAligned with the broader framework of the India Semiconductor Mission 2.0, the Viksit Gujarat Semiconductor Policy 2.0 similarly expands institutional attention across multiple segments of the semiconductor value chain. Its scope encompasses chip design, semiconductor fabrication plants, ATMP, OSAT, capital equipment and manufacturing materials, research and development, and workforce skill development.\nThrough these measures, the policy seeks to consolidate regional semiconductor hubs, like Sanand and Dholera, while strengthening domestic supply networks, speeding up capital deployment, and encouraging advanced packaging and chip manufacturing capabilities within the state.\nFor a semiconductor manufacturer operating in Sanand, Gujarat, the policy framework can support faster project execution, reinforce domestic vendor-supply chains, and build much-needed industrial infrastructure. This can empower India’s potential towards becoming a globally recognizable semiconductor provider with enhanced value addition.\nNational and state initiatives continue to propel the nation towards more robust and autonomous domestic value chains. Thus, there is a greater call for sustained coordination across public policy, investment, technological capabilities, and workforce training.\nTo facilitate an expansive semiconductor ecosystem in Gujarat would necessitate meeting the interdependent requirements across various stages of production. Though fabrication and outsourced packaging facilities anchor manufacturing, th",
+   "article_states_published": "2026-12-28T11:44:25+00:00",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   }
  ],
  "next_results_date": "2027-02-02"
