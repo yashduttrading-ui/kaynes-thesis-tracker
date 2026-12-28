@@ -1,7 +1,9 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-28T10:20:03Z",
- "problems": [],
+ "generated_utc": "2026-12-28T11:20:03Z",
+ "problems": [
+  "News: HTTPError: HTTP Error 429: "
+ ],
  "price_source": "NSE official closing prices",
  "prices": [
   [
@@ -674,7 +676,7 @@
    "title": "Kaynes Technology KAYNES Trading Window Closure Jan 2027",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWGFpSEVlYXdKNG1JRXl4akJjcG42ZFluSmdRXzkwa0ZxODJWdWRpWnpiYXUtVDMzS0c0QUVQUVZEZ0REcGpSeEpBMHgyck05ZWZ1enRQTmFfai1QWF8tZ0VEaFVPOV9ZSFAyLVZDTmtaQXRxWnBFQ2lWdVExdjV6UFZNZzNDSXZsZHZ4d0Rva1ppcGpCTkJFcmZkLWYxbWV4RmM1T2x5U3dRLU5JcTJuWUxxNWJJQW04TVZNZ2p2cW5pRGp4TnMxRUlUUThOamlXVFE?oc=5",
    "source": "News search feed",
-   "article_tries": 1,
+   "article_tries": 2,
    "article_url": "https://www.kalkine.co.in/article/announcements/kaynes-technology-india-nsekaynes-why-has-the-trading-window-been-shut-from-january-2027",
    "article_problem": "HTTPError: HTTP Error 403: "
   }
