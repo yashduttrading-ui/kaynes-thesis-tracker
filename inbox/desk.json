@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-28T17:20:03Z",
+ "generated_utc": "2026-12-28T18:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -124,14 +124,37 @@
      "to": 3075.0
     }
    ]
+  },
+  {
+   "ref": "broker:2026-12-28T18:01:27Z",
+   "seen_utc": "2026-12-28T18:01:27Z",
+   "seen_india": "28 Dec 2026, 23:31 India time",
+   "note": "Seen at this time by a daily snapshot; the change happened on or shortly before it.",
+   "changes": [
+    {
+     "what": "Analysts covering the stock",
+     "from": 20.0,
+     "to": 21.0
+    },
+    {
+     "what": "Analysts rating it a sell",
+     "from": 10.0,
+     "to": 11.0
+    },
+    {
+     "what": "Average price target (rupees)",
+     "from": 3075.0,
+     "to": 3085.71
+    }
+   ]
   }
  ],
  "broker_now": {
-  "Analysts covering the stock": 20.0,
+  "Analysts covering the stock": 21.0,
   "Analysts rating it a buy": 5.0,
   "Analysts rating it a hold": 5.0,
-  "Analysts rating it a sell": 10.0,
-  "Average price target (rupees)": 3075.0,
+  "Analysts rating it a sell": 11.0,
+  "Average price target (rupees)": 3085.71,
   "Highest price target (rupees)": 4015.0,
   "Lowest price target (rupees)": 2380.0
  },
