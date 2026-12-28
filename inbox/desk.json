@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-28T11:20:03Z",
+ "generated_utc": "2026-12-28T12:20:03Z",
  "problems": [
   "News: HTTPError: HTTP Error 429: "
  ],
@@ -77,6 +77,15 @@
    "also": [
     "filing:108269"
    ]
+  },
+  {
+   "ref": "filing:108364",
+   "published_utc": "2026-12-28T08:54:46Z",
+   "published_india": "28 Dec 2026, 14:24 India time",
+   "type": "announcement",
+   "title": "Trading Window-XBRL: Kaynes Technology India Limited has informed the Exchange about Closure of Trading Window",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_20675_WebXMLFile_20261228_142445678.xml",
+   "source": "NSE company announcements"
   },
   {
    "ref": "nse:106899926",
@@ -676,7 +685,7 @@
    "title": "Kaynes Technology KAYNES Trading Window Closure Jan 2027",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWGFpSEVlYXdKNG1JRXl4akJjcG42ZFluSmdRXzkwa0ZxODJWdWRpWnpiYXUtVDMzS0c0QUVQUVZEZ0REcGpSeEpBMHgyck05ZWZ1enRQTmFfai1QWF8tZ0VEaFVPOV9ZSFAyLVZDTmtaQXRxWnBFQ2lWdVExdjV6UFZNZzNDSXZsZHZ4d0Rva1ppcGpCTkJFcmZkLWYxbWV4RmM1T2x5U3dRLU5JcTJuWUxxNWJJQW04TVZNZ2p2cW5pRGp4TnMxRUlUUThOamlXVFE?oc=5",
    "source": "News search feed",
-   "article_tries": 2,
+   "article_tries": 3,
    "article_url": "https://www.kalkine.co.in/article/announcements/kaynes-technology-india-nsekaynes-why-has-the-trading-window-been-shut-from-january-2027",
    "article_problem": "HTTPError: HTTP Error 403: "
   }
