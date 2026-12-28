@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-27T16:20:03Z",
+ "generated_utc": "2026-12-28T05:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -642,6 +642,18 @@
    "excerpt": "Kaynes Technology India Limited announced its Q1 FY27 earnings conference call scheduled for August 8, 2026, at 9:00 AM IST. The call will feature a management discussion followed by a Q&A session, led by Axis Capital's Deepak Agarwal. Key executives including Chairperson Savitha Ramesh and Managing Director Dr. Muthukumar Narayanaswamy will participate. Dial-in numbers are provided for India, Hong Kong, Singapore, UK, and USA.\n*this image is generated using AI for illustrative purposes only.\nKaynes Technology India Limited will host its earnings conference call on Saturday, August 08, 2026, at 9:00 AM IST to discuss financial results for the first quarter of FY27. The event follows the announcement of results for the quarter ended June 2026, providing investors with direct access to senior management for insights into the company’s operational performance and strategic outlook. This disclosure is made pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.\nThe conference call will begin with a brief management discussion on business updates, followed by an interactive question-and-answer session. The proceedings will be led by Deepak Agarwal, Executive Director – Midcaps at Axis Capital, which serves as the call leader. MUFG is listed as the Investor Relations Partner for the event. All relevant information regarding the call has been hosted on the company’s website at www.kaynestechology.co.in .\nSenior leadership from Kaynes Technology India Limited will be available to address investor queries. The panel includes key executives responsible for strategic direction and financial oversight.\nInvestors and analysts can access the call via multiple dial-in numbers across different regions. Pre-registration is recommended to avoid wait times. The schedule accommodates global participants with corresponding time zones provided.\nThe call is scheduled for 09:00 AM IST, which corresponds to 11:30 PM in Hong Kong/Singapore, ",
    "article_states_published": "2026-08-02T10:16:02.437Z",
    "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
+  },
+  {
+   "ref": "news:Q1NfeGJhU0hmZUNQcFZtcllR",
+   "published_utc": "2026-12-28T04:48:15Z",
+   "published_india": "28 Dec 2026, 10:18 India time",
+   "publisher": "ET Now",
+   "title": "Kaynes Technology's PCB Plant Ready! Can New Facility Drive Growth In FY28? | Business News",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHlGQk9vUzg5bldPMnRkaVFxUHlNSExsdmc1elZzaXVCOTNselk2TkZhcTd5anR1T3lEUWZEODNiV0tJc0lqbzZiTzVGanB0OHgxM3hYTUtrQnFFVld2eEw1RGZEV1lsRWxBdnBBSTY5OHdKVmJQR0pJaWYtaGQ3VUdDNXBacS1FUnMxbm1GWDBfN0NYaXBnY3l3V3NHUTBHUkk5WkNGT1N3d1ktSkMyNVNFUklDRDM2Q1NfeGJhU0hmZUNQcFZtcllR?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://www.etnownews.com/videos/canes-technology-discusses-new-pcb-manufacturing-facility-and-future-growth-plans-video-156732182",
+   "article_problem": "ValueError: the page had no readable article text"
   }
  ],
  "next_results_date": "2027-02-02"
