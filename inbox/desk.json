@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-28T07:20:03Z",
+ "generated_utc": "2026-12-28T09:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -75,6 +75,17 @@
    "also": [
     "filing:108269"
    ]
+  },
+  {
+   "ref": "nse:106899926",
+   "published_utc": "2026-12-28T08:56:10Z",
+   "published_india": "28 Dec 2026, 14:26 India time",
+   "type": "Trading Window",
+   "title": "Trading Window: Kaynes Technology India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_28122026142532_LetterTradingwindowQ327.pdf",
+   "source": "NSE company announcements",
+   "text": "December 28, 2026\nBSE Limited\nCorporate Relationship Dept.,\n14th floor, P. J. Tower,\nDalal Street, Fort\nMumbai - 400 001\nNational Stock Exchange of India Limited\nExchange Plaza, Plot no. C/1, G Block,\nBandra-Kurla Complex,\nBandra (E),\nMumbai - 400 051\nScrip Code – 543664\nScrip Symbol – KAYNES\nDear Sir/Madam,\nSubject: Intimation of closure of Trading Window in terms of SEBI (Prohibition of Insider\nTrading) Regulations, 2015.\nThis is with reference to captioned subject, we hereby inform you that as per the Company’s (“Kaynes\nTechnology India Limited”) Code of Conduct for Prevention of Insider Trading, framed pursuant to\nSEBI (Prohibition of Insider Trading) Regulations, 2015 as amended from time to time, the Trading\nWindow for dealing in securities of the Company shall remain closed from Friday, January 01, 2027\ntill 48 hours after the declaration of financial results for the Third quarter ended December 31,\n2026.\nDuring the aforesaid closed Trading Window period, all Designated Persons and their immediate\nrelatives have been advised not to enter/deal in any transaction involving sale or purchase of\nCompany’s Equity Shares/Securities.\nWe are requesting you to take the above intimation on record.\nThanking you,\nYours sincerely\nFor Kaynes Technology India Limited\nsigned by\nADDEPALLI Digitally\nADDEPALLI SUDHASRI\n2026.12.28\nSUDHASRI Date:\n14:11:48 +05'30'\nSudhasri Addepalli\nCompany Secretary and Compliance Officer\nICSI Membership No. ACS 79832\nKAYNES TECHNOLOGY INDIA LIMITED\nCIN: L29128KA2008PLC045825\nWebsite: www.kaynestechnology.co.in email ID: kaynestechcs@kaynestechnology.net\nH.O & Registered office Address: 23-25, Belagola, Food Industrial Estate, Metagalli PO, Mysore 570016, Karnataka, India\nTelephone No: +91 8212582595",
+   "text_note": "First 6000 characters of the document at most; open the link for the rest."
   }
  ],
  "broker_changes": [
