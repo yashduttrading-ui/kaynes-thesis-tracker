@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-28T06:20:03Z",
+ "generated_utc": "2026-12-28T07:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -651,7 +651,7 @@
    "title": "Kaynes Technology's PCB Plant Ready! Can New Facility Drive Growth In FY28? | Business News",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHlGQk9vUzg5bldPMnRkaVFxUHlNSExsdmc1elZzaXVCOTNselk2TkZhcTd5anR1T3lEUWZEODNiV0tJc0lqbzZiTzVGanB0OHgxM3hYTUtrQnFFVld2eEw1RGZEV1lsRWxBdnBBSTY5OHdKVmJQR0pJaWYtaGQ3VUdDNXBacS1FUnMxbm1GWDBfN0NYaXBnY3l3V3NHUTBHUkk5WkNGT1N3d1ktSkMyNVNFUklDRDM2Q1NfeGJhU0hmZUNQcFZtcllR?oc=5",
    "source": "News search feed",
-   "article_tries": 2,
+   "article_tries": 3,
    "article_url": "https://www.etnownews.com/videos/canes-technology-discusses-new-pcb-manufacturing-facility-and-future-growth-plans-video-156732182",
    "article_problem": "ValueError: the page had no readable article text"
   }
