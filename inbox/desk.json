@@ -1,7 +1,9 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-29T05:20:03Z",
- "problems": [],
+ "generated_utc": "2026-12-29T11:20:03Z",
+ "problems": [
+  "News: HTTPError: HTTP Error 429: "
+ ],
  "price_source": "NSE official closing prices",
  "prices": [
   [
