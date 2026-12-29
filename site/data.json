@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "call": {
     "company": "Kaynes Technology India",
     "ticker": "NSE: KAYNES",
@@ -41,6 +41,21 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-28-broker-snapshot",
+      "date": "2026-12-28",
+      "logged": "2026-12-29",
+      "loggedAt": "2026-12-29T02:03:05Z",
+      "title": "Broker consensus: one more analyst, and the new one rates it a sell; average target edges up to ₹3,086",
+      "type": "Broker estimates",
+      "thesis": 2,
+      "stance": "neutral",
+      "weight": "Low",
+      "why": "The number of analysts covering the stock rose from 20 to 21 and sell ratings from 10 to 11, while buys (5) and holds (5) did not change. The average price target moved from ₹3,075 to about ₹3,086, a change of about 0.3%. The snapshot shows no change to earnings estimates, so it does not show that the market's numbers have come down.",
+      "source": "Broker consensus snapshot, first seen 28 Dec 2026, 23:31 India time",
+      "url": "",
+      "ref": "broker:2026-12-28T18:01:27Z"
+    },
     {
       "id": "2026-12-23-motilal-buy-reiterated",
       "date": "2026-12-23",
@@ -208,7 +223,16 @@
     "news:ldE8xekdwZnNPQWxHNGV6NDQ": "skip: machine-written analysis or statistics page",
     "news:NqSUtraVFENHFlNTB3a3Mwdw": "skip: machine-written analysis or statistics page",
     "news:5YUi0tTEZMZGx1YkpVMS1QZw": "skip: machine-written analysis or statistics page",
-    "news:XWjluUzczSVN2Mk4xOVFadzQ": "skip: old story from Aug 2026 (Q1 FY27 call date)"
+    "news:XWjluUzczSVN2Mk4xOVFadzQ": "skip: old story from Aug 2026 (Q1 FY27 call date)",
+    "broker:2026-12-28T18:01:27Z": "2026-12-28-broker-snapshot",
+    "filing:108364": "skip: routine trading window closure notice (duplicate of nse:106899926)",
+    "nse:106899926": "skip: routine trading window closure notice from 1 Jan 2027 until 48 hours after Q3 results",
+    "news:VEeVNvM050LVZsR014ZUtuUQ": "skip: old story from 8 Dec 2026, list of stocks with rising profits",
+    "news:JhRTd5YnBWYzhicGFaNDBEdw": "skip: machine-style comparison page from 10 Dec 2026, no new fact",
+    "news:R3lSUVVoX2QtWWlmTzBDWU8w": "skip: old story, page about the 2022 IPO",
+    "news:Q1NfeGJhU0hmZUNQcFZtcllR": "skip: same event as 2026-12-24-pcb-plant-ready",
+    "news:pRGp4TnMxRUlUUThOamlXVFE": "skip: routine trading window notice, article could not be read",
+    "news:ellsajA4cEtuTlVrR3RhbkJH": "skip: attendance at a Gujarat policy launch, no bearing on a thesis"
   },
   "tests": [
     {
@@ -372,6 +396,10 @@
     [
       "2026-12-24",
       2709.0
+    ],
+    [
+      "2026-12-28",
+      2724.0
     ]
   ],
   "priceSource": "NSE closing prices."
