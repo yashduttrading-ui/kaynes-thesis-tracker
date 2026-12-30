@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-30T11:20:03Z",
+ "generated_utc": "2026-12-30T13:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -67,6 +67,10 @@
   [
    "2026-12-29",
    2584.9
+  ],
+  [
+   "2026-12-30",
+   2328.0
   ]
  ],
  "filings": [
@@ -988,6 +992,19 @@
    "article_url": "https://www.indiaipo.in/news/detail/kaynes-tech-shares-hit-52-week-low-stock-crashes-40-ytd-whats-weighing-on-this-ems-play",
    "excerpt": "S hares of Kaynes Technology India Ltd plunged 9.97% in Wednesday's trade to hit a fresh 52-week low of ₹2,340. The EMS (Electronics Manufacturing Services) stock was last seen trading 9.58% lower at ₹2,350, taking its year-to-date (YTD) decline to 40.33%.\nFollowing the September quarter earnings, Nuvama Institutional Equities noted that the company's Q2 revenue rose 4% year-on-year (YoY), marking the lowest growth since its listing. While core EMS revenue grew 34% YoY, smart meter revenue declined 80% YoY.\n\"GM (Gross Margin) contracted 140bp YoY to 32% due to product mix (lower contribution of smart meters) and higher RM costs (supply chain disruptions). EBITDA reduced 16% YoY to ₹125 crore while margin declined by 320bp YoY to 13.2% due to GM compression and higher employee costs. Adjusted PAT fell 61% YoY to ₹45.6 crore due to lower other income and higher finance cost,\" the brokerage also said.\nHowever, the company expects a stronger second half of FY27 compared with the first half, supported by capacity ramp-ups and sustained growth in its core business.\n\"Kaynes expects H2FY27 to be stronger than H1FY27 owing to OSAT (outsourced semiconductor assembly and testing) and PCB (printed circuit board) ramp up and sustained growth in EMS,\" Nuvama added.\nThat said, Nuvama maintained its 'Reduce' rating on the stock but lowered its 12-month target price to ₹2,600 from ₹3,240 earlier.\nJM Financial also reiterated its 'Reduce' rating, citing a weaker-than-expected Q2 FY27 performance.\n\"We cut FY27–29 EPS estimates by 9–17%, yielding an SoTP-based TP of ₹3,050 (earlier ₹3,850),\" it stated.\nMeanwhile, Motilal Oswal Financial Services Ltd (MOFSL) maintained a positive view on the stock, highlighting the growth outlook for the global semiconductor equipment industry.\nThe brokerage said the global semiconductor equipment industry is witnessing a sharp acceleration in growth, with spending expected to clock ~24% CAGR over CY26–28 (vs. ~12.5% over CY23–25), reaching $279 billion",
    "article_states_published": "2026-12-30T06:44:01.000Z",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
+  },
+  {
+   "ref": "news:VFa3VlYkNHdjZaUlg5aGV3OA",
+   "published_utc": "2026-12-30T12:48:18Z",
+   "published_india": "30 Dec 2026, 18:18 India time",
+   "publisher": "FlipItMoney",
+   "title": "Kaynes Tech drops 10%, two-day loss hits 14% after F&O ban exit",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaDhtejBBWWZlREJsckRXQ0EyTm9ER3JDMWRyUTN2Q0ZRNGl5d2l3eXVjdUpUUFhuN1BWcFJueVFGUmlLVXhOcWpkRXFrRHgycG93aUZyejZ6MFBGUTV6ZnBmcXZEeUI2M1dFbDZrNDk0ak1VclFwYVJscl9oVzVFa3VlYkNHdjZaUlg5aGV3OA?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://flipit.money/flips/kaynes-tech-drops-10-two-day-loss-hits-14-after-fo-ban-exit",
+   "excerpt": "Get real-time finance, business & capital market news in 50 words and get recommendations from top brokers delivered to your phone.\n807–808, 8th Floor, IRIS Tech Tower Sohna Road, Sector 48 Gurugram, Haryana – 122018\nAll Rights Reserved. Entroq Technologies Private Limited © 2022- 2026",
    "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   }
  ],
