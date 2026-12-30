@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-30T09:20:03Z",
+ "generated_utc": "2026-12-30T10:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -958,8 +958,23 @@
    "title": "Volume shocker: Kaynes tanks 10% on trades of 4 mn shares; hits 3-year low",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSU82bm5vVndVQVFGRzdjNkxEWHRuRU9xdGhSellaZFFOQXdwYnlVWVg2bE1NUVA4UWJPSm9EQlVEam9BNk9KdkowUlJDVWJ4SzJEZkFTRWZTVHJ4Tmsxamt5eHdFalVBRm1kek04LWZvakFoVHNTa1pRZG1rQXVzelBuay15ZTB1Q2RtbUFfMFZqaFBkQk1YMWEwTnRhZDhqZEU4RU9xYVBQODhVN3ZkUTd1Z2o3Q0hFcnY5TVgteDNleFhhcWk0NW1kUExwMHAxYnU2dNIB2gFBVV95cUxNenUyNE9qZEFIQ2UxNTQ2V21wa2NUNmZjRENkdEU1OE1YcVdVY1YxMFlpWGU1NnVsaGVaSU5LZ1RwallZWC1aRGgycy11dk5IeXNWOHJHcVVFSkhWV00yNnZxZFk3aUFjV2Q0V0pNNzNWaWFtYkhYcHF0TzBFQmFTTkRVNGRFaXd3cjFTZjVQVmtEUlNvbEVzaThCQjBES1ZFUkp3Ym1KdnBuQkNuckEzM2tlUldYVGlIRmVYZWtIWFZ4UFpBYllsTGxyZTNRdHFrajBrU1dOZlJPQQ?oc=5",
    "source": "News search feed",
+   "article_tries": 2,
+   "article_problem": "ValueError: the page had no readable article text",
+   "article_url": "https://www.business-standard.com/markets/news/volume-shocker-kaynes-tanks-10-on-trades-of-4-mn-shares-hits-3-year-low-126123000524_1.html"
+  },
+  {
+   "ref": "news:wMGxiOHdDdDRHZWZPUWNtWUU",
+   "published_utc": "2026-12-30T09:14:06Z",
+   "published_india": "30 Dec 2026, 14:44 India time",
+   "publisher": "TradingView",
+   "title": "Kaynes Tech shares plunge 10%, extend two-day losses to 14% after exit from F&O ban",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTnpFVU55bXZmS2E0Zy1yYVJtZ3NFVlhnOFJjdTYzQVdTcHpyZW1HajdwNEhTX1pXU2RZZ0xFUkpvZm82WnByOUNKMlZueHlhZkRPNTZvYVNmSXdGdUJkYTFhcUM1WFFIaktEaUhFbVgzc1FSZ1hKOG8xNmxvZXBoaDRmMXdIRDJ4ZWJkVE1EblpXWDA1dV9BajFJMmF3c1RZQ3hTekxCUG9GeW5VZXRQMmQzbC1IZmVYRUUyZXJoZGxScXMxXzBTdHZwMGxiOHdDdDRHZWZPUWNtWUU?oc=5",
+   "source": "News search feed",
    "article_tries": 1,
-   "article_problem": "ValueError: no signature on the feed page (status 429)"
+   "article_url": "https://www.tradingview.com/news/moneycontrol:0addfbec0094b:0-kaynes-tech-shares-plunge-10-extend-two-day-losses-to-14-after-exit-from-f-o-ban/",
+   "excerpt": "Shares of Kaynes Technology India plunged as much as 10 percent on Wednesday, extending losses for a second consecutive session after the electronics manufacturing services (EMS) company exited the futures and options (F&O) ban list at the end of the December derivatives series.\nThe stock was trading 8.9 percent lower at Rs 2,355 apiece in afternoon trade, ranking among the top midcap losers and witnessing its biggest single-day decline in over a month. The shares had fallen 5.1 percent in the previous session, taking the cumulative losses over two trading sessions to around 13.5 percent.",
+   "article_states_published": "2026-12-30T09:14:06+00:00",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   }
  ],
  "next_results_date": "2027-02-02"
