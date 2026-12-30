@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-29T17:20:03Z",
+ "generated_utc": "2026-12-30T02:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -618,6 +618,20 @@
    "article_tries": 3,
    "article_url": "https://upstox.com/option-chain/kaynes-technology-ind-ltd/",
    "article_problem": "ValueError: the page had no readable article text"
+  },
+  {
+   "ref": "news:aYnJqNkIyQ2VFcjh1WjRWa3c",
+   "published_utc": "2026-12-24T08:00:00Z",
+   "published_india": "24 Dec 2026, 13:30 India time",
+   "publisher": "MarketsMojo",
+   "title": "Kaynes Technology India Ltd Share Price, (KAYNES)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ca2ZZekNUekZraTUxdW1ZaUt4TFVzeDAxM3Y4OVMyVW9tNFdCWjhmNzNpQkZFRlM0REpoN3huRllGNWFpSkJsaEtuVHBCM2hOdXF1RVJOd1otMUJNLXlZdmNaYnJqNkIyQ2VFcjh1WjRWa3c?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://www.marketsmojo.com/stocks-analysis/kaynes-tech-1003747-1",
+   "excerpt": "Live Mojo Score, buy or sell view, P/E, peer comparison and fundamentals for Kaynes Tech (KAYNES), refreshed with every trading tick on MarketsMojo.\nKaynes Tech. Part of BSE500, SMLCAP. Sector: Industrial Manufacturing.\nKaynes Tech: is part of a Industrial Manufacturing peer group with 25 comparable stocks tracked by MarketsMojo.\nQuality grade scale : Below Average, Average, Good, Excellent\nValuation Grade Scale : Very Risky, Risky, Very Expensive, Expensive, Fair, Attractive, Very Attractive\nFinancial Trend Scale : Very Negative, Negative, Flat, Positive, Very Positive, Outstanding\nKaynes Tech turned Bearish from Mildly Bearish on 16 Nov 2026 at INR 2980\nKaynes Technology India Ltd is rated Strong Sell by MarketsMOJO, with this rating last updated on 12 October 2026. However, the analysis and financial metrics discussed here reflect the company’s current position as of 24 December 2026, providing investors with an up-to-date view of its fundamentals, returns, and market standing.\nFor the sixth consecutive session, Kaynes Technology India Ltd closed lower, slipping to a fresh 52-week low of Rs 2606.6 on 16 Dec 2026, marking a near 5% decline over this period amid broader market resilience.\nNippon Life India Trustee Ltd-a/c Nippon India Value Fund (3.82%)\nQoQ Growth in quarter ended Sep 2026 is 0.67% vs -23.85% in Jun 2026\nQoQ Growth in quarter ended Sep 2026 is -11.08% vs -44.00% in Jun 2026\nGrowth in half year ended Sep 2026 is 17.87% vs 49.70% in Sep 2025\nGrowth in half year ended Sep 2026 is -46.83% vs 63.53% in Sep 2025\nYoY Growth in nine months ended Dec 2025 is 39.01% vs 48.83% in Dec 2024\nYoY Growth in nine months ended Dec 2025 is 45.47% vs 73.72% in Dec 2024\nYoY Growth in year ended Mar 2026 is 35.24% vs 50.82% in Mar 2025\nYoY Growth in year ended Mar 2026 is 38.28% vs 60.09% in Mar 2025",
+   "article_states_published": "2022-11-22",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   },
   {
    "ref": "news:ub3B0X1Z5am9pUVQ0UzVaaUU",
