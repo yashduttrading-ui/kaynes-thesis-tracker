@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "call": {
     "company": "Kaynes Technology India",
     "ticker": "NSE: KAYNES",
@@ -41,6 +41,36 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-29-lowest-close-since-pitch",
+      "date": "2026-12-29",
+      "logged": "2026-12-30",
+      "loggedAt": "2026-12-30T02:03:25Z",
+      "title": "Shares fall 5.1% in a day to ₹2,584.90, the lowest close since the pitch",
+      "type": "Price move",
+      "thesis": 0,
+      "stance": "for",
+      "weight": "Low",
+      "why": "The close is 5.1% below the 28 Dec close of ₹2,724 and 5.1% below our ₹2,723 entry price, and it is the lowest close since 7 Dec 2026. It is still well above the ₹2,075 target. No company filing or news source we read gives a reason for the fall, so we do not offer one.",
+      "source": "NSE closing price for 29 Dec 2026",
+      "url": ""
+    },
+    {
+      "id": "2026-12-29-cyient-dlm-guidance-cut",
+      "date": "2026-12-29",
+      "logged": "2026-12-30",
+      "loggedAt": "2026-12-30T02:03:25Z",
+      "published": "2026-12-29T01:17:30Z",
+      "ref": "news:5rSWNpMHNBSXpXemIwU2VYMA",
+      "title": "Cyient DLM cuts its FY27 growth and margin guidance, putting the electronics manufacturing sector in focus",
+      "type": "News",
+      "thesis": 1,
+      "stance": "neutral",
+      "weight": "Low",
+      "why": "The article says Cyient DLM lowered its FY27 revenue growth guidance to 20-25% from 25-30% and its EBITDA margin guidance to 7.5-8% from 9-10%, citing raw material shortages and supply-chain disruption, and that investors worry other contract manufacturers could follow. It is a peer's warning, not a Kaynes number, so it does not move the case either way. The part we could read does not say how Kaynes shares reacted, and we do not link it to the 29 Dec fall.",
+      "source": "The Financial Express, 29 Dec 2026",
+      "url": "https://www.financialexpress.com/market/ems-sector-outlook-cyient-dlm-guidance-cut-dixon-kaynes-syrma-sgs-4421174/"
+    },
     {
       "id": "2026-12-28-broker-snapshot",
       "date": "2026-12-28",
@@ -232,7 +262,9 @@
     "news:R3lSUVVoX2QtWWlmTzBDWU8w": "skip: old story, page about the 2022 IPO",
     "news:Q1NfeGJhU0hmZUNQcFZtcllR": "skip: same event as 2026-12-24-pcb-plant-ready",
     "news:pRGp4TnMxRUlUUThOamlXVFE": "skip: routine trading window notice, article could not be read",
-    "news:ellsajA4cEtuTlVrR3RhbkJH": "skip: attendance at a Gujarat policy launch, no bearing on a thesis"
+    "news:ellsajA4cEtuTlVrR3RhbkJH": "skip: attendance at a Gujarat policy launch, no bearing on a thesis",
+    "news:5rSWNpMHNBSXpXemIwU2VYMA": "2026-12-29-cyient-dlm-guidance-cut",
+    "news:Q0p5Nkw5VlFDaHJIbXhyamhj": "skip: machine-written analysis or statistics page"
   },
   "tests": [
     {
@@ -400,6 +432,10 @@
     [
       "2026-12-28",
       2724.0
+    ],
+    [
+      "2026-12-29",
+      2584.9
     ]
   ],
   "priceSource": "NSE closing prices."
