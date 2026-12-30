@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-30T06:20:03Z",
+ "generated_utc": "2026-12-30T07:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -850,7 +850,7 @@
    "title": "Defence stocks today, December 30: Kaynes Technology plunges 7.08%, Premier Explosives falls 2.26%, MTAR Technologies down 1.35%",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMGIyeEk0cFVJdHBpc0FJOXJBbW03aUwwT095UkJ2a0MyV2VEdUF2VUxMWG5YaDdDNXJaaUtTV0VESFlWWC1KTlU2OTdBVFdMRUF4ck1EYWRnT1lRUzZtaExGY2kycGtrWlBxa01udXJxdDBPYk03cUQ3NzhWbk05NFUwTmdWOEs0UnJmLU0zNi1NTVhVaTlpdk9VbTE2Tm9UblF6R29rQkVPX2hhNHBnQ0Zuak1wMlVnYVYta3M0bjU3QUYydGV2WXBac2tUQXNDUmlMYUtXeGZ0NmlZMV9vRWp6UnFRd21IMVdDX1Nmb1YxUkRpOEZlSGk5X0hhb0E?oc=5",
    "source": "News search feed",
-   "article_tries": 2,
+   "article_tries": 3,
    "article_url": "https://businessupturn.com/finance/stock-market/defence-stocks-today-december-30-kaynes-technology-plunges-7-08-premier-explosives-falls-2-26-mtar-technologies-down-1-35/",
    "article_problem": "HTTPError: HTTP Error 403: "
   },
@@ -890,9 +890,20 @@
    "title": "Kaynes Shares Hit 52-Week Low as Profit Worries Linger",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTWNZMi04ZUdlVG5pRk9LOXUtekExQzNtTWZfeVlycTZySUNZOURtRE5TZlBqZVBicGF3RFlSdlh4NG1FZG9vT1dQVGJhVHlpN3R1R09wQjlKNE1ZR3JFdl9Ub01GcXc5b3QyTXNmSUxBR3FXc2d2NnVaNFJrb2hicHFPT3h3MnNYVHVDVw?oc=5",
    "source": "News search feed",
-   "article_tries": 1,
+   "article_tries": 2,
    "article_url": "https://www.equitypandit.com/kaynes-shares-hit-52-week-low-as-profit-worries-linger/",
    "article_problem": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "ref": "news:J3WXoxWkJURTdoZjdaMkVhSQ",
+   "published_utc": "2026-12-30T06:44:01Z",
+   "published_india": "30 Dec 2026, 12:14 India time",
+   "publisher": "Business Today",
+   "title": "Kaynes Tech shares hit 52-week low; stock crashes 40% YTD — what's weighing on this EMS play?",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZTRsVTZZamI2VFBaRXZJM0k4bnV3TGM1eWdDaktEOG9OVlFvbmxzaWVXNWNfVER4T3lZRG9iUHgzajRqOFZvRzRNSkhCcHBJS29LYk1QaHJrTkRnUHhRb2FCUUhJWDFRZnBXZzRLVWtUNURzYVZpX1dSM2ZSZ2NaRlhkN296blhJQ2l4YlVMSXFmSHo3cGN2YjY2bmFCVWZjcnBJN2taS195UEJwYzQ2cXZLS0g1OGJ4cWFSM2ZZay1KZkIxVmk5T0UwVFFfTkZNWEtiNVpYOHFVbVJ5N3JWZ3RXdktCVF9GM0Yw0gHwAUFVX3lxTE1wT1FxbDY3Ymo4RWREcEFaRmJ4cEhTMjhtaTBlRlVNcUJ0dHltTC0tNWc3THljU0dCQ2Itb01zdlhBa210OUxRbDNsdkVqWXFfdnpxcUk4RDlJaFBTVTMyd1dhNmx5clUtMDJXalRtdGNiUTk4dkNmUzBvalN0dzNzVTNUb3EwME83Y3o1X1NGaXJIUXZQY2xVODdTUnNQcndSMjdDbV83OEFEZEhSSXFnN3pwX0lhSHo4SFJoU0Y5VE5yNkd3N0JHcDNwRXlWWXlMWl9xaDlrUEIyVVRURlJ3WXoxWkJURTdoZjdaMkVhSQ?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_problem": "ValueError: no signature on the feed page (status 429)"
   }
  ],
  "next_results_date": "2027-02-02"
