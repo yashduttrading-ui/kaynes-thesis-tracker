@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-30T08:20:03Z",
+ "generated_utc": "2026-12-30T09:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -949,6 +949,17 @@
    "excerpt": "📉 Kaynes Technology shares dropped as much as 9% after exiting the F&O ban list. 📊 The stock has fallen 41% in 2026, after losing 45% last year. ✍️ Hormaz Fatakia breaks down the reasons behind the latest decline. https://lnkd.in/gp2ak3xq #KaynesTechnology #StockMarket #FandO #Semiconductors #CNBCTV18\nFalling 45% in 2025 and another 41% in 2026 shows how brutally PE multiples reset once peak growth expectations meet working-capital and execution reality.\nBy clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy .",
    "article_states_published": "2026-12-30T07:43:14.447Z",
    "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
+  },
+  {
+   "ref": "news:xyZTNRdHFrajBrU1dOZlJPQQ",
+   "published_utc": "2026-12-30T08:33:34Z",
+   "published_india": "30 Dec 2026, 14:03 India time",
+   "publisher": "Business Standard",
+   "title": "Volume shocker: Kaynes tanks 10% on trades of 4 mn shares; hits 3-year low",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSU82bm5vVndVQVFGRzdjNkxEWHRuRU9xdGhSellaZFFOQXdwYnlVWVg2bE1NUVA4UWJPSm9EQlVEam9BNk9KdkowUlJDVWJ4SzJEZkFTRWZTVHJ4Tmsxamt5eHdFalVBRm1kek04LWZvakFoVHNTa1pRZG1rQXVzelBuay15ZTB1Q2RtbUFfMFZqaFBkQk1YMWEwTnRhZDhqZEU4RU9xYVBQODhVN3ZkUTd1Z2o3Q0hFcnY5TVgteDNleFhhcWk0NW1kUExwMHAxYnU2dNIB2gFBVV95cUxNenUyNE9qZEFIQ2UxNTQ2V21wa2NUNmZjRENkdEU1OE1YcVdVY1YxMFlpWGU1NnVsaGVaSU5LZ1RwallZWC1aRGgycy11dk5IeXNWOHJHcVVFSkhWV00yNnZxZFk3aUFjV2Q0V0pNNzNWaWFtYkhYcHF0TzBFQmFTTkRVNGRFaXd3cjFTZjVQVmtEUlNvbEVzaThCQjBES1ZFUkp3Ym1KdnBuQkNuckEzM2tlUldYVGlIRmVYZWtIWFZ4UFpBYllsTGxyZTNRdHFrajBrU1dOZlJPQQ?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_problem": "ValueError: no signature on the feed page (status 429)"
   }
  ],
  "next_results_date": "2027-02-02"
