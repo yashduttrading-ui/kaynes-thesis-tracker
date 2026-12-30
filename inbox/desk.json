@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-30T04:20:03Z",
+ "generated_utc": "2026-12-30T05:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -841,6 +841,18 @@
    "excerpt": "The BSE Smallcap 250 index’s gain of 0.48% on the day outpaced many other market segments, reaffirming its status as the best-performing category across market capitalisations. This modest but meaningful rise reflects a healthy appetite for riskier, growth-oriented stocks, often favoured in a stable macroeconomic environment.\nMarket breadth within the small-cap universe was robust, with 185 stocks advancing against 62 decliners, resulting in an advance-decline ratio of approximately 2.98x. Such a strong ratio indicates broad participation in the rally, suggesting that the gains were not confined to a handful of large movers but were spread across a wide array of stocks.\nAmong individual performers, Sun TV Network emerged as the top gainer, surging by 4.90%, buoyed by sector-specific tailwinds and positive investor sentiment. Conversely, Kaynes Technology was the laggard, declining by 5.36%, reflecting sector-specific challenges or profit-booking pressures.\nWhile the small-cap index broadly advanced, sectoral trends within the segment were mixed but generally positive. Media and entertainment stocks, exemplified by Sun TV Network’s strong performance, benefited from renewed advertising spends and content monetisation strategies. Meanwhile, technology-related small caps faced some headwinds, as seen in Kaynes Technology’s decline, possibly due to global supply chain concerns and cautious earnings outlooks.\nFinancial services stocks within the small-cap bracket showed encouraging signs, with several key players receiving upgrades in their investment ratings, signalling improving fundamentals and outlooks. This sector’s resilience is critical given its weight in the small-cap index and its role in driving overall market sentiment.\nCrushing the market! This Small Cap from Aerospace & Defense just earned its spot in our Top 1% with impressive gains. Don't let this opportunity slip through your hands.\nInvestor confidence in the small-cap segment has been further bolstered ",
    "article_states_published": "2026-12-30T09:20:05+05:30",
    "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
+  },
+  {
+   "ref": "news:mb1YxUkRpOEZlSGk5X0hhb0E",
+   "published_utc": "2026-12-30T04:55:32Z",
+   "published_india": "30 Dec 2026, 10:25 India time",
+   "publisher": "Business Upturn",
+   "title": "Defence stocks today, December 30: Kaynes Technology plunges 7.08%, Premier Explosives falls 2.26%, MTAR Technologies down 1.35%",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMGIyeEk0cFVJdHBpc0FJOXJBbW03aUwwT095UkJ2a0MyV2VEdUF2VUxMWG5YaDdDNXJaaUtTV0VESFlWWC1KTlU2OTdBVFdMRUF4ck1EYWRnT1lRUzZtaExGY2kycGtrWlBxa01udXJxdDBPYk03cUQ3NzhWbk05NFUwTmdWOEs0UnJmLU0zNi1NTVhVaTlpdk9VbTE2Tm9UblF6R29rQkVPX2hhNHBnQ0Zuak1wMlVnYVYta3M0bjU3QUYydGV2WXBac2tUQXNDUmlMYUtXeGZ0NmlZMV9vRWp6UnFRd21IMVdDX1Nmb1YxUkRpOEZlSGk5X0hhb0E?oc=5",
+   "source": "News search feed",
+   "article_tries": 1,
+   "article_url": "https://businessupturn.com/finance/stock-market/defence-stocks-today-december-30-kaynes-technology-plunges-7-08-premier-explosives-falls-2-26-mtar-technologies-down-1-35/",
+   "article_problem": "HTTPError: HTTP Error 403: "
   }
  ],
  "next_results_date": "2027-02-02"
