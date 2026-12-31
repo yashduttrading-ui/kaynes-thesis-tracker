@@ -1,6 +1,6 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2026-12-31T10:20:03Z",
+ "generated_utc": "2026-12-31T11:20:03Z",
  "problems": [],
  "price_source": "NSE official closing prices",
  "prices": [
@@ -1085,8 +1085,11 @@
    "title": "Five Consecutive Losses Push Kaynes Technology India Ltd to a New 52-Week Low",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZXhpMnU3dmhvMU5vaURjQ0xfTU01dm1Hb0lTMDFrQWdXOU1CenNGZ0cyNEpQX2h6SHZwUTVwbVhrUTRBcmE4c0huVk41czhrcUk3MUFIOWdtQ0FvM3dIbkJrdmdrMTlRNW9hRVVaN184c3o2bDd6Q1NWS3V1RTBUSDgzbmVkWmJjTGNLbm50SDZqS1Jxd0ZGTmwxWVdHcWhpZk05Vi0ycTA0RS1RNS1INWdEaTc4dWFHQWdWRDJ5WXpaWUJJbVgwOW9JU0ZfSHVx?oc=5",
    "source": "News search feed",
-   "article_tries": 1,
-   "article_problem": "ValueError: no signature on the feed page (status 429)"
+   "article_tries": 2,
+   "article_url": "https://www.marketsmojo.com/news/stocks-in-action/kaynes-technology-india-ltd-stock-hits-52-week-low-amidst-continued-downtrend-4312394",
+   "excerpt": "The stock has shed 15.16% over the last three sessions, underperforming its industrial manufacturing sector by 2.04% on the day of the new low. Intraday volatility was evident as the share price touched a high of Rs 2,400.3 before retreating sharply. Notably, Kaynes Technology India Ltd is trading below all key moving averages — 5-day, 20-day, 50-day, 100-day, and 200-day — signalling sustained downward momentum. Meanwhile, the Sensex gained 0.47% to 81,931.29, just 4.82% shy of its 52-week peak of 85,883.50, supported by mega-cap stocks leading the charge. This juxtaposition raises the question of what is driving such persistent weakness in Kaynes Technology India Ltd when the broader market is in rally mode?\nThe recent quarterly results have been a source of concern, with the company reporting a 2.43% decline in net sales and posting negative earnings for two consecutive quarters. Operating cash flow for the year has plunged to a low of Rs -600.40 crores, while interest expenses for the nine months have surged 75.42% to Rs 116.74 crores. The operating profit to interest coverage ratio has dropped to a precarious 3.24 times, indicating tighter financial flexibility. Over the past year, profits have contracted by 29.2%, aligning with the 42.54% decline in share price over the same period. These figures demand attention — is this a one-quarter anomaly or the start of a structural revenue problem?\nDespite the recent setbacks, the company’s return on capital employed (ROCE) stands at 6.3%, which, while modest, suggests some operational efficiency. The enterprise value to capital employed ratio is 2.6, indicating a valuation that is somewhat expensive relative to capital base. However, the stock trades at a discount compared to its peers’ historical averages, reflecting the market’s cautious stance. The debt-to-equity ratio remains low at 0.10 times on average, signalling limited leverage. Given these mixed valuation signals, with the stock at its weakest in 52 weeks, s",
+   "article_states_published": "2026-12-31T14:36:16+05:30",
+   "excerpt_note": "Opening of the article, 2000 characters at most, read by a script. Open article_url for the rest."
   }
  ],
  "next_results_date": "2027-02-02"
