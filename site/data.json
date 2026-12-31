@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "call": {
     "company": "Kaynes Technology India",
     "ticker": "NSE: KAYNES",
@@ -41,6 +41,36 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-30-lowest-close-since-pitch",
+      "date": "2026-12-30",
+      "logged": "2026-12-31",
+      "loggedAt": "2026-12-31T02:03:32Z",
+      "title": "Shares fall 9.9% in a day to ₹2,328, a new lowest close since the pitch",
+      "type": "Price move",
+      "thesis": 0,
+      "stance": "for",
+      "weight": "Low",
+      "why": "The close is 9.9% below the 29 Dec close of ₹2,584.90 and 14.5% below our ₹2,723 entry price, and it is the lowest close since 7 Dec 2026. It is still above the ₹2,075 target. The cause reported by the press is logged in the next entry.",
+      "source": "NSE closing price for 30 Dec 2026",
+      "url": ""
+    },
+    {
+      "id": "2026-12-30-fno-ban-exit-fall",
+      "date": "2026-12-30",
+      "logged": "2026-12-31",
+      "loggedAt": "2026-12-31T02:03:32Z",
+      "title": "Press ties the 30 Dec fall to the shares leaving the futures and options ban list",
+      "type": "News",
+      "thesis": 0,
+      "stance": "neutral",
+      "weight": "Low",
+      "why": "CNBC TV18 reports the stock fell as much as 9% after leaving the futures and options ban list at the end of the December series, which lets traders open new positions again. It also reports that the premium on the ₹2,400 January put option rose 170%. This explains the price move in the entry 2026-12-30-lowest-close-since-pitch. It is a trading explanation, not news about the company's earnings or cash, so it does not move any thesis.",
+      "source": "CNBC TV18, 30 Dec 2026",
+      "url": "https://www.cnbctv18.com/market/kaynes-tech-share-price-fno-ban-exit-sharp-fall-2026-losses-second-straight-year-fy27-guidance-20062725.htm",
+      "ref": "news:hHQU9NOE13aUlMb2oycVJwbw",
+      "published": "2026-12-30T07:35:28Z"
+    },
     {
       "id": "2026-12-29-lowest-close-since-pitch",
       "date": "2026-12-29",
@@ -264,7 +294,23 @@
     "news:pRGp4TnMxRUlUUThOamlXVFE": "skip: routine trading window notice, article could not be read",
     "news:ellsajA4cEtuTlVrR3RhbkJH": "skip: attendance at a Gujarat policy launch, no bearing on a thesis",
     "news:5rSWNpMHNBSXpXemIwU2VYMA": "2026-12-29-cyient-dlm-guidance-cut",
-    "news:Q0p5Nkw5VlFDaHJIbXhyamhj": "skip: machine-written analysis or statistics page"
+    "news:Q0p5Nkw5VlFDaHJIbXhyamhj": "skip: machine-written analysis or statistics page",
+    "news:hHQU9NOE13aUlMb2oycVJwbw": "2026-12-30-fno-ban-exit-fall",
+    "news:NFBkZFVTNFo3NkdoTGtGVTB3": "skip: machine-generated rating page",
+    "news:aYnJqNkIyQ2VFcjh1WjRWa3c": "skip: machine-generated stock page, article dated 2022",
+    "news:ODVzbWE2b3NiQXkydVZWbGZN": "skip: machine-written market statistics page",
+    "news:6SC1lODZWREg5X3NxU0lIc1k": "skip: machine-written valuation analysis",
+    "news:mb1YxUkRpOEZlSGk5X0hhb0E": "skip: same event as 2026-12-30-fno-ban-exit-fall",
+    "news:Jrb2hicHFPT3h3MnNYVHVDVw": "skip: same event as 2026-12-30-fno-ban-exit-fall",
+    "news:J3WXoxWkJURTdoZjdaMkVhSQ": "skip: same event as 2026-12-30-fno-ban-exit-fall (broker views quoted are from the November results, already logged)",
+    "news:VMVDJoLU1VM2FIT1c0TWJpMA": "skip: same event as 2026-12-30-fno-ban-exit-fall",
+    "news:nODFmd21na0haVkdtSGYxZ3c": "skip: same event as 2026-12-30-fno-ban-exit-fall",
+    "news:xyZTNRdHFrajBrU1dOZlJPQQ": "skip: same event as 2026-12-30-fno-ban-exit-fall",
+    "news:wMGxiOHdDdDRHZWZPUWNtWUU": "skip: same event as 2026-12-30-fno-ban-exit-fall",
+    "news:nVHZ0anBFUkk2QVZRYXgwM28": "skip: same event as 2026-12-30-fno-ban-exit-fall",
+    "news:VWm1hSHNzLXdlaUJoU2k5NkE": "skip: same event as 2026-12-30-fno-ban-exit-fall",
+    "news:Z09nTWY3eUVIY29veG1rbGNB": "skip: same event as 2026-12-30-fno-ban-exit-fall",
+    "news:bloxSWMxVXc3M1BIUXlFRHV4": "skip: panel of stock tips, no new fact in the excerpt"
   },
   "tests": [
     {
@@ -436,6 +482,10 @@
     [
       "2026-12-29",
       2584.9
+    ],
+    [
+      "2026-12-30",
+      2328.0
     ]
   ],
   "priceSource": "NSE closing prices."
