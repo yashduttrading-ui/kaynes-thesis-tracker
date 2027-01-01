@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "call": {
     "company": "Kaynes Technology India",
     "ticker": "NSE: KAYNES",
@@ -41,6 +41,20 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-31-lowest-close-since-pitch",
+      "date": "2026-12-31",
+      "logged": "2027-01-01",
+      "loggedAt": "2027-01-01T02:03:14Z",
+      "title": "Shares edge down 0.7% to ₹2,311, another new lowest close since the pitch",
+      "type": "Price move",
+      "thesis": 0,
+      "stance": "for",
+      "weight": "Low",
+      "why": "The close is 0.7% below the 30 Dec close of ₹2,328 and 15.1% below our ₹2,723 entry price, and it is the lowest close since 7 Dec 2026. It is still above the ₹2,075 target and far below the ₹3,050 stop. The fall was small after two large down days, and no new company filing explains it.",
+      "source": "NSE closing price, 31 Dec 2026",
+      "url": ""
+    },
     {
       "id": "2026-12-30-lowest-close-since-pitch",
       "date": "2026-12-30",
@@ -310,7 +324,13 @@
     "news:nVHZ0anBFUkk2QVZRYXgwM28": "skip: same event as 2026-12-30-fno-ban-exit-fall",
     "news:VWm1hSHNzLXdlaUJoU2k5NkE": "skip: same event as 2026-12-30-fno-ban-exit-fall",
     "news:Z09nTWY3eUVIY29veG1rbGNB": "skip: same event as 2026-12-30-fno-ban-exit-fall",
-    "news:bloxSWMxVXc3M1BIUXlFRHV4": "skip: panel of stock tips, no new fact in the excerpt"
+    "news:bloxSWMxVXc3M1BIUXlFRHV4": "skip: panel of stock tips, no new fact in the excerpt",
+    "news:ZoUHFJY0I1aVZFYi1HNlJhUQ": "skip: same event as 2026-12-29-cyient-dlm-guidance-cut",
+    "news:VFa3VlYkNHdjZaUlg5aGV3OA": "skip: same event as 2026-12-30-fno-ban-exit-fall",
+    "news:IenNrM25TSmg3SFcybFllNGc": "skip: unrelated, a mobile game character named Kaynes",
+    "news:tRGVBRXdWcDlYdTI5NjlsaTc": "skip: machine-written analysis or statistics page",
+    "news:RxcUpDcE50aDd2ZGtjd0JlZw": "skip: machine-written analysis or statistics page",
+    "news:WXpaWUJJbVgwOW9JU0ZfSHVx": "skip: machine-written analysis page, same event as 2026-12-31-lowest-close-since-pitch"
   },
   "tests": [
     {
@@ -486,6 +506,10 @@
     [
       "2026-12-30",
       2328.0
+    ],
+    [
+      "2026-12-31",
+      2311.0
     ]
   ],
   "priceSource": "NSE closing prices."
