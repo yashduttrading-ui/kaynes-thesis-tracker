@@ -1,24 +1,14 @@
 {
  "about": "Collected automatically for Kaynes Technology India (NSE: KAYNES). Raw material only: nothing here is tagged or judged. Rewritten every hour. An item's facts never change once listed; a headline's article excerpt may be added later.",
- "generated_utc": "2027-01-01T16:20:03Z",
- "problems": [],
- "price_source": "NSE official closing prices",
+ "generated_utc": "2027-01-01T23:20:03Z",
+ "problems": [
+  "NSE prices: JSONDecodeError: unexpected character, expected a JSON value: line 2 column 1 (char 1)"
+ ],
+ "price_source": "research database (last value saved after the close)",
  "prices": [
   [
    "2026-12-07",
    2723.0
-  ],
-  [
-   "2026-12-08",
-   2743.0
-  ],
-  [
-   "2026-12-09",
-   2715.0
-  ],
-  [
-   "2026-12-10",
-   2720.0
   ],
   [
    "2026-12-11",
@@ -67,10 +57,6 @@
   [
    "2026-12-29",
    2584.9
-  ],
-  [
-   "2026-12-30",
-   2328.0
   ],
   [
    "2026-12-31",
