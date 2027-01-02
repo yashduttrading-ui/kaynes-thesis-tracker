@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "call": {
     "company": "Kaynes Technology India",
     "ticker": "NSE: KAYNES",
@@ -330,7 +330,8 @@
     "news:IenNrM25TSmg3SFcybFllNGc": "skip: unrelated, a mobile game character named Kaynes",
     "news:tRGVBRXdWcDlYdTI5NjlsaTc": "skip: machine-written analysis or statistics page",
     "news:RxcUpDcE50aDd2ZGtjd0JlZw": "skip: machine-written analysis or statistics page",
-    "news:WXpaWUJJbVgwOW9JU0ZfSHVx": "skip: machine-written analysis page, same event as 2026-12-31-lowest-close-since-pitch"
+    "news:WXpaWUJJbVgwOW9JU0ZfSHVx": "skip: machine-written analysis page, same event as 2026-12-31-lowest-close-since-pitch",
+    "news:uZzNmOHVNSjhjOVRtUUExYkE": "skip: machine-written analysis or statistics page"
   },
   "tests": [
     {
@@ -510,6 +511,10 @@
     [
       "2026-12-31",
       2311.0
+    ],
+    [
+      "2027-01-01",
+      2363.0
     ]
   ],
   "priceSource": "NSE closing prices."
